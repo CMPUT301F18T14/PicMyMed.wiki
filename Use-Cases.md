@@ -2,6 +2,7 @@ Structure:
 
 |Use Case Name        	|   #	|
 |----------------------	|---	|
+|Related Artifacts 	|   	|
 |Participating Actors 	|   	|
 |Goal                 	|   	|
 |Trigger              	|   	|
@@ -22,6 +23,7 @@ Structure:
 
 |Use Case Name        	| #1.PatientRecordsProblem	|
 |----------------------	|---	|
+|Related Artifacts 	|  US 01.01.01 	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Record a new problem 	|
 |Trigger              	|  Patient clicks add a new problem 	|
@@ -34,6 +36,15 @@ Structure:
 | 2 	| System prompts user to enter Title, Date Started and Brief Description  	|
 | 3 	| User enters Title, Date Started and Description and clicks submit	|
 | 4 	| System adds new problem to list of problems and displays list of problems  	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 3	| User enters Title too long	|
+| 3.1 	| System displays error message	|
+| 3.2 	| Return to step 2	|
+| 3 	| User enters description too long  	|
+| 3.1 	| System displays error message  	|
+| 3.2 	| Return to step 2  	|
 
 ```example how to add comment```
 -------------------------

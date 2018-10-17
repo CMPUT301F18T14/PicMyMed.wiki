@@ -8,7 +8,6 @@ Structure:
 |Precondition         	|   	|
 |Postcondition        	|   	|
 
-Basic Flow: 
 
 | 	|  Basic Flow 	|
 |---	|---	|
@@ -29,8 +28,8 @@ Basic Flow:
 |Precondition         	|  Patient has logged in successfully 	|
 |Postcondition        	|  New problem is recorded 	|
 
-Basic Flow: 
-
+| 	|  Basic Flow 	|
+|---	|---	|
 | 1 	|   	|
 | 2 	|   	|
 | 3 	|   	|

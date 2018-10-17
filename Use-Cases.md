@@ -30,11 +30,9 @@ Structure:
 
 | 	|  Basic Flow 	|
 |---	|---	|
-| 1 	|   	|
-| 2 	|   	|
-| 3 	|   	|
-| 4 	|   	|
-| 5 	|   	|
-| 6 	|   	|
+| 1 	| User select add new problem  	|
+| 2 	| System prompts user to enter Title, Date Started and Brief Description  	|
+| 3 	| User enters Title, Date Started and Description and clicks submit	|
+| 4 	| System adds new problem to list of problems and displays list of problems  	|
 
 -------------------------

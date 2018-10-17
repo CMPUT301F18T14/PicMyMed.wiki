@@ -10,8 +10,9 @@ Structure:
 
 Basic Flow: 
 
-| 1 	|   	|
+| 	|  Basic Flow 	|
 |---	|---	|
+| 1 	|   	|
 | 2 	|   	|
 | 3 	|   	|
 | 4 	|   	|

@@ -23,7 +23,7 @@ Structure:
 
 |Use Case Name        	| #1.PatientRecordsProblem	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 01.01.01 	|
+|Related Artifacts 	|  US 01.01.01, 01.01.02 	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Record a new problem 	|
 |Trigger              	|  Patient clicks add a new problem 	|

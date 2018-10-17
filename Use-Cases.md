@@ -1,13 +1,19 @@
 Structure:
 
-| Use Case Name        	|   	|
+|Use Case Name        	|   	|
 |----------------------	|---	|
-| Participating Actors 	|   	|
-| Goal                 	|   	|
-| Trigger              	|   	|
-| Precondition         	|   	|
-| Postcondition        	|   	|
+|Participating Actors 	|   	|
+|Goal                 	|   	|
+|Trigger              	|   	|
+|Precondition         	|   	|
+|Postcondition        	|   	|
 
 Basic Flow: 
+| 1 	|   	|
+| 2 	|   	|
+| 3 	|   	|
+| 4 	|   	|
+| 5 	|   	|
+| 6 	|   	|
 
 --------------

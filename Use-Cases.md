@@ -23,7 +23,7 @@ Structure:
 
 |Use Case Name        	| #1.PatientRecordsProblem	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 01.01.01, 01.01.02 	|
+|Related Artifacts 	|  US 01.01.01, US 01.01.02, US 01.01.03	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Record a new problem 	|
 |Trigger              	|  Patient clicks add a new problem 	|
@@ -39,10 +39,10 @@ Structure:
 
 | 	|  Exceptions	|
 |---	|---	|
-| 3	| User enters Title too long	|
+| 3	| User enters Title greater than 30 characters	|
 | 3.1 	| System displays error message	|
 | 3.2 	| Return to step 2	|
-| 3 	| User enters description too long  	|
+| 3 	| User enters description greater than 300 characters  	|
 | 3.1 	| System displays error message  	|
 | 3.2 	| Return to step 2  	|
 

@@ -35,5 +35,5 @@ Structure:
 | 3 	| User enters Title, Date Started and Description and clicks submit	|
 | 4 	| System adds new problem to list of problems and displays list of problems  	|
 
-```not sure about 4```
+```example how to add comment```
 -------------------------

@@ -1,6 +1,6 @@
 Structure:
 
-|Use Case Name        	|   	|
+|Use Case Name        	|   #	|
 |----------------------	|---	|
 |Participating Actors 	|   	|
 |Goal                 	|   	|
@@ -9,6 +9,7 @@ Structure:
 |Postcondition        	|   	|
 
 Basic Flow: 
+
 | 1 	|   	|
 |---	|---	|
 | 2 	|   	|
@@ -17,4 +18,3 @@ Basic Flow:
 | 5 	|   	|
 | 6 	|   	|
 
---------------

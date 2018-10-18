@@ -90,7 +90,7 @@ Structure:
 
 | 	|  Basic Flow 	|
 |---	|---	|
-| 1 	| User select a problem from the list of problems  	|
+| 1 	| User selects a problem from the list of problems  	|
 | 2 	| System presents the user with the existing details, and the adding record option  	|
 | 3 	| User clicks the add record option	|
 | 4 	| System displays fields such as title, comment, picture, body location, geo-location 	|
@@ -129,3 +129,35 @@ Structure:
 | 5.2.2	        | User enters Title greater than 300 characters	|
 | 5.2.2.1 	| System displays error message	|
 | 5.2.2.2 	| Return to step 4	|
+
+-------------------------
+
+|Use Case Name        	| ##.CreatingUserProfile	|
+|----------------------	|---	|
+|Related Artifacts 	|  US 03.01.01	|
+|Participating Actors 	|  Patient, care provider 	|
+|Goal                 	|  Creating a user profile 	|
+|Trigger              	|  User opens the application and creates new profile	|
+|Precondition         	|  User has the application installed on the device 	|
+|Postcondition        	|  Respective user profile is created 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User opens the application  	|
+| 2 	| System prompts "Login" or "Signup" 	|
+| 3	| User chooses the signup 	|
+| 4 	| System asks the user if they are a patient or a care provider  	|
+| 5 	| User clicks the respective option	|
+| 6	| System prompts user to enter their userid with restrictions as hint 	|
+| 7	| User enters the userid and clicks "OK" 	|
+| 8	| System saves the userid, and prompts the user to enter their email address 	|
+| 9	| User enters the email address and clicks "OK" 	|
+| 10	| System saves the email address, and prompts the user to enter their phone number 	|
+| 11	| User enters the phone number and clicks "OK" 	|
+| 12	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 7     | User enters userid greater than 8 characters	|
+| 7.1	| System displays error message	|
+| 7.2 	| Return to step 6	|

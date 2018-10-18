@@ -137,7 +137,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	| ##.CreatingUserProfile	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 03.01.01	|
+|Related Artifacts 	|  US 03.01.01, US 03.01.02, US 03.01.03	|
 |Participating Actors 	|  Patient, care provider 	|
 |Goal                 	|  Creating a user profile 	|
 |Trigger              	|  User opens the application and creates new profile	|
@@ -151,7 +151,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 3	| User chooses the signup 	|
 | 4 	| System asks the user if they are a patient or a care provider  	|
 | 5 	| User clicks the respective option	|
-| 6	| System prompts user to enter their userid with restrictions as hint 	|
+| 6	| System prompts the user to enter their userid with restrictions as hint 	|
 | 7	| User enters the userid and clicks "OK" 	|
 | 8	| System saves the userid, and prompts the user to enter their email address 	|
 | 9	| User enters the email address and clicks "OK" 	|

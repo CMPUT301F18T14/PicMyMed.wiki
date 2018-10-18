@@ -164,3 +164,35 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 7     | User enters userid greater than 8 characters	|
 | 7.1	| System displays error message	|
 | 7.2 	| Return to step 6	|
+
+|Use Case Name        	| ##.SearchingDatabaseUsingKeywords	|
+|----------------------	|---	|
+|Related Artifacts 	|  US 04.01.01, US 04.02.01, US 04.02.02	|
+|Participating Actors 	|  Patient, care provider 	|
+|Goal                 	|  Search problems or records by keywords and filters 	|
+|Trigger              	| User enters the keyword for searching the item in the database 	|
+|Precondition         	| Patient has logged in successfully, and is on search option page  	|
+|Postcondition        	|  Items with specific keywords being displayed 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User clicks on the option 	|
+| 2 	| System prompts the search bar with a drop down list of optional filters	|
+| 3.0	| User clicks on drop down filter option 	|
+| 4.0 	| System shows two filtering option, "Geo-location", and "Body-location"  	|
+| 3.1.1	| User clicks on geo-location	|
+| 4.1.1	| System prompts the user to enter a location name	|
+| 3.1.2	| User enters a location name and clicks "OK"	|
+| 4.1.2	| System returns to step 2 	|
+| 3.2.1	| User clicks on body-location	|
+| 4.2.1	| System prompts the user to enter a location name	|
+| 3.2.2	| User enters a location name and clicks "OK"	|
+| 4.2.2	| System returns to step 2 	|
+| 3.3	| User enters the keyword in the search bar and clicks the "Search icon"	|
+| 4.3	| System returns the requested item containing the keyword and the optional filters	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 4.3   | System could not found the keyword in the database	|
+| 4.3.0	| System displays "Items not found" message	|
+| 4.3.1	| User chooses either to continue the search clicking on the search bar ( return to step 3.3) or to go back to the home page	|

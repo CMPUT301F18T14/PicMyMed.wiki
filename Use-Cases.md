@@ -76,3 +76,52 @@ Structure:
 | 5 	| User enters description greater than 300 characters  	|
 | 5.1 	| System displays error message  	|
 | 5.2 	| Return to step 3  	|
+
+-------------------------
+
+|Use Case Name        	| ##.PatientAddsRecordsToProblems	|
+|----------------------	|---	|
+|Related Artifacts 	|  US 02.02.01	|
+|Participating Actors 	|  Patient 	|
+|Goal                 	|  Adding records to an existing problem 	|
+|Trigger              	|  Patient selects a problem from the list of problems, and clicks on add record	|
+|Precondition         	|  Patient has logged in successfully, and is viewing the list of problems, and add record field 	|
+|Postcondition        	|  The record is added to the specific problem 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User select a problem from the list of problems  	|
+| 2 	| System presents the user with the existing details, and the adding record option  	|
+| 3 	| User clicks the add record option	|
+| 4 	| System displays fields such as title, comment, picture, body location, geo-location 	|
+| 5.1.1	| User chooses the title 	|
+| 6.1.1	| System prompts an editing field with restrictions as hint 	|
+| 5.1.2	| User enters the title 	|
+| 6.1.2	| System stores the tile        |
+| 5.2.1	| User chooses the comment 	|
+| 6.2.1	| System prompts an editing field with restrictions as hint 	|
+| 5.2.2	| User enters the comment 	|
+| 6.1.2	| System stores the comment     |
+| 5.3.1	| User chooses the picture 	|
+| 6.3.1 | System opens up the camera 	|
+| 5.3.2 | User takes the picture 	|
+| 6.3.2 | System stores the picture 	|
+| 5.3.1	| User chooses the body location	|
+| 6.3.1 | System displays body location doodle 	|
+| 5.3.2 | User selects from the doodle  	|
+| 6.3.2 | System stores the body location 	|
+| 5.3.1	| User chooses the geo-location 	|
+| 6.3.1 | System displays geo-location doodle 	|
+| 5.3.2 | User selects from the doodle  	|
+| 6.3.2 | System stores the geo-location 	|
+| 7 	| User clicks save button  	|
+| 8 	| System saves the record under the respective problem  	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 5.1.2	        | User enters Title greater than 30 characters	|
+| 5.1.2.1 	| System displays error message	|
+| 5.1.2.2 	| Return to step 4	|
+| 5.2.2	        | User enters Title greater than 300 characters	|
+| 5.2.2.1 	| System displays error message	|
+| 5.2.2.2 	| Return to step 4	|

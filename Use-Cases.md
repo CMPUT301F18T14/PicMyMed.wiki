@@ -115,7 +115,7 @@ Structure:
 | 5.3.2 | User selects from the doodle  	|
 | 6.3.2 | System stores the geo-location 	|
 | 7 	| User clicks save button  	|
-| 8 	| System saves the record under the respective problem and shows the problem lists	|
+| 8 	| System saves the record under the respective problem with a timestamp and shows the problem lists	|
 
 | 	|  Exceptions	|
 |---	|---	|

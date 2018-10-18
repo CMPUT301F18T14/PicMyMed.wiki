@@ -81,7 +81,7 @@ Structure:
 
 |Use Case Name        	| ##.PatientAddsRecordsToProblems	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 02.02.01	|
+|Related Artifacts 	|  US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Adding records to an existing problem 	|
 |Trigger              	|  Patient selects a problem from the list of problems, and clicks on add record	|
@@ -97,23 +97,27 @@ Structure:
 | 5.1.1	| User chooses the title 	|
 | 6.1.1	| System prompts an editing field with restrictions as hint 	|
 | 5.1.2	| User enters the title 	|
-| 6.1.2	| System stores the tile        |
+| 6.1.2	| System stores the tile, and shows the record field         |
 | 5.2.1	| User chooses the comment 	|
 | 6.2.1	| System prompts an editing field with restrictions as hint 	|
 | 5.2.2	| User enters the comment 	|
-| 6.1.2	| System stores the comment     |
+| 6.1.2	| System stores the comment,and shows the record field      |
 | 5.3.1	| User chooses the picture 	|
 | 6.3.1 | System opens up the camera 	|
 | 5.3.2 | User takes the picture 	|
-| 6.3.2 | System stores the picture 	|
-| 5.3.1	| User chooses the body location	|
-| 6.3.1 | System displays body location doodle 	|
-| 5.3.2 | User selects from the doodle  	|
-| 6.3.2 | System stores the body location 	|
-| 5.3.1	| User chooses the geo-location 	|
-| 6.3.1 | System displays geo-location doodle 	|
-| 5.3.2 | User selects from the doodle  	|
-| 6.3.2 | System stores the geo-location 	|
+| 6.3.2 | System prompts if more pictures need to be added 	|
+| 5.3.3 | User chooses "Yes" 	|
+| 6.3.3 | Return to step 6.3.1 	|
+| 5.3.4 | User chooses "No" 	|
+| 6.3.4 | System stores the picture, and shows the record field 	|
+| 5.4.1	| User chooses the body location	|
+| 6.4.1 | System displays body location doodle 	|
+| 5.4.2 | User selects from the doodle  	|
+| 6.4.2 | System stores the body location, and shows the record field 	|
+| 5.5.1	| User chooses the geo-location 	|
+| 6.5.1 | System displays geo-location doodle 	|
+| 5.5.2 | User selects from the doodle  	|
+| 6.5.2 | System stores the geo-location,and shows the record field 	|
 | 7 	| User clicks save button  	|
 | 8 	| System saves the record under the respective problem with a timestamp and shows the problem lists	|
 

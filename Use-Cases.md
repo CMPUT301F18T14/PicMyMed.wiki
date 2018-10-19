@@ -234,6 +234,42 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
+|Use Case Name        	|   # PatientTakingConsistentPhotos	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 02.09.01, US02.06.01,	US 09.01.01, US 09.01.02, US 01.05.01|
+|Participating Actors 	|  User 	|
+|Goal                 	|  To take similar pictures to view progression between records	|
+|Trigger              	|  User creates new record and adds a new photo 	|
+|Precondition         	|  User has logged in successfully and has selected record to add a photo too	|
+|Postcondition        	|  Record contains a photo that has a consistent style with previous photos	|
+
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User selects add a new photo to record  	|
+| 2 	| System shows previous photos so user can see style  ```is this how were doing it??```	|
+| 3 	| If there’s multiple photos for the previous record, system prompts user to select photo that they would like to replicate in new record  	|
+| 3 	| System prompts user if they are ready to take new photo 	|
+| 4 	| User selects yes 	|
+| 5 	| System opens camera with a transparent view of either the only image in the record or, if there’s multiple photos in the previous record then the selected record is displayed to assist user in taking a consistent image	|
+| 6 	| User takes photo  	|
+| 7 	| System shows user photo and asks if they would like to save or retake   	|
+| 8 	| User selects save    	|
+| 9 	| System saves photo to record   	|
+
+
+
+| 	|  Exceptions	|
+|---	|---	|
+| 2	| There is no image in a previous record 	|
+| 2.1 	| System displays nothing and skips to step 5	|
+| 7	| User selects retake |
+| 7.1 	| System returns to step 5 |
+
+-------------------------
+
+
+
 |Use Case Name        	| ##.CreatingUserProfile	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 03.01.01, US 03.01.02, US 03.01.03	|

@@ -463,3 +463,106 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 10	|   System displays the a cutout image of the backside of a body	|
 | 11	|   User clicks on a location on the image	|
 | 12	|   System displays main Add/Edit record activity	|
+
+-------------------------
+
+|Use Case Name        	| ##.PatientViewsProblemSlideShow	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 02.10.01, US 09.02.01	|
+|Participating Actors 	|  Patient 	|
+|Goal                 	|  View a slideshow of all pictures from a problem 	|
+|Trigger              	|  Patient selects a problem from the list of problems, and clicks on the slideshow icon	|
+|Precondition         	|  Patient has logged in successfully 	|
+|Postcondition        	|  All pictures in a problem are displayed in a slideshow format 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User selects a problem from the history of problems  	|
+| 2 	| System presents the user with the existing records of the problem 	|
+| 3 	| User clicks the 'View all problem pictures" icon	|
+| 4		| System collates all pictures in a problem and displays them	|
+| 5		| User clicks the "Slideshow" icon	|
+| 6 	| System redirects to a new window and displays all the pictures consecutively with a time interval between each one 	|
+| 7		| System refers back to step 4	|
+
+-------------------------
+
+|Use Case Name        	| ##.CareProviderBrowsesProblems	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 07.01.01	|
+|Participating Actors 	|  Careprovider 	|
+|Goal                 	|  View a patients problem(s) 	|
+|Trigger              	|  Caregiver selects a patient profile	|
+|Precondition         	|  Careprovider has logged in successfully and has added the patient  	|
+|Postcondition        	|  All problems of a patient are displayed	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User conducts an action to browse patient problems  	|
+| 2 	| System displays the patient profile of all patients associated with their profile 	|
+| 3 	| User selects a patient profile	|
+| 4		| System displays the history of all problems added for the patient	|
+
+-------------------------
+
+|Use Case Name        	| ##.CareProviderAddsCommentRecord	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 07.01.01	|
+|Participating Actors 	|  Careprovider 	|
+|Goal                 	|  Add a comment record 	|
+|Trigger              	|  Careprovider selects a problem from the list of problems, and clicks on add record	|
+|Precondition         	|  Careprovider has logged in successfully and has added the patient 	|
+|Postcondition        	|  The comment record is added to the specific problem 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User conducts an action to browse patient problems  	|
+| 2 	| System displays the patient profile of all patients associated with their profile 	|
+| 3 	| User selects a patient profile	|
+| 4		| System displays the history of all problems added for the patient 	|
+| 5		| User selects a problem 	|
+| 6		| System displays a history of all records added for the problem 	|
+| 7 	| User clicks the add record option 	|
+| 8 	| System displays an option to enter an optional title|
+| 9		| User enters a title 	|
+| 10	| System stores the title 	|
+| 11	| System displays an option to enter a comment 	|
+| 12	| User enters a comment 	|
+| 13	| System stores the comment 	|
+| 14 	| User clicks save button  	|
+| 15	| System saves the record under the respective problem with a timestamp and shows the problem lists	|
+
+| 	|  Exceptions	|
+|---		|---	|
+| 10        | User enters Title greater than 30 characters	|
+| 10.1 		| System displays error message	|
+| 10.2	 	| Return to step 8	|
+| 13	    | User enters a comment greater than 300 characters	|
+| 13.1	 	| System displays error message	|
+| 13.2	 	| Return to step 11	|
+
+-------------------------
+
+
+Use Case Name        	| ##.PatientViewsRecordPhotos	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 09.02.01	|
+|Participating Actors 	|  Patient, Careprovider 	|
+|Goal                 	|  View a photograph attached to a record 	|
+|Trigger              	|  User selects a problem from the list of problems, a record, clicks on the "View all record pictures" icon, and selects a partciular photograph	|
+|Precondition         	|  User has logged in successfully and is viewing the history of problems; Careprovider has added the patient 	|
+|Postcondition        	|  All pictures in a problem are displayed in a slideshow format 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User selects a problem from the history of problems  	|
+| 2 	| System presents the user with the existing records of the problem 	|
+| 3 	| User selects a record from the history of records	|
+| 4		| System displays information of the record	|
+| 5		| User clicks the "View all record photos" icon	|
+| 6 	| System displays all photographs attached to the record in a grid	|
+| 7		| User selects a photogrpah	|
+| 8		| System redirects to a new window and displays the photograph 	|
+
+-------------------------
+

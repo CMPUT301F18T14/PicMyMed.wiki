@@ -106,7 +106,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Precondition         	|  User has logged in successfully and has created records  	|
 |Postcondition        	|  Selected record is deleted	|
 
-
 | 	|  Basic Flow 	|
 |---	|---	|
 | 1 	| User clicks record to be deleted  	|
@@ -117,7 +116,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 6 	| System deletes record, updates record list and no longer displays that record  	|
 
 -------------------------
-
 
 |Use Case Name        	|   ##.PatientViewsProblemRecords	|
 |----------------------	|---	|
@@ -243,7 +241,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Precondition         	|  User has logged in successfully and has selected record to add a photo too	|
 |Postcondition        	|  Record contains a photo that has a consistent style with previous photos	|
 
-
 | 	|  Basic Flow 	|
 |---	|---	|
 | 1 	| User selects add a new photo to record  	|
@@ -264,17 +261,12 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 14	| User selects yes, return to step 2   	|
 | 15	| User selects no, return to record entry  	|
 
-
-
 | 	|  Exceptions	|
 |---	|---	|
 | 2	| There is no image in a previous record 	|
 | 2.1 	| System doesn't display any photos and skips to step 5	|
 
-
 -------------------------
-
-
 
 |Use Case Name        	| ##.CreatingUserProfile	|
 |----------------------	|---	|
@@ -445,3 +437,29 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 2.0	| System is not connected to internet	|
 | 2.1 	| System toasts "No connection: Try later for the Map View of the Record"	|
 | 2.2 	| Return to step 1	|
+
+-------------------------
+
+|Use Case Name        	|   ##.TakeBodyLocationPhoto	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 11.01.01	|
+|Participating Actors 	|   Patient	|
+|Goal                 	|   Take a photo with a link to a body location	|
+|Trigger              	|   Patient clicks 'Add Photo' button	|
+|Precondition         	|   Patient is creating or editing a record	|
+|Postcondition        	|   The record is displayed with options to continue editing or adding	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks 'Add Photo' button	|
+| 2 	|   System displays camera	|
+| 3 	|   User takes photo	|
+| 4 	|   System displays a body cutout image	|
+| 5 	|   User clicks on a location on the image	|
+| 6 	|   System asks user if they would like to take a photo of the back	|
+| 7	|   User clicks 'Yes'	|
+| 8	|   System displays camera	|
+| 9	|   User takes photo	|
+| 10	|   System displays the a cutout image of the backside of a body	|
+| 11	|   User clicks on a location on the image	|
+| 12	|   System displays main Add/Edit record activity	|

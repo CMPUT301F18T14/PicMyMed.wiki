@@ -155,7 +155,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	| ##.PatientAddsRecordsToProblems	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01, US 09.01.01, US 09.01.02, US 09.03.01	|
+|Related Artifacts 	| US 01.05.01, US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01, US 09.01.01, US 09.01.02, US 09.03.01	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Adding records to an existing problem 	|
 |Trigger              	|  Patient selects a problem from the list of problems, and clicks on add record	|

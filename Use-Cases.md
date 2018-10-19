@@ -84,7 +84,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	| ##.PatientAddsRecordsToProblems	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01	|
+|Related Artifacts 	|  US 02.02.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01, US 09.01.01, US 09.01.02, US 09.03.01	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Adding records to an existing problem 	|
 |Trigger              	|  Patient selects a problem from the list of problems, and clicks on add record	|
@@ -132,6 +132,18 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 5.2.2	        | User enters Title greater than 300 characters	|
 | 5.2.2.1 	| System displays error message	|
 | 5.2.2.2 	| Return to step 4	|
+
+| 5.3.3 	| User take more than 10 photos	|
+| 5.3.3.1 	| System displays error message, and does not store the photo	|
+| 5.3.3.2 	| Go to step 6.3.4	|
+
+| 6.3.2 	| System checks if the photo is under 65536 bytes	|
+| 6.3.2.1 	| If not, system prompts the user if they want to compress the image file with a warning of losing image quality	|
+| 6.3.2.2.1 	| User selects "OK"	|
+| 6.3.2.2.2 	| System compresses the photo	|
+| 6.3.2.2.3 	| Return to step 6.3.2	|
+| 6.3.2.3.1 	| User selects "CANCEL"	|
+| 6.3.2.3.2 	| Return to step 6.3.1	|
 
 -------------------------
 

@@ -312,6 +312,30 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
+|Use Case Name        	|   ##.CareProviderAddsAssignedPatient	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 07.01.01	|
+|Participating Actors 	|   Care Provider, Patient	|
+|Goal                 	|   Patient is added to a care provider's assigned patients	|
+|Trigger              	|   Care Provider clicks 'Add Patient'	|
+|Precondition         	|   Care Provider is logged in and is viewing the assigned patient list	|
+|Postcondition        	|   The list of assigned patients is displayed	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks 'Add Patient'	|
+| 2 	|   System prompts for new patient's user id	|
+| 3 	|   User enters patient's user id	|
+| 4 	|   System add  patient to user's assigned patients list and displays the list	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 3	| User enters invalid user id	|
+| 4.1 	| System toasts "Not a patient. Try again."	|
+| 4.2 	| Return to step 2	|
+
+-------------------------
+
 |Use Case Name        	| ##.DataSynchronization	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 08.01.01	|

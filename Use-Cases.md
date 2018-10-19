@@ -171,8 +171,8 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Participating Actors 	|  Patient, care provider 	|
 |Goal                 	|  Search problems or records by keywords and filters 	|
 |Trigger              	| User enters the keyword for searching the item in the database 	|
-|Precondition         	| Patient has logged in successfully, and is on search option page  	|
-|Postcondition        	|  Items with specific keywords being displayed 	|
+|Precondition         	| Patient has logged in successfully, and is on the search option page  	|
+|Postcondition        	|  Items with specific keyword and filters being displayed 	|
 
 | 	|  Basic Flow 	|
 |---	|---	|
@@ -189,7 +189,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 3.2.2	| User enters a location name and clicks "OK"	|
 | 4.2.2	| System returns to step 2 	|
 | 3.3	| User enters the keyword in the search bar and clicks the "Search icon"	|
-| 4.3	| System returns the requested item containing the keyword and the optional filters	|
+| 4.3	| System returns the requested items containing the keyword and the optional filters	|
 
 | 	|  Exceptions	|
 |---	|---	|

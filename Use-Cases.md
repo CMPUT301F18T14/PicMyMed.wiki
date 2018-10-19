@@ -53,7 +53,23 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 -------------------------
 
-|Use Case Name        	| #2.PatientEditsProblem	|
+|Use Case Name        	|   ##.PatientViewsProblemList	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 01.02.01	|
+|Participating Actors 	|   User	|
+|Goal                 	|   User views list of problems and their titles, dates and number of records	|
+|Trigger              	|   User clicks 'Problems' button	|
+|Precondition         	|   User is logged in	|
+|Postcondition        	|   The user's problems are displayed	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks 'Problems' button	|
+| 2 	|   System displays activity with all the problems, their titles, their dates and their number of records	|
+
+-------------------------
+
+|Use Case Name        	| ##.PatientEditsProblem	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 01.03.01	|
 |Participating Actors 	|  Patient 	|

@@ -12,7 +12,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Precondition         	|   	|
 |Postcondition        	|   	|
 
-
 | 	|  Basic Flow 	|
 |---	|---	|
 | 1 	|   	|
@@ -242,6 +241,24 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 7     | User enters userid greater than 8 characters	|
 | 7.1	| System displays error message	|
 | 7.2 	| Return to step 6	|
+
+-------------------------
+
+|Use Case Name        	|   ##.PatientEditsContactInfo	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 03.02.01	|
+|Participating Actors 	|   Patient	|
+|Goal                 	|   Edit contact info in user profile	|
+|Trigger              	|   Patient clicks 'Edit' button	|
+|Precondition         	|   Patient is viewing their profile	|
+|Postcondition        	|   Patient's profile with updated contact info is displayed	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   Patient clicks 'Edit' button beside their contact info	|
+| 2 	|   System prompts for new email and phone number	|
+| 3 	|   User enters updated email and phone number	|
+| 4 	|   System updates user's contact info and displays their profile with the updated info	|
 
 -------------------------
 

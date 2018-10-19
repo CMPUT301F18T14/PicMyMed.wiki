@@ -197,6 +197,24 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
+|Use Case Name        	|   ##.CareProviderAddsCommentRecordToProblem	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 02.07.01	|
+|Participating Actors 	|   Care Provider, Patient	|
+|Goal                 	|   Comment record is successfully added to a patient's problem	|
+|Trigger              	|   Care Provider clicks 'Add Comment' button	|
+|Precondition         	|   Care provider is viewing a patient's problem records	|
+|Postcondition        	|   The new comment displays with the patient's problem records	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks 'Add Comment'	|
+| 2 	|   System prompts for a comment	|
+| 3 	|   User enters comment	|
+| 4 	|   System adds comment as a record to the patient's problem and displays the patient's problem records	|
+
+-------------------------
+
 |Use Case Name        	| ##.CreatingUserProfile	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 03.01.01, US 03.01.02, US 03.01.03	|

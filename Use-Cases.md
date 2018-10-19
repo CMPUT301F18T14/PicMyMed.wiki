@@ -48,7 +48,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 3.1 	| System displays error message  	|
 | 3.2 	| Return to step 2  	|
 
-```example how to add comment```
 -------------------------
 -------------------------
 

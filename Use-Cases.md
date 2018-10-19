@@ -59,7 +59,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Participating Actors 	|   Patient |
 |Goal                 	|   Patient views list of problems and their titles, dates and number of records	|
 |Trigger              	|   Patient clicks 'Problems' button	|
-|Precondition         	|   Patient is logged in	|
+|Precondition         	|   Patient is logged in and has problems	|
 |Postcondition        	|   The patient's problems are displayed	|
 
 | 	|  Basic Flow 	|
@@ -96,16 +96,15 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 5.1 	| System displays error message  	|
 | 5.2 	| Return to step 3  	|
 
-
 -------------------------
 
-|Use Case Name        	|   ##.PatientViewProblemRecords	|
+|Use Case Name        	|   ##.PatientViewsProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 	|   US 02.01.01	|
 |Participating Actors 	|   Patient	|
 |Goal                 	|   Patient views the records for a problem	|
 |Trigger              	|   Patient clicks on a problem	|
-|Precondition         	|   Patient is logged in	|
+|Precondition         	|   Patient is logged in, is viewing the list of problems	|
 |Postcondition        	|   All the records and record details for a problem are displayed	|
 
 
@@ -113,6 +112,25 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |---	|---	|
 | 1 	|   User clicks on a problem	|
 | 2 	|   System displays an activity with a list of all the records for that problem, also showing details such as the title, description and photos	|
+
+-------------------------
+
+|Use Case Name        	|   ##.CareProviderViewsProblemRecords	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 02.01.01	|
+|Participating Actors 	|   Care provider, Patient	|
+|Goal                 	|   Care provider views the records for a patient's problem	|
+|Trigger              	|   Care provider clicks on a patient's problem	|
+|Precondition         	|   Care provider is logged in and is assigned to the patient, is viewing patient list	|
+|Postcondition        	|   All the records and record details for a patient's problem are displayed	|
+
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks on a patient	|
+| 2 	|   System shows that patient's problems	|
+| 3 	|   User clicks on a problem	|
+| 4 	|   System shows all the records for that problem, including relevant details such as title, description and photos	|
 
 -------------------------
 
@@ -266,26 +284,3 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 4	| System loses connectivity	|
 | 4.1 	| System toasts "No connection: Data is not synchronized!"	|
 | 4.2 	| Return to step 2	|
-
----------------------
-
-|Use Case Name        	| ##.MapShowingProblemRecords	|
-|----------------------	|---	|
-|Related Artifacts 	|  US 10.03.01	|
-|Participating Actors 	|  Patient, Care Provider 	|
-|Goal                 	|  View a map of all records for a patient 	|
-|Trigger              	|  User clicks "MAP" on a problem detail page	|
-|Precondition         	|  User has logged in successfully 	|
-|Postcondition        	|  Map showing all the records for a specific problem of a specific patient 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
-| 1 	| User clicks "MAP" button on a problem description page  	|
-| 2.0 	| System checks if it is connected to internet 	|
-| 2.1 	| System shows google map with dots showing each records	|
-
-| 	|  Exceptions	|
-|---	|---	|
-| 2.0	| System is not connected to internet	|
-| 2.1 	| System toasts "No connection: Try later for the Map View of the Record"	|
-| 2.2 	| Return to step 1	|

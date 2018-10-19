@@ -56,11 +56,11 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	|   ##.PatientViewsProblemList	|
 |----------------------	|---	|
 |Related Artifacts 	|   US 01.02.01	|
-|Participating Actors 	|   User	|
-|Goal                 	|   User views list of problems and their titles, dates and number of records	|
-|Trigger              	|   User clicks 'Problems' button	|
-|Precondition         	|   User is logged in	|
-|Postcondition        	|   The user's problems are displayed	|
+|Participating Actors 	|   Patient |
+|Goal                 	|   Patient views list of problems and their titles, dates and number of records	|
+|Trigger              	|   Patient clicks 'Problems' button	|
+|Precondition         	|   Patient is logged in	|
+|Postcondition        	|   The patient's problems are displayed	|
 
 | 	|  Basic Flow 	|
 |---	|---	|
@@ -95,6 +95,24 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 5 	| User enters description greater than 300 characters  	|
 | 5.1 	| System displays error message  	|
 | 5.2 	| Return to step 3  	|
+
+
+-------------------------
+
+|Use Case Name        	|   ##.PatientViewProblemRecords	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 02.01.01	|
+|Participating Actors 	|   Patient	|
+|Goal                 	|   Patient views the records for a problem	|
+|Trigger              	|   Patient clicks on a problem	|
+|Precondition         	|   Patient is logged in	|
+|Postcondition        	|   All the records and record details for a problem are displayed	|
+
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks on a problem	|
+| 2 	|   System displays an activity with a list of all the records for that problem, also showing details such as the title, description and photos	|
 
 -------------------------
 

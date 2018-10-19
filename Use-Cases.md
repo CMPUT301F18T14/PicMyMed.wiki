@@ -544,14 +544,14 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-Use Case Name        	| ##.PatientViewsRecordPhotos	|
+|Use Case Name        	| ##.PatientViewsRecordPhotos	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 09.02.01	|
 |Participating Actors 	|  Patient, Careprovider 	|
 |Goal                 	|  View a photograph attached to a record 	|
 |Trigger              	|  User selects a problem from the list of problems, a record, clicks on the "View all record pictures" icon, and selects a partciular photograph	|
 |Precondition         	|  User has logged in successfully and is viewing the history of problems; Careprovider has added the patient 	|
-|Postcondition        	|  All pictures in a problem are displayed in a slideshow format 	|
+|Postcondition        	|  A selected photograph of a record is displayed 	|
 
 | 	|  Basic Flow 	|
 |---	|---	|
@@ -565,4 +565,47 @@ Use Case Name        	| ##.PatientViewsRecordPhotos	|
 | 8		| System redirects to a new window and displays the photograph 	|
 
 -------------------------
+
+
+|Use Case Name        	| ##.AddGeoLocationToRecord	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 10.01.01	|
+|Participating Actors 	|  Patient 	|
+|Goal                 	|  Add a geolocation to a map for a record 	|
+|Trigger              	|  User selects a problem from the list of problems, a record, and clicks on the "Geolocation" icon 	|
+|Precondition         	|  User has logged in successfully and is viewing the history of problems 	|
+|Postcondition        	|  The geolocation is added to the record of a problem 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User selects a problem from the history of problems  	|
+| 2 	| System presents the user with the existing records of the problem 	|
+| 3 	| User selects a record from the history of records	|
+| 4		| System displays information of the record	|
+| 5		| User clicks the "Geolocation" icon	|
+| 6 	| System displays a map	|
+| 7		| User selects identifies and pinpoints a location 	|
+| 8		| System drops a pin at specified location 	|
+| 9 	| User hits save 	|
+| 10	| System adds geolocation to the record and redirects to th diaply of record information 	|
+
+-------------------------
+
+|Use Case Name        	| ##.ViewGeoLocationOfRecord	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 10.01.01	|
+|Participating Actors 	|  Patient 	|
+|Goal                 	|  View all geolocations of a record on a map 	|
+|Trigger              	|  User selects a problem from the list of problems, a record, and clicks on the "Geolocation" icon 	|
+|Precondition         	|  User has logged in successfully and is viewing the history of problems 	|
+|Postcondition        	|  All geolocations of a record are displayed on the map 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User selects a problem from the history of problems  	|
+| 2 	| System presents the user with the existing records of the problem 	|
+| 3 	| User selects a record from the history of records	|
+| 4		| System displays information of the record	|
+| 5		| User clicks the "Geolocation" icon	|
+| 6 	| System displays a map with all previous pinpointed locations	|
 

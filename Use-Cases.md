@@ -296,6 +296,22 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
+|Use Case Name        	|   ##.CareProviderViewsAssignedPatients	|
+|----------------------	|---	|
+|Related Artifacts 	|   US 06.01.01	|
+|Participating Actors 	|   Care Provider, Patients	|
+|Goal                 	|   View list of assigned patients	|
+|Trigger              	|   Care Provider clicks 'Patients' button	|
+|Precondition         	|   Care Provider is logged in	|
+|Postcondition        	|   List of assigned patients is displayed	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	|   User clicks 'Patients' button	|
+| 2 	|   System displays list of patients assigned to the care provider	|
+
+-------------------------
+
 |Use Case Name        	| ##.DataSynchronization	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 08.01.01	|

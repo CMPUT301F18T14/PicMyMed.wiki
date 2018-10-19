@@ -107,7 +107,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Precondition         	|   Patient is logged in, is viewing the list of problems	|
 |Postcondition        	|   All the records and record details for a problem are displayed	|
 
-
 | 	|  Basic Flow 	|
 |---	|---	|
 | 1 	|   User clicks on a problem	|
@@ -123,7 +122,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Trigger              	|   Care provider clicks on a patient's problem	|
 |Precondition         	|   Care provider is logged in and is assigned to the patient, is viewing patient list	|
 |Postcondition        	|   All the records and record details for a patient's problem are displayed	|
-
 
 | 	|  Basic Flow 	|
 |---	|---	|
@@ -245,6 +243,8 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 7.1	| System displays error message	|
 | 7.2 	| Return to step 6	|
 
+-------------------------
+
 |Use Case Name        	| ##.SearchingDatabaseUsingKeywords	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 04.01.01, US 04.02.01, US 04.02.02	|
@@ -277,8 +277,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 4.3.0	| System displays "Items not found" message	|
 | 4.3.1	| User chooses either to continue the search clicking on the search bar ( return to step 3.3) or to go back to the home page	|
 
-
-
+-------------------------
 
 |Use Case Name        	| ##.DataSynchronization	|
 |----------------------	|---	|

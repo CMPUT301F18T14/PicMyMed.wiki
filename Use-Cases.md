@@ -196,3 +196,29 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 4.3   | System could not found the keyword in the database	|
 | 4.3.0	| System displays "Items not found" message	|
 | 4.3.1	| User chooses either to continue the search clicking on the search bar ( return to step 3.3) or to go back to the home page	|
+
+
+
+
+|Use Case Name        	| ##.DataSynchronization	|
+|----------------------	|---	|
+|Related Artifacts 	|  US 08.01.01	|
+|Participating Actors 	|  Patient 	|
+|Goal                 	|  Saving the data on the device when offline and re-synchronizing the data on the web when online 	|
+|Trigger              	|  Patient clicks to save a new or an edited problem 	|
+|Precondition         	|  Patient has logged in successfully 	|
+|Postcondition        	|  Data is saved on the device and is ready for synchronization 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| Upon editing or adding a problem, user clicks "SAVE"  	|
+| 2.0 	| System saves the problem on the device and checks for internet connection 	|
+| 2.1 	| Upon internet connectivity, system requests the user if they want to synchronize the data	|
+| 3 	| User selects "YES"  	|
+| 4 	| System starts synchronizing the data, and toasts "Data is synchronized" upon completion  	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 4	| System loses connectivity	|
+| 4.1 	| System toasts "No connection: Data is not synchronized!"	|
+| 4.2 	| Return to step 2	|

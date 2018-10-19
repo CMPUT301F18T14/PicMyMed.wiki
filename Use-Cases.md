@@ -132,11 +132,9 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 5.2.2	        | User enters Title greater than 300 characters	|
 | 5.2.2.1 	| System displays error message	|
 | 5.2.2.2 	| Return to step 4	|
-
 | 5.3.3 	| User take more than 10 photos	|
 | 5.3.3.1 	| System displays error message, and does not store the photo	|
 | 5.3.3.2 	| Go to step 6.3.4	|
-
 | 6.3.2 	| System checks if the photo is under 65536 bytes	|
 | 6.3.2.1 	| If not, system prompts the user if they want to compress the image file with a warning of losing image quality	|
 | 6.3.2.2.1 	| User selects "OK"	|

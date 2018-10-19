@@ -266,3 +266,26 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 4	| System loses connectivity	|
 | 4.1 	| System toasts "No connection: Data is not synchronized!"	|
 | 4.2 	| Return to step 2	|
+
+---------------------
+
+|Use Case Name        	| ##.MapShowingProblemRecords	|
+|----------------------	|---	|
+|Related Artifacts 	|  US 10.03.01	|
+|Participating Actors 	|  Patient, Care Provider 	|
+|Goal                 	|  View a map of all records for a patient 	|
+|Trigger              	|  User clicks "MAP" on a problem detail page	|
+|Precondition         	|  User has logged in successfully 	|
+|Postcondition        	|  Map showing all the records for a specific problem of a specific patient 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User clicks "MAP" button on a problem description page  	|
+| 2.0 	| System checks if it is connected to internet 	|
+| 2.1 	| System shows google map with dots showing each records	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 2.0	| System is not connected to internet	|
+| 2.1 	| System toasts "No connection: Try later for the Map View of the Record"	|
+| 2.2 	| Return to step 1	|

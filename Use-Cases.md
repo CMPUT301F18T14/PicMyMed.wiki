@@ -609,3 +609,19 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 5		| User clicks the "Geolocation" icon	|
 | 6 	| System displays a map with all previous pinpointed locations	|
 
+
+-------------------------
+
+|Use Case Name        	| ##.ViewUserInformation	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 03.03.01 	|
+|Participating Actors 	|  Patient, Careprovider 	|
+|Goal                 	|  View contact information of a user 	|
+|Trigger              	|  User selects the username of a profile 	|
+|Precondition         	|  User has logged in successfully 	|
+|Postcondition        	|  A modal with contact information is displayed 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User selects the username of a profile  	|
+| 2 	| System displays the type of user and their contact information 	|

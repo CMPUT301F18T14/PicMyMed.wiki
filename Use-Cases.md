@@ -97,6 +97,28 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
+|Use Case Name        	|   # PatientDeletesRecord	|
+|----------------------	|---	|
+|Related Artifacts 	| US 01.04.01  	|
+|Participating Actors 	|  User 	|
+|Goal                 	|  Delete an existing record 	|
+|Trigger              	|  User clicks a record and selects delete 	|
+|Precondition         	|  User has logged in successfully and has created records  	|
+|Postcondition        	|  Selected record is deleted	|
+
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User clicks record to be deleted  	|
+| 2 	| System displays record  	|
+| 3 	| User clicks delete 	|
+| 4 	| System displays pop up asking the user to confirm to delete record 	|
+| 5 	| User clicks yes  	|
+| 6 	| System deletes record, updates record list and no longer displays that record  	|
+
+-------------------------
+
+
 |Use Case Name        	|   ##.PatientViewsProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 	|   US 02.01.01	|

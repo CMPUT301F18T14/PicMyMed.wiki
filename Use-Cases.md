@@ -254,7 +254,8 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 5 	| System opens camera with a transparent view of either the only image in the record or, if there’s multiple photos in the previous record then the selected record is displayed to assist user in taking a consistent image	|
 | 6 	| User takes photo  	|
 | 7 	| System shows user photo and asks if they would like to save or retake   	|
-| 8 	| User selects save    	|
+| 7.1	| User selects save, go to step 9    	|
+| 7.2	| User selects retake, return to step 5   	|
 | 9 	| System saves photo to record   	|
 | 10	| System displays a front and back body image and prompts user to select body location for photo  	|
 | 11	| User selects body location of photo from body image     	|
@@ -268,9 +269,8 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 	|  Exceptions	|
 |---	|---	|
 | 2	| There is no image in a previous record 	|
-| 2.1 	| System displays nothing and skips to step 5	|
-| 7	| User selects retake |
-| 7.1 	| System returns to step 5 |
+| 2.1 	| System doesn't display any photos and skips to step 5	|
+
 
 -------------------------
 

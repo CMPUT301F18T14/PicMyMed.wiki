@@ -237,7 +237,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	|   # PatientTakingConsistentPhotos	|
 |----------------------	|---	|
 |Related Artifacts 	|   US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 01.05.01, US 11.03.01|
-|Participating Actors 	|  User 	|
+|Participating Actors 	|  Patient 	|
 |Goal                 	|  To take similar pictures to view progression between records	|
 |Trigger              	|  User creates new record and adds a new photo 	|
 |Precondition         	|  User has logged in successfully and has selected record to add a photo too	|
@@ -379,7 +379,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	|   ##.CareProviderAddsAssignedPatient	|
 |----------------------	|---	|
 |Related Artifacts 	|   US 07.01.01	|
-|Participating Actors 	|   Care Provider, Patient	|
+|Participating Actors 	|   Care Provider, Patient '''I don't think Patient is an actor'''	|
 |Goal                 	|   Patient is added to a care provider's assigned patients	|
 |Trigger              	|   Care Provider clicks 'Add Patient'	|
 |Precondition         	|   Care Provider is logged in and is viewing the assigned patient list	|
@@ -403,7 +403,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	| ##.DataSynchronization	|
 |----------------------	|---	|
 |Related Artifacts 	|  US 08.01.01	|
-|Participating Actors 	|  Patient 	|
+|Participating Actors 	|  Patient ''' I think this would also be caregiver because they can add comments offline?'''	|
 |Goal                 	|  Saving the data on the device when offline and re-synchronizing the data on the web when online 	|
 |Trigger              	|  Patient clicks to save a new or an edited problem 	|
 |Precondition         	|  Patient has logged in successfully 	|

@@ -167,7 +167,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------
 
-|Use Case Name        	| #6. PatientAddsBodyLocationToRecord	|
+|Use Case Name        	| #7. PatientAddsBodyLocationToRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 01.05.01, US 02.02.01, US 02.04.01, US 11.03.01 |
 |Participating Actors 	|  Patient 	|
@@ -190,7 +190,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 ---------------------
 
 
-|Use Case Name        	| #6. PatientAddsTitleAndCommentToRecord	|
+|Use Case Name        	| #8. PatientAddsTitleAndCommentToRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 02.05.01, US 01.05.01, US 02.02.01 |
 |Participating Actors 	|  Patient 	|
@@ -210,7 +210,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	|   #7. PatientAddsPhotosToRecord	|
+|Use Case Name        	|   #9. PatientAddsPhotosToRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 01.05.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01|
 |Participating Actors 	|  Patient 	|
@@ -256,7 +256,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	|   #8. PatientViewsProblemRecords	|
+|Use Case Name        	|   #10. PatientViewsProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 		|   US 02.01.01	|
 |Participating Actors 	|   Patient	|
@@ -273,7 +273,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	|   #9. CareProviderViewsProblemRecords	|
+|Use Case Name        	|   #11. CareProviderViewsProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 		|   US 02.01.01	|
 |Participating Actors 	|   Care provider	|
@@ -292,26 +292,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-
-|Use Case Name        	|   #10. CareProviderAddsCommentRecordToProblem	|
-|----------------------	|---	|
-|Related Artifacts 		|   US 02.07.01	|
-|Participating Actors 	|   Care Provider	|
-|Goal                 	|   Care Provider adds comment to a patient's problem	|
-|Trigger              	|   Care Provider clicks 'Add Comment' button	|
-|Precondition         	|   Care provider is viewing a patient's problem records	|
-|Postcondition        	|   The new comment displays with the patient's problem records	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
-| 1 	|   User clicks 'Add Comment'	|
-| 2 	|   System prompts for a comment	|
-| 3 	|   User enters comment	|
-| 4 	|   System adds comment record to the patient's problem and displays the patient's problem records	|
-
--------------------------
-
-|Use Case Name        	| #11. PatientViewsProblemSlideShow	|
+|Use Case Name        	| #12. PatientViewsProblemSlideShow	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 02.10.01	|
 |Participating Actors 	|  Patient 	|
@@ -330,7 +311,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 
 
-|Use Case Name        	| #12. CreatingUserProfile	|
+|Use Case Name        	| #13. CreatingUserProfile	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 03.01.01, US 03.01.02, US 03.01.03	|
 |Participating Actors 	|  Patient, care provider 	|
@@ -361,7 +342,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	|   #13. PatientEditsContactInfo	|
+|Use Case Name        	|   #14. PatientEditsContactInfo	|
 |----------------------	|---	|
 |Related Artifacts 		|   US 03.02.01	|
 |Participating Actors 	|   Patient	|
@@ -379,7 +360,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #14. ViewUserInformation	|
+|Use Case Name        	| #15. ViewUserInformation	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 03.03.01 	|
 |Participating Actors 	|  Patient, Careprovider 	|
@@ -397,7 +378,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	| #15. SearchingDatabaseUsingKeywords	|
+|Use Case Name        	| #16. SearchingDatabaseUsingKeywords	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 04.01.01	|
 |Participating Actors 	|  Patient, care provider 	|
@@ -423,7 +404,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	| #15. SearchingDatabaseUsingGeolocation	|
+|Use Case Name        	| #17. SearchingDatabaseUsingGeolocation	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 04.02.01	|
 |Participating Actors 	|  Patient, care provider 	|
@@ -454,7 +435,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	| #15. SearchingDatabaseUsingBodyLocation	|
+|Use Case Name        	| #18. SearchingDatabaseUsingBodyLocation	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 04.03.01	|
 |Participating Actors 	|  Patient, care provider 	|
@@ -483,7 +464,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	|   #16. CareProviderViewsAssignedPatients	|
+|Use Case Name        	|   #19. CareProviderViewsAssignedPatients	|
 |----------------------	|---	|
 |Related Artifacts 		|   US 06.01.01	|
 |Participating Actors 	|   Care Provider	|
@@ -499,7 +480,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	|   #17. CareProviderAddsAssignedPatient	|
+|Use Case Name        	|   #20. CareProviderAddsAssignedPatient	|
 |----------------------	|---	|
 |Related Artifacts 		|   US 07.01.01	|
 |Participating Actors 	|   Care Provider	|
@@ -524,7 +505,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	| #18. CareProviderBrowsesProblems	|
+|Use Case Name        	| #21. CareProviderBrowsesProblems	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 07.02.01	|
 |Participating Actors 	|  Careprovider 	|
@@ -540,9 +521,9 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #19. CareProviderAddsCommentRecord	|
+|Use Case Name        	| #22. CareProviderAddsCommentRecord	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 07.03.01	|
+|Related Artifacts 		|  US 07.03.01, US 02.07.01	|
 |Participating Actors 	|  Careprovider 	|
 |Goal                 	|  Add a comment record 	|
 |Trigger              	|  Careprovider selects a problem from the list of problems, and clicks on add record	|
@@ -564,7 +545,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #20. DataSynchronization	|
+|Use Case Name        	| #23. DataSynchronization	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 08.01.01	|
 |Participating Actors 	|  Patient	|
@@ -590,7 +571,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 ---------------------
 
 
-|Use Case Name        	| #21. PatientViewsRecordPhotos	|
+|Use Case Name        	| #24. PatientViewsRecordPhotos	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 09.02.01	|
 |Participating Actors 	|  Patient, Careprovider 	|
@@ -613,7 +594,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 -------------------------
 
 
-|Use Case Name        	| #22. AddGeoLocationToRecord	|
+|Use Case Name        	| #25. AddGeoLocationToRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 10.01.01	|
 |Participating Actors 	|  Patient 	|
@@ -637,7 +618,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #23. ViewGeoLocationOfRecord	|
+|Use Case Name        	| #26. ViewGeoLocationOfRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 10.02.01, US 10.01.01|
 |Participating Actors 	|  Care Provider, Patient 	|
@@ -658,7 +639,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #24. MapShowingProblemRecords	|
+|Use Case Name        	| #27. MapShowingProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 10.03.01, US 10.01.01	|
 |Participating Actors 	|  Patient, Care Provider 	|
@@ -674,7 +655,6 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 
 -------------------------
-
 
 
 

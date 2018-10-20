@@ -1,5 +1,5 @@
-# Overview
-[[OverView]]
+# Table of Contents
+[[Overview]]
 
 [[Information about the pipeline]]
 

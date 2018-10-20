@@ -212,7 +212,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	|   #7. PatientAddsPhotosToRecord	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 01.05.01, US 11.03.01|
+|Related Artifacts 		|  US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 01.05.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  To take similar pictures to view progression between records	|
 |Trigger              	|  User creates new record and adds a new photo 	|
@@ -399,35 +399,87 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	| #15. SearchingDatabaseUsingKeywords	|
 |----------------------	|---	|
-|Related Artifacts 	|  US 04.01.01, US 04.02.01, US 04.02.02	|
+|Related Artifacts 		|  US 04.01.01	|
 |Participating Actors 	|  Patient, care provider 	|
-|Goal                 	|  Search problems or records by keywords and filters 	|
-|Trigger              	| User enters the keyword for searching the item in the database 	|
-|Precondition         	| Patient has logged in successfully, and is on the search option page  	|
+|Goal                 	|  Search problems or records by keywords, body location, geolocation	|
+|Trigger              	|  User enters the keyword for searching the item in the database 	|
+|Precondition         	|  User has logged in successfully  	|
 |Postcondition        	|  Items with specific keyword and filters being displayed 	|
 
 | 	|  Basic Flow 	|
 |---	|---	|
-| 1 	| User clicks on the option 	|
+| 1 	| User clicks on the search icon 	|
 | 2 	| System prompts the search bar with a drop down list of optional filters	|
-| 3.0	| User clicks on drop down filter option 	|
-| 4.0 	| System shows two filtering option, "Geo-location", and "Body-location"  	|
-| 3.1.1	| User clicks on geo-location	|
-| 4.1.1	| System prompts the user to enter a location name	|
-| 3.1.2	| User enters a location name and clicks "OK"	|
-| 4.1.2	| System returns to step 2 	|
-| 3.2.1	| User clicks on body-location	|
-| 4.2.1	| System prompts the user to enter a location name	|
-| 3.2.2	| User enters a location name and clicks "OK"	|
-| 4.2.2	| System returns to step 2 	|
-| 3.3	| User enters the keyword in the search bar and clicks the "Search icon"	|
-| 4.3	| System returns the requested items containing the keyword and the optional filters	|
+| 3		| User enters the keyword in the search bar 	|
+| 4		| User clicks the "Search icon" 	|
+| 5		| System returns the requested items containing the keyword	|
 
 | 	|  Exceptions	|
 |---	|---	|
-| 4.3   | System could not found the keyword in the database	|
-| 4.3.0	| System displays "Items not found" message	|
-| 4.3.1	| User chooses either to continue the search clicking on the search bar ( return to step 3.3) or to go back to the home page	|
+| 4		| System could not found the keyword in the database	|
+| 4.1	| System displays "Items not found" message	|
+| 4.2	| Go to step 2	|
+
+-------------------------
+
+
+|Use Case Name        	| #15. SearchingDatabaseUsingGeolocation	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 04.02.01	|
+|Participating Actors 	|  Patient, care provider 	|
+|Goal                 	|  Search problems or records by geolocation	|
+|Trigger              	|  User enters a location for searching a geolocation 	|
+|Precondition         	|  User has logged in successfully  	|
+|Postcondition        	|  Items matching geolocation are displayed 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User clicks on the search icon 	|
+| 2 	| System prompts the search bar with a drop down list of optional filters	|
+| 3		| User clicks on drop down filter option 	|
+| 4		| System shows two filtering option, "Geo-location", and "Body-location"  	|
+| 5		| User clicks on geo-location	|
+| 6		| System prompts the user to enter a location name	|
+| 7		| User enters a location name and clicks "OK"	|
+| 8		| User clicks the "Search icon" 	|
+| 9		| System returns the requested items containing the keyword	|
+
+
+| 	|  Exceptions	|
+|---	|---	|
+| 8		| System could not found the keyword in the database	|
+| 8.1	| System displays "Items not found" message	|
+| 8.2	| Go to step 2	|
+
+-------------------------
+
+
+|Use Case Name        	| #15. SearchingDatabaseUsingBodyLocation	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 04.03.01	|
+|Participating Actors 	|  Patient, care provider 	|
+|Goal                 	|  Search problems or records by body location	|
+|Trigger              	|  User selects a body location 	|
+|Precondition         	|  User has logged in successfully  	|
+|Postcondition        	|  Items matching body location are displayed 	|
+
+| 	|  Basic Flow 	|
+|---	|---	|
+| 1 	| User clicks on the search icon 	|
+| 2 	| System prompts the search bar with a drop down list of optional filters	|
+| 3		| User clicks on drop down filter option 	|
+| 4		| System shows two filtering option, "Geo-location", and "Body-location"  	|
+| 5		| User clicks on "Body-location"	|
+| 6		| System prompts the user to select a body location on a cut-out doll	|
+| 7		| User selects a location and clicks "OK"	|
+| 8		| User clicks the "Search icon" 	|
+| 9		| System returns the requested items containing the keyword	|
+
+| 	|  Exceptions	|
+|---	|---	|
+| 8		| System could not found the location in the database	|
+| 8.1	| System displays "Items not found" message	|
+| 8.2	| Go to step 2	|
 
 -------------------------
 
@@ -604,53 +656,21 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 6 	| System displays a map with all pinpointed locations for that record	|
 
 
+-------------------------
 
-|Use Case Name        	| ##.MapShowingProblemRecords	|
+|Use Case Name        	| #24. MapShowingProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 10.03.01, US 10.01.01	|
 |Participating Actors 	|  Patient, Care Provider 	|
-|Goal                 	|  View a map of all records for a patient 	|
+|Goal                 	|  View a map of all geolocations for patient problems 	|
 |Trigger              	|  User clicks "MAP" on a problem detail page	|
 |Precondition         	|  User has logged in successfully 	|
-|Postcondition        	|  Map showing all the records for a specific problem of a specific patient 	|
+|Postcondition        	|  Map showing all the records of a specific patient 	|
 
 | 	|  Basic Flow 	|
 |---	|---	|
-| 1 	| User clicks "MAP" button on a problem description page  	|
-| 2.0 	| System checks if it is connected to internet 	|
-| 2.1 	| System shows map with dots showing each records	|
-
-| 	|  Exceptions	|
-|---	|---	|
-| 2.0	| System is not connected to internet	|
-| 2.1 	| System toasts "No connection: Try later for the Map View of the Record"	|
-| 2.2 	| Return to step 1	|
-
--------------------------
-
-|Use Case Name        	|   ##.TakeBodyLocationPhoto	|
-|----------------------	|---	|
-|Related Artifacts 		|   US 11.01.01	|
-|Participating Actors 	|   Patient	|
-|Goal                 	|   Take a photo with a link to a body location	|
-|Trigger              	|   Patient clicks 'Add Photo' button	|
-|Precondition         	|   Patient is creating or editing a record	|
-|Postcondition        	|   The record is displayed with options to continue editing or adding	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
-| 1 	|   User clicks 'Add Photo' button	|
-| 2 	|   System displays camera	|
-| 3 	|   User takes photo	|
-| 4 	|   System displays a body cutout image	|
-| 5 	|   User clicks on a location on the image	|
-| 6 	|   System asks user if they would like to take a photo of the back	|
-| 7	|   User clicks 'Yes'	|
-| 8	|   System displays camera	|
-| 9	|   User takes photo	|
-| 10	|   System displays the a cutout image of the backside of a body	|
-| 11	|   User clicks on a location on the image	|
-| 12	|   System displays main Add/Edit record activity	|
+| 1 	| User clicks "Map" button on the patient's problem history list  	|
+| 2 	| System shows map with pinpoints showing all record	|
 
 
 -------------------------

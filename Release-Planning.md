@@ -15,7 +15,6 @@ _Focus is to develop a professional and relevant project name and establish grou
 
 | **Tasks**      |    **Priority**             |    **Assigned To**          |
 |----------------|-----------------------------|-----------------------------|
-|      |              |              |
 |   Come up with Project Name    |      1          |     All Members        |
 |   Create Git Repository   |         1       |      Shawna       |
 |   All Members Connect and Commit to Repo   |       1         |      All Members       |

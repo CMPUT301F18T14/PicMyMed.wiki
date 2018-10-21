@@ -1,6 +1,15 @@
 **user:** a person who makes use of a computer\
 https://www.collinsdictionary.com/dictionary/english/user
 
+**system:** didnt find a good definition i liked\
+FILL IN LINK 
+
+**patient:** A person receiving or registered to receive medical treatment\
+https://en.oxforddictionaries.com/definition/patient
+
+**care provider :** any individual, institution, or agency that provides health services to health care consumers\
+https://medical-dictionary.thefreedictionary.com/health+care+provider
+
 **record:** a group of data or piece of information preserved as a unit in machine-readable form\
 https://www.collinsdictionary.com/dictionary/english/record
 

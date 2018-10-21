@@ -1,12 +1,15 @@
+**Release Planning**
+This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. Priority is assigned as followed: **1** - High priority (must be done for this release), **2** - priority (should be done for this release), **3** - Low priority (beneficial if done for this release), **4** - not a priority (if there is time can be implemented for release).
+
 |  **Project Part 3 (OOAD)**                  |                 |              |                 |
 |---------------------------------------------|-----------------|--------------|-----------------|
 |  **Due – November 2, 2018**                 |                 |              |                 |
 | **Halfway Meeting – October 26, 2018**      |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |                                             |                 |              |                 |
-| UML                                         |                 | Required     |                 |
-| Unit Test                                   |                 | Required     |                 |
-| Basic Classes                               |                 | Required     |                 |
+| UML                                         |                 | 1 Required     |                 |
+| Unit Test                                   |                 | 1 Required     |                 |
+| Basic Classes                               |                 | 1 Required     |                 |
 | Creating User Profile                       | UC 13            |              |                 |
 | Adding problems                             | UC 1            |              |                 |
 | Adding Records                              | UC 5            |              |                 |
@@ -20,7 +23,7 @@
 | **Half-Way Meeting – November 11, 2018**    |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |                                             |                 |              |                 |
-| Basic server connectivity                   |                 | Required     |                 |
+| Basic server connectivity                   |                 | 1 Required     |                 |
 | DataSynchronization                         | UC 23           |              |                 |
 | Patient edits problem                       | UC 3            |              |                 |
 | Patient deletes records                     | UC 4            |              |                 |

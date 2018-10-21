@@ -369,9 +369,7 @@
 |Trigger              	|  User selects a body location 	|
 |Precondition         	|  User has logged in successfully  	|
 |Postcondition        	|  Items matching body location are displayed 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
 | 2 	| System prompts the search bar with a drop down list of optional filters	|
 | 3		| User clicks on drop down filter option 	|
@@ -431,9 +429,7 @@
 |Trigger              	|  Care provider selects a patient profile	|
 |Precondition         	|  Care provider has logged in successfully,, has added the patient and is browsing all assigned patients 	|
 |Postcondition        	|  All problems of a patient are displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a patient  	|
 | 2		| System displays the history of all problems added for the patient	|
 

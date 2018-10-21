@@ -3,6 +3,7 @@
 |  **Due – November 2, 2018**                 |                 |              |                 |
 | **Halfway Meeting – October 26, 2018**      |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
+|                                             |                 |              |                 |
 | UML                                         |                 | Required     |                 |
 | Unit Test                                   |                 | Required     |                 |
 | Basic Classes                               |                 | Required     |                 |
@@ -18,6 +19,7 @@
 | **Due – November 20, 2018**                 |                 |              |                 |
 | **Half-Way Meeting – November 11, 2018**    |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
+|                                             |                 |              |                 |
 | Basic server connectivity                   | UC              | Required     |                 |
 | DataSynchronization                         | UC              |              |                 |
 | Patient edits problem                       | UC 3            |              |                 |
@@ -43,6 +45,7 @@
 | **Due – December 3, 2018**                  |                 |              |                 |
 | **Halfway Meeting – November 26, 2018**     |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
+|                                             |                 |              |                 |
 | Patient views problem slideshow             | UC              |              |                 |
 | MapShowingProblemRecord                     |                 |              |                 |
 | Beautification                              |                 |              |                 |

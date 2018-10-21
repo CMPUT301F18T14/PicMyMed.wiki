@@ -1,4 +1,4 @@
--------------------------
+
 
 |Use Case Name        	| #1. PatientRecordsProblem	|
 |----------------------	|---	|

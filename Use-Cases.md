@@ -594,7 +594,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #26. ViewGeoLocationOfRecord	|
+|Use Case Name        	| #25. ViewGeoLocationOfRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 10.02.01, US 10.01.01|
 |Participating Actors 	|  Care Provider, Patient 	|
@@ -615,7 +615,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 -------------------------
 
-|Use Case Name        	| #27. MapShowingProblemRecords	|
+|Use Case Name        	| #26. MapShowingProblemRecords	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 10.03.01, US 10.01.01	|
 |Participating Actors 	|  Patient, Care Provider 	|

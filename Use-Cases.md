@@ -508,10 +508,10 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	| #21. CareProviderBrowsesProblems	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 07.02.01	|
-|Participating Actors 	|  Careprovider 	|
+|Participating Actors 	|  Care provider 	|
 |Goal                 	|  View a patients problem(s) 	|
-|Trigger              	|  Caregiver selects a patient profile	|
-|Precondition         	|  Careprovider has logged in successfully and has added the patient  	|
+|Trigger              	|  Care provider selects a patient profile	|
+|Precondition         	|  Care provider has logged in successfully and has added the patient  	|
 |Postcondition        	|  All problems of a patient are displayed	|
 
 | 	|  Basic Flow 	|
@@ -614,7 +614,8 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 | 7		| User selects identifies and pinpoints a location 	|
 | 8		| System drops a pin at specified location 	|
 | 9 	| User hits save 	|
-| 10	| System adds geolocation to the record and redirects to th diaply of record information 	|
+| 10	| System adds geolocation to the record and **redirects to th diaply of record information** 	|
+>> Not sure what the last line here is supposed to say<<
 
 -------------------------
 

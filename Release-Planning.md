@@ -1,6 +1,6 @@
-| **Project Part 3 (OOAD)**                   |                 |              |                 |
+|  **Project Part 3 (OOAD)**                  |                 |              |                 |
 |---------------------------------------------|-----------------|--------------|-----------------|
-| **Due – November 2, 2018**                  |                 |              |                 |
+|  **Due – November 2, 2018**                 |                 |              |                 |
 | **Halfway Meeting – October 26, 2018**      |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 | UML                                         |                 | Required     |                 |
@@ -44,6 +44,5 @@
 | **Halfway Meeting – November 26, 2018**     |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 | Patient views problem slideshow             | UC              |              |                 |
-|                                             | UC              |              |                 |
 | MapShowingProblemRecord                     |                 |              |                 |
 | Beautification                              |                 |              |                 |

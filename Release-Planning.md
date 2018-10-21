@@ -107,3 +107,4 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | View map of problem records               | UC 26           |       1       |                 |
 | ADD IN WOW FACTOR              | UC 18           |       1       |                 |
 | Beautification                              |                 |      1        |                 |
+| Wow Factor - Call and email patient from app |                 |      2        |                 |

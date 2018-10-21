@@ -8,8 +8,7 @@
 |Trigger              	|  Patient clicks add a new problem 	|
 |Precondition         	|  Patient has logged in successfully 	|
 |Postcondition        	|  New problem is created, and problems are displayed 	|
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow	|  |
 | 1 	| User select add new problem  	|
 | 2 	| System prompts user to enter Title, Date Started and Brief Description  	|
 | 3		| User enters Title 	|
@@ -17,9 +16,7 @@
 | 5		| User enters Description 	|
 | 6		| User clicks submit to add problem 	|
 | 7 	| System adds new problem to list of problems and displays list of problems  	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| **Exceptions**	|  |
 | 3		| User enters Title greater than 30 characters	|
 | 3.1 	| System displays error message	|
 | 3.2 	| Return to step 3	|

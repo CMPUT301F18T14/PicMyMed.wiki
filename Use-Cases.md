@@ -534,5 +534,37 @@
 
 -------------------------
 
+|Use Case Name        	| #27. CareProviderCallsPatient	|
+|----------------------	|---	|
+|Related Artifacts 		|  	|
+|Participating Actors 	|  Care Provider 	|
+|Goal                 	|  Care provider calls patient 	|
+|Trigger              	|  User clicks on patient's phone number	|
+|Precondition         	|  User has logged in and has added patients	|
+|Postcondition        	|  Phone call is initiated to patient 	|
+| **Basic Flow** 	| **Description** 	|
+| 1 	| User clicks on a patient   	|
+| 2 	| System displays patient's contact info and problems |
+| 3 	| User clicks on patient's phone number |
+| 4 	| System opens phone application and dials patient's number |
 
 
+-------------------------
+
+
+|Use Case Name        	| #28. CareProviderEmailsPatient	|
+|----------------------	|---	|
+|Related Artifacts 		|  	|
+|Participating Actors 	|  Care Provider 	|
+|Goal                 	|  Care provider emails patient 	|
+|Trigger              	|  User clicks on patient's email	|
+|Precondition         	|  User has logged in and has added patients	|
+|Postcondition        	|  Email is initiated to patient 	|
+| **Basic Flow** 	| **Description** 	|
+| 1 	| User clicks on a patient   	|
+| 2 	| System displays patient's contact info and problems |
+| 3 	| User clicks on patient's email |
+| 4 	| System opens phone application and dials patient's number |
+
+
+-------------------------

@@ -26,7 +26,7 @@
 | Patient deletes records                     | UC 4            |              |                 |
 | Patient adds geo-location to record         | UC 6, 22        |              |                 |
 | View Geo Location                           | UC 26           |              |                 |
-| Patient adds body-location to record        | UC              |              |                 |
+| Patient adds body-location to record        | UC 7            |              |                 |
 | Patients add title and comment to record    | UC 1            |              |                 |
 | Patient adds photos to record               | UC 9            |              |                 |
 | Care – Provider views patient records       | UC 11           |              |                 |

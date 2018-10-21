@@ -564,8 +564,24 @@
 | 1 	| User clicks on a patient   	|
 | 2 	| System displays the patient's contact info and problems |
 | 3 	| User clicks on patient's email |
-| 4 	| System opens email application and sends the patient an email |
+| 4 	| System opens email application and creates a new email with subject being the problem name |
 
 
 -------------------------
-Test
+
+|Use Case Name            | #30. PatientRecievesNotification    |
+|----------------------    |---    |
+|Related Artifacts         |      |
+|Participating Actors     |  Patient, Care provider     |
+|Goal                     |  Patient recieves an app notification that the care provider has added a comment to their problem    |
+|Trigger                  |  Care provider has added a comment    |
+|Precondition             |  Patient has enabled push notifications and has an existing problem   |
+|Postcondition            |  The app sends a push notification that a comment has been added      |
+| **Basic Flow**     | **Description**     |
+| 1     | Care provider adds a comment to the patient       |
+| 2     | System adds comment to patient's problem |
+| 3     | System initiates app notification to the patient  |
+| 4     | Patient receives notification they have a new comment |
+
+
+-------------------------

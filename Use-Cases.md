@@ -147,7 +147,7 @@
 |Goal                 	|  Adding body location to a record 	|
 |Trigger              	|  Patient is editing a record and clicks the "Body location" icon	|
 |Precondition         	|  Patient has logged in successfully, and is viewing edit record details 	|
-|Postcondition        	|  The body location is associated to a record 	|
+|Postcondition        	|  The body location(s) is associated to a record 	|
 |Extends 				|  #5. PatientAddsRecordsToProblems	|
 
 | 	|  Basic Flow 	|
@@ -157,7 +157,7 @@
 | 3		| User identifies and selects body location(s)	|
 | 4		| System highlight location(s)	|
 | 5 	| User hits save 	|
-| 6		| System adds body location to the record and displays record information 	|
+| 6		| System adds body location(s) to the record and displays record information 	|
 
 
 ---------------------
@@ -203,7 +203,7 @@
 | 7 	| User takes photo  	|
 | 8 	| System shows user photo and asks if they would like to save or retake   	|
 | 8.1	| User selects save, go to step 8    	|
-| 8.2	| User selects retake, return to step 5   	|
+| 8.2	| User selects retake, return to step 6   	|
 | 9 	| System saves photo to record   	|
 | 10	| System displays a front and back body image and prompts user to select body location for photo  	|
 | 11	| User selects body location of photo from body image     	|
@@ -215,7 +215,7 @@
 | 	|  Exceptions	|
 |---	|---	|
 | 1		| Record contains 10 photos 	|
-| 1.1	| System display error message, go to step 13	|
+| 1.1	| System display error message, go to step 14	|
 | 2		| There is no image in a previous record 	|
 | 2.1 	| System doesn't display any photos and skips to step 5	|
 | 8		| Photo is larger than 65536 bytes 	|

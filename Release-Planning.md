@@ -100,7 +100,7 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |---------------------------------------------|-----------------|--------------|-----------------|
 |                                             |                 |              |                 |
-| Patient views problem slideshow             | UC 12           |              |                 |
+| Patient views problem slideshow             | UC 12           |       1       |                 |
 | Search database by keyword                  | UC 16           |       1       |                 |
 | Search database by geolocation              | UC 17           |       1       |                 |
 | Search database by body location              | UC 18           |       1       |                 |

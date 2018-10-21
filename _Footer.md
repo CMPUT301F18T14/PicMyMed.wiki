@@ -1,4 +1,4 @@
-| **Project Part 3 (OOAD)**                                                                      |
+| **Project Part 3 (OOAD)**                   |                 |              |                 |
 |---------------------------------------------|-----------------|--------------|-----------------|
 | **Due – November 2, 2018**                  |                 |              |                 |
 | **Halfway Meeting – October 26, 2018**      |                 |              |                 |
@@ -12,7 +12,9 @@
 | Adding patients                             |                 |              |                 |
 | Basic UI?                                   |                 |              |                 |
 | Patient Views problem records               |                 |              |                 |
+
 | **Project Part 4 (Half-Way Prototype)**     |                 |              |                 |
+|---------------------------------------------|-----------------|--------------|-----------------|
 | **Due – November 20, 2018**                 |                 |              |                 |
 | **Half-Way Meeting – November 11, 2018**    |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
@@ -35,7 +37,9 @@
 | Care                                        | UC 19, 10       |              |                 |
 | Patient takes body location photo           |                 |              |                 |
 | Basic ElasticSearch                         |                 |              |                 |
+
 | **Project Part 5 (Final Prototype)**        |                 |              |                 |
+|---------------------------------------------|-----------------|--------------|-----------------|
 | **Due – December 3, 2018**                  |                 |              |                 |
 | **Halfway Meeting – November 26, 2018**     |                 |              |                 |
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |

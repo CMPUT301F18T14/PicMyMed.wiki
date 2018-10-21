@@ -26,7 +26,6 @@
 
 -------------------------
 
--------------------------
 
 |Use Case Name        	|   #2. PatientViewsProblemList	|
 |----------------------	|---	|
@@ -36,9 +35,7 @@
 |Trigger              	|   Patient clicks 'Problems' button or is on the homescreen	|
 |Precondition         	|   Patient is logged in and has problems	|
 |Postcondition        	|   The patient's problems are displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks 'Problems' button	|
 | 2 	|   System displays activity with all the problems, their titles, their dates and their number of records	|
 
@@ -52,9 +49,7 @@
 |Trigger              	|  Patient selects a problem from the list of problems	|
 |Precondition         	|  Patient has logged in successfully, and is viewing the list of problems 	|
 |Postcondition        	|  The problem is modified 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User select a problem from the list of problems  	|
 | 2 	| System presents the user with the existing details (title, date, description, records)  	|
 | 3 	| User clicks the respective field to edit	|
@@ -62,9 +57,7 @@
 | 5 	| User modifies field 	|
 | 6 	| User clicks save 		|
 | 7		| System updates the details and displays the problem list  	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| **Exceptions**	|  **Description**|
 | 6		| User enters "Title" greater than 30 characters	|
 | 6.1 	| System displays error message	|
 | 6.2 	| Return to step 4	|
@@ -82,18 +75,14 @@
 |Trigger              	|  User clicks a record and selects delete 	|
 |Precondition         	|  User has logged in successfully, and is viewing a problem with existing records  	|
 |Postcondition        	|  Selected record is deleted	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks record to be deleted  	|
 | 2 	| System displays record  	|
 | 3 	| User clicks delete 	|
 | 4 	| System displays pop up asking the user to confirm to delete record 	|
 | 5 	| User clicks yes  	|
 | 6 	| System deletes record, updates record list and no longer displays that record  	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| **Exceptions** 	| **Description** 	|
 | 5		| User presses cancel or action is interrupted	|
 | 5.1 	| Go to step 1	|
 
@@ -107,9 +96,7 @@
 |Trigger              	|  Patient selects a problem from the list of problems, and clicks on add record	|
 |Precondition         	|  Patient has logged in successfully, and has selected a problem  	|
 |Postcondition        	|  The record is added to the specific problem 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks the add record option	|
 | 2 	| System displays record details 	|
 | 3		| User enters optional fields 	|
@@ -128,9 +115,7 @@
 |Precondition         	|  Patient has logged in successfully, and is viewing edit record details 	|
 |Postcondition        	|  The geolocation is associated to a record 	|
 |Extends 				|  #5. PatientAddsRecordsToProblems	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1		| User clicks the "Geolocation" icon	|
 | 2 	| System displays a map	|
 | 3		| User identifies and pinpoints a location 	|
@@ -149,9 +134,7 @@
 |Precondition         	|  Patient has logged in successfully, and is viewing edit record details 	|
 |Postcondition        	|  The body location(s) is associated to a record 	|
 |Extends 				|  #5. PatientAddsRecordsToProblems	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1		| User clicks the "Body location" icon	|
 | 2 	| System displays a paper-cut out doll of front and back	|
 | 3		| User identifies and selects body location(s)	|
@@ -172,9 +155,7 @@
 |Precondition         	|  Patient has logged in successfully, and is viewing edit record details 	|
 |Postcondition        	|  The title and comment is associated to a record 	|
 |Extends 				|  #5. PatientAddsRecordsToProblems	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1		| User clicks a record	|
 | 2 	| System displays record details	|
 | 3		| User modifies title and comment	|
@@ -191,9 +172,7 @@
 |Trigger              	|  User creates new record and adds a new photo 	|
 |Precondition         	|  User has logged in successfully and has selected record to add a photo to	|
 |Postcondition        	|  Record contains a photo that has a consistent style with previous photos	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User selects add a new photo to record 	|
 | 2 	| System shows previous record's photos so user can see style	|
 | 3 	| If there’s multiple photos for the previous record, system prompts user to select photo that they would like to compare to  	|
@@ -210,10 +189,7 @@
 | 12	| System saves the body location user selected for that photo     	|
 | 13	| System saves the photo to the record     	|
 | 14 	| System displays record details	|
-
-
-| 	|  Exceptions	|
-|---	|---	|
+| **Exceptions** 	| **Description** 	|
 | 1		| Record contains 10 photos 	|
 | 1.1	| System display error message, go to step 14	|
 | 2		| There is no image in a previous record 	|
@@ -237,9 +213,7 @@
 |Trigger              	|   Patient clicks on a problem	|
 |Precondition         	|   Patient is logged in, is viewing the list of problems	|
 |Postcondition        	|   All the records and record details for a problem are displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks on a problem	|
 | 2 	|   System displays a list of all the records for that problem, showing details such as the title, description and photos	|
 
@@ -254,9 +228,7 @@
 |Trigger              	|   Care provider clicks on a patient's problem	|
 |Precondition         	|   Care provider is logged in and is assigned to the patient, is viewing patient list	|
 |Postcondition        	|   All the records and record details for a patient's problem are displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks on a patient	|
 | 2 	|   System shows that patient's problems	|
 | 3 	|   User clicks on a problem	|
@@ -273,9 +245,7 @@
 |Trigger              	|  Patient selects a problem from the list of problems, and clicks on the slideshow icon	|
 |Precondition         	|  Patient has logged in successfully and has problem(s) 	|
 |Postcondition        	|  All pictures in a problem are displayed in a slideshow format 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a problem from the history of problems  	|
 | 2		| User clicks the "Slideshow" icon	|
 | 3 	| System redirects to a new window and displays all the pictures consecutively with a time interval between each one 	|
@@ -292,9 +262,7 @@
 |Trigger              	|  User opens the application and selects creates new profile	|
 |Precondition         	|  User has the application opened	|
 |Postcondition        	|  User profile is created 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| System prompts "Login" or "Signup" 	|
 | 2		| User chooses "Signup" 	|
 | 3 	| System asks the user if they are a patient or a care provider  	|
@@ -306,9 +274,7 @@
 | 9		| System saves the email address, and prompts the user to enter their phone number 	|
 | 10	| User enters the phone number and clicks "OK" 	|
 | 11	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| **Exceptions** 	| **Description** 	|
 | 6     | User enters userid greater than 8 characters	|
 | 6.1	| System displays error message	|
 | 6.2 	| Return to step 6	|
@@ -323,9 +289,7 @@
 |Trigger              	|   Patient clicks 'Edit' button	|
 |Precondition         	|   Patient is viewing their profile	|
 |Postcondition        	|   Patient's profile with updated contact info is displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	|   Patient clicks 'Edit' button beside their contact info	|
 | 2 	|   System prompts for new email and phone number	|
 | 3 	|   User enters updated email and phone number	|
@@ -341,9 +305,7 @@
 |Trigger              	|  User selects the username of a profile 	|
 |Precondition         	|  User has logged in successfully 	|
 |Postcondition        	|  Contact information is displayed 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User selects username  	|
 | 2 	| System displays the type of user and their contact information 	|
 
@@ -359,18 +321,14 @@
 |Trigger              	|  User enters the keyword for searching the item in the database 	|
 |Precondition         	|  User has logged in successfully  	|
 |Postcondition        	|  Items with specific keyword and filters being displayed 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
 | 2 	| System prompts the search bar with a drop down list of optional filters	|
 | 3		| User enters the keyword in the search bar 	|
 | 4		| User clicks the "Search icon" 	|
 | 5		| System returns the requested items containing the keyword	|
-
-| 	|  Exceptions	|
-|---	|---	|
-| 4		| System could not found the keyword in the database	|
+| **Exceptions** 	| **Description** 	|
+| 4		| System could not find the keyword in the database	|
 | 4.1	| System displays "Items not found" message	|
 | 4.2	| Go to step 2	|
 
@@ -385,9 +343,7 @@
 |Trigger              	|  User enters a location for searching a geolocation 	|
 |Precondition         	|  User has logged in successfully  	|
 |Postcondition        	|  Items matching geolocation are displayed 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
 | 2 	| System prompts the search bar with a drop down list of optional filters	|
 | 3		| User clicks on drop down filter option 	|
@@ -396,11 +352,8 @@
 | 6		| System prompts the user to enter a location name	|
 | 7		| User enters a location name and clicks "OK"	|
 | 8		| User clicks the "Search icon" 	|
-| 9		| System returns the requested items containing the keyword	|
-
-
-| 	|  Exceptions	|
-|---	|---	|
+| 9		| System returns the requested items containing the location filter|
+| **Exceptions** 	| **Description** 	|
 | 8		| System could not found the keyword in the database	|
 | 8.1	| System displays "Items not found" message	|
 | 8.2	| Go to step 2	|
@@ -427,10 +380,8 @@
 | 6		| System prompts the user to select a body location on a cut-out doll	|
 | 7		| User selects a location and clicks "OK"	|
 | 8		| User clicks the "Search icon" 	|
-| 9		| System returns the requested items containing the keyword	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| 9		| System returns the requested items containing the body location filter|
+| **Exceptions** 	| **Description** 	|
 | 8		| System could not found the location in the database	|
 | 8.1	| System displays "Items not found" message	|
 | 8.2	| Go to step 2	|
@@ -445,9 +396,7 @@
 |Trigger              	|   Care Provider clicks 'Patients' button	|
 |Precondition         	|   Care Provider is logged in	|
 |Postcondition        	|   List of assigned patients is displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks 'Patients' button	|
 | 2 	|   System displays list of patients assigned to the care provider	|
 
@@ -461,16 +410,12 @@
 |Trigger              	|   Care Provider clicks 'Add Patient'	|
 |Precondition         	|   Care Provider is logged in and patient has a profile	|
 |Postcondition        	|   Patient is assigned to Care Provider and patient list is displayed	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks 'Add Patient'	|
 | 2 	|   System prompts for new patient's user id	|
 | 3 	|   User enters patient's user id	|
 | 4 	|   System adds patient to Care Provider's patient list and displays the list	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| **Exceptions** 	| **Description** 	|
 | 3		| User enters invalid user id	|
 | 3.1 	| System displays error message	|
 | 3.2 	| Return to step 2	|
@@ -484,7 +429,7 @@
 |Participating Actors 	|  Care provider 	|
 |Goal                 	|  View a patients problem(s) 	|
 |Trigger              	|  Care provider selects a patient profile	|
-|Precondition         	|  Care provider has logged in successfully and has added the patient  	|
+|Precondition         	|  Care provider has logged in successfully,, has added the patient and is browsing all assigned patients 	|
 |Postcondition        	|  All problems of a patient are displayed	|
 
 | 	|  Basic Flow 	|
@@ -500,12 +445,10 @@
 |Participating Actors 	|  Care provider 	|
 |Goal                 	|  Add a comment record 	|
 |Trigger              	|  Care provider selects a problem from the list of problems, and clicks on add record	|
-|Precondition         	|  Care provider has logged in successfully and has added the patient 	|
+|Precondition         	|  Care provider has logged in successfully, has added the patient, is on the patient profile |
 |Postcondition        	|  The comment record is added to the specific problem 	|
 |Extends				|  #18. CareProviderBrowsesProblems 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1		| System displays the history of all problems added for the patient 	|
 | 2		| User selects a problem 	|
 | 3		| System displays a history of all records added for the problem 	|
@@ -527,16 +470,12 @@
 |Precondition         	|  Patient has logged in successfully and is offline 	|
 |Postcondition        	|  Data is saved on the device and is ready for synchronization 	|
 |Includes				|  #1. PatientRecordsProblem, #5. PatientAddsRecordsToProblems 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User has incorporated some changes  	|
 | 2 	| System saves the changes on the device and checks for internet connection 	|
 | 3 	| Upon internet connectivity 	|
-| 4 	| System starts synchronizing the data, and toasts "Data is synchronized" upon completion  	|
-
-| 	|  Exceptions	|
-|---	|---	|
+| 4 	| System starts synchronizing the data  	|
+| **Exceptions** 	| **Description** 	|
 | 4		| System loses connectivity	|
 | 4.1 	| Return to step 2	|
 
@@ -549,19 +488,17 @@
 |Related Artifacts 		|  US 09.02.01	|
 |Participating Actors 	|  Patient, Care provider 	|
 |Goal                 	|  View a photograph attached to a record 	|
-|Trigger              	|  User selects a problem from the list of problems, a record, clicks on the "View all record pictures" icon, and selects a partciular photograph	|
+|Trigger              	|  User selects a problem from the list of problems, a record, clicks on the "View all record pictures" icon, and selects a particular photograph	|
 |Precondition         	|  User has logged in successfully and is viewing the history of problems; Care provider has added the patient 	|
 |Postcondition        	|  A selected photograph of a record is displayed 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a problem from the history of problems  	|
 | 2 	| System presents the user with the existing records of the problem 	|
 | 3 	| User selects a record from the history of records	|
 | 4		| System displays information of the record	|
 | 5		| User clicks the "View all record photos" icon	|
 | 6 	| System displays all photographs attached to the record in a grid	|
-| 7		| User selects a photogrpah	|
+| 7		| User selects a photograph|
 | 8		| System redirects to a new window and displays the photograph 	|
 
 
@@ -575,9 +512,7 @@
 |Trigger              	|  User selects a problem from the list of problems, a record, and clicks on the "Geolocation" icon 	|
 |Precondition         	|  User has logged in successfully and is viewing the history of problems 	|
 |Postcondition        	|  All geolocations of a record are displayed on the map 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a problem from the history of problems  	|
 | 2 	| System presents the user with the existing records of the problem 	|
 | 3 	| User selects a record from the history of records	|
@@ -596,11 +531,9 @@
 |Trigger              	|  User clicks "MAP" on a problem detail page	|
 |Precondition         	|  User has logged in successfully 	|
 |Postcondition        	|  Map showing all the records of a specific patient 	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
+| **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks "Map" button on the patient's problem history list  	|
-| 2 	| System shows map with pinpoints showing all record	|
+| 2 	| System shows map with pinpoints from all records	|
 
 
 -------------------------

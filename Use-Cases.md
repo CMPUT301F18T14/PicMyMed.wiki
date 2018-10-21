@@ -363,7 +363,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	| #15. ViewUserInformation	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 03.03.01 	|
-|Participating Actors 	|  Patient, Careprovider 	|
+|Participating Actors 	|  Patient, Care provider 	|
 |Goal                 	|  View contact information of a user 	|
 |Trigger              	|  User selects the username of a profile 	|
 |Precondition         	|  User has logged in successfully 	|
@@ -524,10 +524,10 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	| #22. CareProviderAddsCommentRecord	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 07.01.03, US 02.07.01	|
-|Participating Actors 	|  Careprovider 	|
+|Participating Actors 	|  Care provider 	|
 |Goal                 	|  Add a comment record 	|
-|Trigger              	|  Careprovider selects a problem from the list of problems, and clicks on add record	|
-|Precondition         	|  Careprovider has logged in successfully and has added the patient 	|
+|Trigger              	|  Care provider selects a problem from the list of problems, and clicks on add record	|
+|Precondition         	|  Care provider has logged in successfully and has added the patient 	|
 |Postcondition        	|  The comment record is added to the specific problem 	|
 |Extends				|  #18. CareProviderBrowsesProblems 	|
 
@@ -574,10 +574,10 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 |Use Case Name        	| #24. PatientViewsRecordPhotos	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 09.02.01	|
-|Participating Actors 	|  Patient, Careprovider 	|
+|Participating Actors 	|  Patient, Care provider 	|
 |Goal                 	|  View a photograph attached to a record 	|
 |Trigger              	|  User selects a problem from the list of problems, a record, clicks on the "View all record pictures" icon, and selects a partciular photograph	|
-|Precondition         	|  User has logged in successfully and is viewing the history of problems; Careprovider has added the patient 	|
+|Precondition         	|  User has logged in successfully and is viewing the history of problems; Care provider has added the patient 	|
 |Postcondition        	|  A selected photograph of a record is displayed 	|
 
 | 	|  Basic Flow 	|

@@ -507,7 +507,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	| #21. CareProviderBrowsesProblems	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 07.02.01	|
+|Related Artifacts 		|  US 07.01.02	|
 |Participating Actors 	|  Care provider 	|
 |Goal                 	|  View a patients problem(s) 	|
 |Trigger              	|  Care provider selects a patient profile	|
@@ -523,7 +523,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	| #22. CareProviderAddsCommentRecord	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 07.03.01, US 02.07.01	|
+|Related Artifacts 		|  US 07.01.03, US 02.07.01	|
 |Participating Actors 	|  Careprovider 	|
 |Goal                 	|  Add a comment record 	|
 |Trigger              	|  Careprovider selects a problem from the list of problems, and clicks on add record	|

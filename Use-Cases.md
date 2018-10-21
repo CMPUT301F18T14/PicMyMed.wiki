@@ -212,7 +212,7 @@ https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/
 
 |Use Case Name        	|   #9. PatientAddsPhotosToRecord	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 01.05.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01|
+|Related Artifacts 		|  US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 09.03.01, US 01.05.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  To take similar pictures to view progression between records	|
 |Trigger              	|  User creates new record and adds a new photo 	|

@@ -10,8 +10,9 @@ Priority is assigned as followed: \
 ------------------------------
 
 **Project Part 1**
-**Due – October 12, 2018**
-_Focus is to develop a professional and relevant project name and establish group work norms_\
+**Completed by – October 12, 2018**\
+_Focus is to develop a professional and relevant project name and establish group work norms_
+
 | **Tasks**      |    **Priority**             |    **Assigned To**          |
 |----------------|-----------------------------|-----------------------------|
 |      |              |              |
@@ -22,11 +23,13 @@ _Focus is to develop a professional and relevant project name and establish grou
 
 ------------------------------
 
-|  **Project Part 2**                  |                 |              |
-|---------------------------------------------|-----------------|--------------|
-|  **Due – October 22, 2018**                 |                 |              |
+**Project Part 2**
+**Completed by – October 22, 2018**\
+-Focus is to develop and create PicMyMed project plan. Planning use cases, user interface design and storyboard to provide vision and skeleton for development_
+
 | **Tasks**      |    **Priority**             |    **Assigned To**          |
-|      |              |              |
+|----------------|-----------------------------|-----------------------------|
+|                |                             |                             |
 |   Discuss and Decide on Application Goals and Ideas    |      1          |     All Members        |
 |   Develop Use Cases   |         1       |      Shawna, Apu, Umer, Debra       |
 |   Create Storyboard   |       1         |      Eenna, Ian       |
@@ -36,11 +39,13 @@ _Focus is to develop a professional and relevant project name and establish grou
 
 ------------------------------
 
-|  **Project Part 3 (OOAD)**                  |                 |              |                 |
-|---------------------------------------------|-----------------|--------------|-----------------|
-|  **Due – November 2, 2018**                 |                 |              |                 |
-| **Halfway Meeting – October 26, 2018**      |                 |              |                 |
+**Project Part 3 (OOAD)** 
+**Completed by – November 2, 2018**\
+**Halfway Meeting – October 26, 2018**\
+_Focus is to begin object-oriented analysis and design. Use cases such as creating user profile, user adding problems, adding records, patient viewing problem records and caregiver adding patients will be implemented into PicMyMed. Basic user interface will be established._
+
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
+|---------------------------------------------|-----------------|--------------|--------------|
 |                                             |                 |              |                 |
 | UML                                         |                 | 1 Required     |                 |
 | Unit Test                                   |                 | 1 Required     |                 |
@@ -54,11 +59,13 @@ _Focus is to develop a professional and relevant project name and establish grou
 
 ------------------------------
 
-| **Project Part 4 (Half-Way Prototype)**     |                 |              |                 |
-|---------------------------------------------|-----------------|--------------|-----------------|
-| **Due – November 20, 2018**                 |                 |              |                 |
-| **Half-Way Meeting – November 11, 2018**    |                 |              |                 |
+**Project Part 4 (Half-Way Prototype)**
+**Due – November 20, 2018**\
+**Half-Way Meeting – November 11, 2018**\
+-Focus is to continue developing PicMyMed application and complete a half-way prototype. Basic server connectivity will be established. Use cases such as patient editing, deleting, adding geo-locations, adding body-locations, adding title, add records and adding photos will be implemented. Care provider functionality of viewing patient records and adding comments will be added. Riskier task of elastic search will begun to be implemented in application functionality._
+
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
+|---------------------------------------------|-----------------|--------------|--------------|
 |                                             |                 |              |                 |
 | Basic server connectivity                   |                 | 1 Required     |                 |
 | DataSynchronization                         | UC 23           |              |                 |
@@ -69,7 +76,7 @@ _Focus is to develop a professional and relevant project name and establish grou
 | Patient adds body-location to record        | UC 7            |              |                 |
 | Patients add title and comment to record    | UC 1            |              |                 |
 | Patient adds photos to record               | UC 9            |              |                 |
-| Care – Provider views patient records       | UC 11           |              |                 |
+| Care provider views patient records       | UC 11           |              |                 |
 | Care provider adds comments to **problems** | UC 22           |              |                 |
 | Patient edits contact info                  | UC 14           |              |                 |
 | MapShowing problem records                  | UC 27           |              |                 |
@@ -82,11 +89,13 @@ _Focus is to develop a professional and relevant project name and establish grou
 
 ------------------------------
 
-| **Project Part 5 (Final Prototype)**        |                 |              |                 |
-|---------------------------------------------|-----------------|--------------|-----------------|
-| **Due – December 3, 2018**                  |                 |              |                 |
-| **Halfway Meeting – November 26, 2018**     |                 |              |                 |
+**Project Part 5 (Final Prototype)**
+**Due – December 3, 2018**
+**Halfway Meeting – November 26, 2018**
+-Focus is to complete any use cases that have not been implemented yet. A final prototype of the application should be completed by the deadline._
+
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
+|---------------------------------------------|-----------------|--------------|-----------------|
 |                                             |                 |              |                 |
 | Patient views problem slideshow             | UC 12           |              |                 |
 | Beautification                              |                 |              |                 |

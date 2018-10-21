@@ -1,5 +1,5 @@
 # Table of Contents
-[[[Home](https://github.com/CMPUT301F18T14/PicMyMed/wiki)]]
+[Home](https://github.com/CMPUT301F18T14/PicMyMed/wiki)
 
 [[Information about the pipeline]]
 

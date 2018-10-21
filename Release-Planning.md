@@ -1,9 +1,40 @@
-**Release Planning**
-This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. 
-Priority is assigned as followed: **1** - High priority (must be done for this release) 
-**2** - priority (should be done for this release)
-**3** - Low priority (beneficial if done for this release)
+**Release Planning**\
+This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. \
+\
+Priority is assigned as followed: \
+**1** - High priority (must be done for this release) \
+**2** - priority (should be done for this release)\
+**3** - Low priority (beneficial if done for this release)\
 **4** - not a priority (if there is time can be implemented for release).
+
+------------------------------
+
+**Project Part 1**
+**Due – October 12, 2018**
+_Focus is to develop a professional and relevant project name and establish group work norms_\
+| **Tasks**      |    **Priority**             |    **Assigned To**          |
+|----------------|-----------------------------|-----------------------------|
+|      |              |              |
+|   Come up with Project Name    |      1          |     All Members        |
+|   Create Git Repository   |         1       |      Shawna       |
+|   All Members Connect and Commit to Repo   |       1         |      All Members       |
+
+
+------------------------------
+
+|  **Project Part 2**                  |                 |              |
+|---------------------------------------------|-----------------|--------------|
+|  **Due – October 22, 2018**                 |                 |              |
+| **Tasks**      |    **Priority**             |    **Assigned To**          |
+|      |              |              |
+|   Discuss and Decide on Application Goals and Ideas    |      1          |     All Members        |
+|   Develop Use Cases   |         1       |      Shawna, Apu, Umer, Debra       |
+|   Create Storyboard   |       1         |      Eenna, Ian       |
+|   Create Release Planning timeline   |       1         |      All members       |
+|   Create Glossary   |       1         |      Shawna, Apu, Umer, Debra       |
+|   Decide on "WOW" factor   |       1         |      All Members       |
+
+------------------------------
 
 |  **Project Part 3 (OOAD)**                  |                 |              |                 |
 |---------------------------------------------|-----------------|--------------|-----------------|
@@ -20,6 +51,8 @@ Priority is assigned as followed: **1** - High priority (must be done for this r
 | Adding patients                             | UC 20           |              |                 |
 | Basic UI?                                   |                 |              |                 |
 | Patient Views problem records               | UC 2            |              |                 |
+
+------------------------------
 
 | **Project Part 4 (Half-Way Prototype)**     |                 |              |                 |
 |---------------------------------------------|-----------------|--------------|-----------------|
@@ -46,6 +79,8 @@ Priority is assigned as followed: **1** - High priority (must be done for this r
 | Care                                        | UC 19, 10       |              |                 |
 | Patient takes body location photo           | UC 9            |              |                 |
 | Basic ElasticSearch                         | UC 16           |              |                 |
+
+------------------------------
 
 | **Project Part 5 (Final Prototype)**        |                 |              |                 |
 |---------------------------------------------|-----------------|--------------|-----------------|

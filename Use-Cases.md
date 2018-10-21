@@ -8,7 +8,6 @@
 |Trigger              	|  Patient clicks add a new problem 	|
 |Precondition         	|  Patient has logged in successfully 	|
 |Postcondition        	|  New problem is created, and problems are displayed 	|
-
 | 	|  Basic Flow 	|
 |---	|---	|
 | 1 	| User select add new problem  	|

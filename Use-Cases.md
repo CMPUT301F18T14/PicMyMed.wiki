@@ -1,26 +1,3 @@
-Structure:
-
-https://docs.google.com/document/d/1XWnJhgsMdqTvhxbTWudJr0mFOeBibcLzUWOMxCYslVE/edit
-^^ Link to google doc to know what case to do next. Put your name next to case you're working on so 2 people don't work on the same one
-
-|Use Case Name        	|   #	|
-|----------------------	|---	|
-|Related Artifacts 	|   	|
-|Participating Actors 	|   	|
-|Goal                 	|   	|
-|Trigger              	|   	|
-|Precondition         	|   	|
-|Postcondition        	|   	|
-
-| 	|  Basic Flow 	|
-|---	|---	|
-| 1 	|   	|
-| 2 	|   	|
-| 3 	|   	|
-| 4 	|   	|
-| 5 	|   	|
-| 6 	|   	|
-
 -------------------------
 
 |Use Case Name        	| #1. PatientRecordsProblem	|

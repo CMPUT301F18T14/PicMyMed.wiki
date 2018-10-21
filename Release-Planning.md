@@ -7,10 +7,10 @@
 | UML                                         |                 | Required     |                 |
 | Unit Test                                   |                 | Required     |                 |
 | Basic Classes                               |                 | Required     |                 |
-| Creating User Profile                       | UC 1            |              |                 |
+| Creating User Profile                       | UC 13            |              |                 |
 | Adding problems                             | UC 1            |              |                 |
 | Adding Records                              | UC 5            |              |                 |
-| Adding patients                             | UC 19           |              |                 |
+| Adding patients                             | UC 20           |              |                 |
 | Basic UI?                                   |                 |              |                 |
 | Patient Views problem records               | UC 2            |              |                 |
 

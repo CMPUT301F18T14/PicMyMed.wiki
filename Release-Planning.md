@@ -105,4 +105,5 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | Search database by geolocation              | UC 17           |       1       |                 |
 | Search database by body location              | UC 18           |       1       |                 |
 | View map of problem records               | UC 26           |       1       |                 |
+| ADD IN WOW FACTOR              | UC 18           |       1       |                 |
 | Beautification                              |                 |      1        |                 |

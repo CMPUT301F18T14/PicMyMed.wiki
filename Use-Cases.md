@@ -562,9 +562,9 @@
 |Postcondition        	|  Email is initiated to patient 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on a patient   	|
-| 2 	| System displays patient's contact info and problems |
+| 2 	| System displays the patient's contact info and problems |
 | 3 	| User clicks on patient's email |
-| 4 	| System opens phone application and dials patient's number |
+| 4 	| System opens email application and sends the patient an email |
 
 
 -------------------------

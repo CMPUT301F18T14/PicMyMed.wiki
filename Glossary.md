@@ -1,1 +1,41 @@
-TODO
+**user:** a person who makes use of a computer
+https://www.collinsdictionary.com/dictionary/english/user
+
+**record:** a group of data or piece of information preserved as a unit in machine-readable form
+https://www.collinsdictionary.com/dictionary/english/record
+
+**problem:** a situation that is unsatisfactory and causes difficulties for people
+https://www.collinsdictionary.com/dictionary/english/problem
+
+**geolocation:** the use of technology to identify the geographical location of an internet user
+https://www.collinsdictionary.com/dictionary/english/geolocation
+
+**title:** a descriptive name, caption, or heading of a section of a book, speech, etc 
+https://www.collinsdictionary.com/dictionary/english/title
+
+**comment:** a remark, criticism, or observation
+https://www.collinsdictionary.com/dictionary/english/comment
+
+**slide show:** any display in the form of a series of static images, such as on a computer screen
+https://www.collinsdictionary.com/dictionary/english/slide-show
+
+**profile:** personal information about a user that is displayed on a social media website
+https://www.collinsdictionary.com/dictionary/english/profile
+
+**application:** a piece of software designed to carry out a particular task.
+https://www.collinsdictionary.com/dictionary/english/application
+
+**database:** a systematized collection of data that can be accessed immediately and manipulated by a data-processing system for a specific purpose
+https://www.collinsdictionary.com/dictionary/english/database
+
+**keyword:** a word or phrase submitted to a search engine in an effort to locate relevant documents or websites
+https://www.collinsdictionary.com/dictionary/english/keyword
+
+**user id:** also know as **username**, the name that you use when accessing a particular computer, program, website, or service.
+https://www.collinsdictionary.com/dictionary/english/username
+
+**timestamp:** a digital record of the time of occurrence of a particular event.
+https://en.oxforddictionaries.com/definition/timestamp
+
+**synchronize:** to configure (two or more electronic devices) so that any changes to the data held on one device are also implemented on the other(s) 
+https://www.collinsdictionary.com/dictionary/english/synchronize

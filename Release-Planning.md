@@ -47,15 +47,15 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |---------------------------------------------|-----------------|--------------|--------------|
 |                                             |                 |              |                 |
-| UML                                         |                 | 1 Required     |                 |
-| Unit Test                                   |                 | 1 Required     |                 |
-| Basic Classes                               |                 | 1 Required     |                 |
-| Creating User Profile                       | UC 13            |   2           |                 |
-| Adding problems                             | UC 1            |    2          |                 |
-| Adding Records                              | UC 5            |    2          |                 |
-| Adding patients                             | UC 20           |    2          |                 |
-| Basic UI                                   |                 |    3         |                 |
-| Patient Views problem records               | UC 2            |   2           |                 |
+| UML                                         |                 | 1 Required     | All members                |
+| Unit Test                                   |                 | 1 Required     | All members                |
+| Basic Classes                               |                 | 1 Required     | All members                |
+| Creating User Profile                       | UC 13            |   2           | Apu, Umer                |
+| Adding problems                             | UC 1            |    2          | Debra, Umer                |
+| Adding Records                              | UC 5            |    2          | Ian, Umer                |
+| Adding patients                             | UC 20           |    2          | Eenna, Umer                |
+| Basic UI                                   |                 |    4         |                 |
+| Patient Views problem records               | UC 2            |   2           | Shawna, Umer                |
 
 ------------------------------
 
@@ -67,28 +67,28 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |---------------------------------------------|-----------------|--------------|--------------|
 |                                             |                 |              |                 |
-| Basic server connectivity                   |                 | 1 Required     |                 |
-| DataSynchronization                         | UC 23           |   2           |                 |
-| Patient edits problem                       | UC 3            |   1           |                 |
-| Patient views problem records.              | UC 10            |   1           |                 |
-| Patient deletes records                     | UC 4            |   1           |                 |
-| Patient adds geo-location to record         | UC 6, UC 22    |   4           |                 |
-| View Geo Location                           | UC 25           |   4           |                 |
-| Patient views record photo                  | UC 24           |   4           |                 |
-| Patient adds body-location to record        | UC 7            |   3           |                 |
-| Patients add title and comment to record    | UC 8     |   1           |                 |
-| Patient adds photos to record               | UC 9            |   1           |                 |
-| Care provider views patient records       | UC 11           |     1         |                 |
-| Care provider adds comments to **problems** | UC 22           |   1           |                 |
-| Patient edits contact info                  | UC 14           |   1           |                 |
-| MapShowing problem records                  | UC 27           |   4           |                 |
-| View User Information                       | UC 15           |   1           |                 |
-| Care provider adds assigned patients        | UC 20           |   1           |                 |
-| Care provider browses problems              | UC 21           |   1           |                 |
-| Care provider views problem record          | UC 11           |   1           |                 |
-| Care provider views assigned patients    | UC 19      |           2   |                 |
-| Patient takes body location photo           | UC 9            |    3          |                 |
-| Basic ElasticSearch                         | UC 16           |     2         |                 |
+| Basic server connectivity                   |                 | 1 Required     | Apu                 |
+| DataSynchronization                         | UC 23           |   2           | Ian                |
+| Patient edits problem                       | UC 3            |   1           | Debra                |
+| Patient views problem records.              | UC 10            |   1           | Umer                |
+| Patient deletes records                     | UC 4            |   1           | Umer                 |
+| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Shawna                |
+| View Geo Location                           | UC 25           |   4           | Eanna                |
+| Patient views record photo                  | UC 24           |   4           | Eanna                |
+| Patient adds body-location to record        | UC 7            |   3           | Apu                |
+| Patients add title and comment to record    | UC 8     |   1           | Umer                 |
+| Patient adds photos to record               | UC 9            |   1           | Umer                 |
+| Care provider views patient records       | UC 11           |     1         | Debra                |
+| Care provider adds comments to **problems** | UC 22           |   1           | Debra                 |
+| Patient edits contact info                  | UC 14           |   1           | Ian                |
+| MapShowing problem records                  | UC 27           |   4           | Shawna                 |
+| View User Information                       | UC 15           |   1           | Ian                |
+| Care provider adds assigned patients        | UC 20           |   1           | Eanna                |
+| Care provider browses problems              | UC 21           |   1           | Eanna                |
+| Care provider views problem record          | UC 11           |   1           | Eanna                |
+| Care provider views assigned patients    | UC 19      |           2   | Eanna                 |
+| Patient takes body location photo           | UC 9            |    3          | Debra                 |
+| Basic ElasticSearch                         | UC 16           |     2         | All members                 |
 
 ------------------------------
 
@@ -100,11 +100,11 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |---------------------------------------------|-----------------|--------------|-----------------|
 |                                             |                 |              |                 |
-| Patient views problem slideshow             | UC 12           |       1       |                 |
-| Search database by keyword                  | UC 16           |       1       |                 |
-| Search database by geolocation              | UC 17           |       1       |                 |
-| Search database by body location              | UC 18           |       1       |                 |
-| View map of problem records               | UC 26           |       1       |                 |
-| Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        |                 |
-| Wow Factor - App notifications               | UC 29           |     2         |                |
-| Beautification                              |                 |      2        |                 |
+| Patient views problem slideshow             | UC 12           |       1       | Debra                 |
+| Search database by keyword                  | UC 16           |       1       | All members                |
+| Search database by geolocation              | UC 17           |       1       | All members                |
+| Search database by body location              | UC 18           |       1       | All members                |
+| View map of problem records               | UC 26           |       1       | Shawna                |
+| Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        | Ian                 |
+| Wow Factor - App notifications               | UC 29           |     2         | Umer               |
+| Beautification                              |                 |      2        | Apu                 |

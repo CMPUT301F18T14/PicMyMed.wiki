@@ -19,3 +19,9 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 
 ## Search (Patient)
 ![](https://media.giphy.com/media/uWcfck25vFTdgw7eN9/giphy.gif)
+
+## View Comment & slideshow (Patient)
+![](https://media.giphy.com/media/4VXUBVZ17FmVa1OJ2A/giphy.gif)
+
+## Profile (Patient)
+![](https://media.giphy.com/media/g0NZyBqC5St5eMSm0j/giphy.gif)

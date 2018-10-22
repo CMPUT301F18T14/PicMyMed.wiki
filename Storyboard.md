@@ -16,3 +16,6 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 
 ## Add New Record (Patient)
 ![](https://media.giphy.com/media/tHct58kZahhJ6fXRPz/giphy.gif)
+
+## Search (Patient)
+![](https://media.giphy.com/media/uWcfck25vFTdgw7eN9/giphy.gif)

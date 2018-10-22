@@ -14,25 +14,25 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 Once the app launches, new users would select the sign up option. They'll be prompted to specify whether they're a patient or care provider, and then urged to create a user id. If they specified they're a patient, the app opens the problems screen and the user is urged to press the plus in the top right corner to add a their first problem. If they're a care provider, the patients screen is opened and the user is urged to add a new patient by clicking on the plus in the top right corner.
 
 ## Problem Page (Patient)
-![](https://media.giphy.com/media/Scm0PbujXMEViTjJx7/giphy.gif)
+![](https://media.giphy.com/media/Scm0PbujXMEViTjJx7/giphy.gif)<br/>
 
 ## Add New Problem (Patient)
-![](https://media.giphy.com/media/t6TXokwjgo2ByBlFiv/giphy.gif)
+![](https://media.giphy.com/media/t6TXokwjgo2ByBlFiv/giphy.gif)<br/>
 
 ## Add New Record (Patient)
-![](https://media.giphy.com/media/tHct58kZahhJ6fXRPz/giphy.gif)
+![](https://media.giphy.com/media/tHct58kZahhJ6fXRPz/giphy.gif)<br/>
 
 ## Search (Patient)
-![](https://media.giphy.com/media/uWcfck25vFTdgw7eN9/giphy.gif)
+![](https://media.giphy.com/media/uWcfck25vFTdgw7eN9/giphy.gif)<br/>
 
 ## View Comment & slideshow (Patient)
-![](https://media.giphy.com/media/4VXUBVZ17FmVa1OJ2A/giphy.gif)
+![](https://media.giphy.com/media/4VXUBVZ17FmVa1OJ2A/giphy.gif)<br/>
 
 ## Profile (Patient)
-![](https://media.giphy.com/media/g0NZyBqC5St5eMSm0j/giphy.gif)
+![](https://media.giphy.com/media/g0NZyBqC5St5eMSm0j/giphy.gif)<br/>
 
 ## Map (Patient)
-![](https://media.giphy.com/media/dAzFOPocIjBGiLOvW9/giphy.gif)
+![](https://media.giphy.com/media/dAzFOPocIjBGiLOvW9/giphy.gif)<br/>
 
 ## List of Patients (Care Provider) 
-![](https://media.giphy.com/media/1wrRQIbAlHwv6NS9sK/giphy.gif)
+![](https://media.giphy.com/media/1wrRQIbAlHwv6NS9sK/giphy.gif)<br/>

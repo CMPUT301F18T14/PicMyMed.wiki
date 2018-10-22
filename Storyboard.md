@@ -22,7 +22,7 @@ If a user has an existing list of problems, they can view the details of those p
 A patient can add a problem by clicking on the plus in the top right corner. An “add problem” screen is launched, and the user adds problem title and problem description. They save the problem by clicking “Add”.
 
 ## Add New Record (Patient)
-![](https://media.giphy.com/media/tHct58kZahhJ6fXRPz/giphy.gif)<br/>
+![](https://media.giphy.com/media/dup2G5OYb6vTh5XkpY/giphy.gif)<br/>
 A patient can add a record to a problem by clicking the big plus at the bottom. An “add record” screen is launched. The user can choose what problem they're adding a record to. They can type in a title for the record, and a description. They can add photographs by clicking the empty boxes near the bottom, that launch the camera app. Once the user saves the photo, I would fill one of the five boxes. The user can add a geolocation by pressing the “geo-location” button. A dialogue box with a map pops up and the user can press anywhere on the map to indicate their chosen location and then click save to save it to the record. The user can add a body location by pressing the “body-location” button. A dialogue box with a front and back of a paper doll pops up and the user can press anywhere on the doll to indicate their chosen location and then click save to save it to the record. The record can be saved by pressing the Add button at the bottom, or the SAVE button in the top right.
 
 ## Search (Patient)
@@ -40,6 +40,9 @@ A patient can view and edit their profile in the profile activity, by clicking o
 ## Map (Patient)
 ![](https://media.giphy.com/media/dAzFOPocIjBGiLOvW9/giphy.gif)<br/>
 A patient can view a general map with their markers (of where their records are geo-located).
+
+## Add Patients (Care Provider) 
+![](https://media.giphy.com/media/4GXGzeePiOuZ0CKZmV/giphy.gif)
 
 ## List of Patients (Care Provider) 
 ![](https://media.giphy.com/media/1wrRQIbAlHwv6NS9sK/giphy.gif)<br/>

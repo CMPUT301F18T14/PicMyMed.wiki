@@ -15,27 +15,35 @@ Once the app launches, new users would select the sign up option. They'll be pro
 
 ## Problem Page (Patient)
 ![](https://media.giphy.com/media/Scm0PbujXMEViTjJx7/giphy.gif)<br/>
+If a user has an existing list of problems, they can view the details of those problems by clicking on the arrow to expand an item.
 
 ## Add New Problem (Patient)
 ![](https://media.giphy.com/media/t6TXokwjgo2ByBlFiv/giphy.gif)<br/>
+A patient can add a problem by clicking on the plus in the top right corner. An “add problem” screen is launched, and the user adds problem title and problem description. They save the problem by clicking “Add”.
 
 ## Add New Record (Patient)
 ![](https://media.giphy.com/media/tHct58kZahhJ6fXRPz/giphy.gif)<br/>
+A patient can add a record to a problem by clicking the big plus at the bottom. An “add record” screen is launched. The user can choose what problem they're adding a record to. They can type in a title for the record, and a description. They can add photographs by clicking the empty boxes near the bottom, that launch the camera app. Once the user saves the photo, I would fill one of the five boxes. The user can add a geolocation by pressing the “geo-location” button. A dialogue box with a map pops up and the user can press anywhere on the map to indicate their chosen location and then click save to save it to the record. The user can add a body location by pressing the “body-location” button. A dialogue box with a front and back of a paper doll pops up and the user can press anywhere on the doll to indicate their chosen location and then click save to save it to the record. The record can be saved by pressing the Add button at the bottom, or the SAVE button in the top right.
 
 ## Search (Patient)
 ![](https://media.giphy.com/media/uWcfck25vFTdgw7eN9/giphy.gif)<br/>
+A patient can search through their records by pressing the magnifying glass in the bottom navigation. They can search by keywords only, or also by geo-location or body-location.
 
 ## View Comment & slideshow (Patient)
 ![](https://media.giphy.com/media/4VXUBVZ17FmVa1OJ2A/giphy.gif)<br/>
+A patient can view their pictures in a slideshow by pressing the button in the top left corner. A patient can view the comments of a care provider by pressing the icon button in top right corner.
 
 ## Profile (Patient)
 ![](https://media.giphy.com/media/g0NZyBqC5St5eMSm0j/giphy.gif)<br/>
+A patient can view and edit their profile in the profile activity, by clicking on the profile icon in the navigation menu. The user can edit the details of their information (name, phone, email) by pressing on the edit pencil next to the appropriate field. They can save their changes by pressing the checkmark or the return on the keyboard. They can sign out by pressing the leaving door icon in the top right corner. It will take them to the login screen.
 
 ## Map (Patient)
 ![](https://media.giphy.com/media/dAzFOPocIjBGiLOvW9/giphy.gif)<br/>
+A patient can view a general map with their markers (of where their records are geo-located).
 
 ## List of Patients (Care Provider) 
 ![](https://media.giphy.com/media/1wrRQIbAlHwv6NS9sK/giphy.gif)<br/>
+A care provider can view their patients’ problems by selecting a name from the list. A page with the patient’s contact information and the list of their problems (along with the details of those problems) is displayed.
 
 ## Map (Care Provider) 
 ![](https://media.giphy.com/media/1oCvUTctcXIWpmDt6M/giphy.gif)<br/>

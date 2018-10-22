@@ -40,5 +40,14 @@ Once the app launches, new users would select the sign up option. They'll be pro
 ## Map (Care Provider) 
 ![](https://media.giphy.com/media/1oCvUTctcXIWpmDt6M/giphy.gif)<br/>
 
-##Contact Patient (Care Provider)
-![](https://media.giphy.com/media/64a8Sh0WsxKGOPUTiP/giphy.gif)
+## Contact Patient (Care Provider)
+![](https://media.giphy.com/media/64a8Sh0WsxKGOPUTiP/giphy.gif)<br/>
+
+## View Problems and Add Comments (Care Provider)
+![](https://media.giphy.com/media/7zSmhZFfJKCrgpe7qb/giphy.gif)<br/>
+
+## View Comments (Care Provider)
+![](https://media.giphy.com/media/57YeIfPJ15zSXgIA2V/giphy.gif)<br/>
+
+## Search (Care Provider) 
+![](https://media.giphy.com/media/4N9697KP4BNPkWBoQl/giphy.gif)<br/>

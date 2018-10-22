@@ -12,7 +12,7 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 ![](https://media.giphy.com/media/Scm0PbujXMEViTjJx7/giphy.gif)
 
 ## Add New Problem (Patient)
-![](https://github.com/CMPUT301F18T14/PicMyMed/blob/20181021_UIImages/images/Add%20New%20Problem.png)
+![](https://media.giphy.com/media/t6TXokwjgo2ByBlFiv/giphy.gif)
 
 ## Add New Record (Patient)
 ![](https://media.giphy.com/media/tHct58kZahhJ6fXRPz/giphy.gif)

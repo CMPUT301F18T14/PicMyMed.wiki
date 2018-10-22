@@ -524,7 +524,7 @@
 |Related Artifacts 		|  US 10.03.01, US 10.01.01	|
 |Participating Actors 	|  Patient, Care Provider 	|
 |Goal                 	|  View a map of all geolocations for patient problems 	|
-|Trigger              	|  User clicks "MAP" on a problem detail page	|
+|Trigger              	|  User clicks Map icon on a problem detail page	|
 |Precondition         	|  User has logged in successfully 	|
 |Postcondition        	|  Map showing all the records of a specific patient 	|
 | **Basic Flow** 	| **Description** 	|
@@ -577,13 +577,12 @@
 |Trigger                  |  Care provider has added a comment    |
 |Precondition             |  Patient has enabled push notifications and has an existing problem   |
 |Postcondition            |  The app sends a push notification that a comment has been added      |
+|Includes         |   #22. CareProviderAddsCommentRecord   |
 | **Basic Flow**     | **Description**     |
 | 1     | Care provider adds a comment to the patient       |
 | 2     | System adds comment to patient's problem |
 | 3     | System initiates app notification to the patient  |
 | 4     | Patient receives notification they have a new comment |
 
-
-** updated**
 
 -------------------------

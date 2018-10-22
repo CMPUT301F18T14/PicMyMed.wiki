@@ -51,7 +51,7 @@ A care provider can view their patients’ problems by selecting a name from the
 
 ## Map (Care Provider) 
 ![](https://media.giphy.com/media/1oCvUTctcXIWpmDt6M/giphy.gif)<br/>
-A care provider can view the geolocation map of that patient’s records. *
+A care provider can view the geolocation map of that patient’s records.
 
 ## Contact Patient (Care Provider)
 ![](https://media.giphy.com/media/64a8Sh0WsxKGOPUTiP/giphy.gif)<br/>

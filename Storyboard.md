@@ -36,3 +36,7 @@ Once the app launches, new users would select the sign up option. They'll be pro
 
 ## List of Patients (Care Provider) 
 ![](https://media.giphy.com/media/1wrRQIbAlHwv6NS9sK/giphy.gif)<br/>
+
+## Map (Care Provider) 
+![](https://media.giphy.com/media/1oCvUTctcXIWpmDt6M/giphy.gif)<br/>
+

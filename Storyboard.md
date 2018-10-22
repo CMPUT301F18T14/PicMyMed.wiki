@@ -29,3 +29,6 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 
 ## Profile (Patient)
 ![](https://media.giphy.com/media/g0NZyBqC5St5eMSm0j/giphy.gif)
+
+## Map (Patient)
+![](https://media.giphy.com/media/dAzFOPocIjBGiLOvW9/giphy.gif)

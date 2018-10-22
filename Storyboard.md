@@ -42,7 +42,8 @@ A patient can view and edit their profile in the profile activity, by clicking o
 A patient can view a general map with their markers (of where their records are geo-located).
 
 ## Add Patients (Care Provider) 
-![](https://media.giphy.com/media/4GXGzeePiOuZ0CKZmV/giphy.gif)
+![](https://media.giphy.com/media/4GXGzeePiOuZ0CKZmV/giphy.gif)<br/>
+A care provider can add patients by clicking the plus in the top right corner. They can then search for the id of that patient, and then they can press on the patient they want to select to add it to the list of their patients.
 
 ## List of Patients (Care Provider) 
 ![](https://media.giphy.com/media/1wrRQIbAlHwv6NS9sK/giphy.gif)<br/>
@@ -50,15 +51,20 @@ A care provider can view their patients’ problems by selecting a name from the
 
 ## Map (Care Provider) 
 ![](https://media.giphy.com/media/1oCvUTctcXIWpmDt6M/giphy.gif)<br/>
+A care provider can view the geolocation map of that patient’s records. *
 
 ## Contact Patient (Care Provider)
 ![](https://media.giphy.com/media/64a8Sh0WsxKGOPUTiP/giphy.gif)<br/>
+A care provider can contact the patient by pressing on either the phone or the email icons/buttons. Pressing on the phone icon opens the phone app with the patient’s phone number inputted. Pressing on the email icon opens that care providers default mail app with the email of the patient in the “send to” field.
 
-## View Problems and Add Comments (Care Provider)
+## View Records and Add Comments (Care Provider)
 ![](https://media.giphy.com/media/7zSmhZFfJKCrgpe7qb/giphy.gif)<br/>
+A care provider can view the records of a patient’s problems by clicking on the corresponding problem. They can add a comment to those records by pressing the plus button in the bottom right corner. A care provider can enter a Title and a Comment.
 
 ## View Comments (Care Provider)
 ![](https://media.giphy.com/media/57YeIfPJ15zSXgIA2V/giphy.gif)<br/>
+A care provider can view their previous comments for that problem by pressing the comments icon.
 
 ## Search (Care Provider) 
 ![](https://media.giphy.com/media/4N9697KP4BNPkWBoQl/giphy.gif)<br/>
+A care provider can search for records (keyword, or geolocation, or body location) by pressing on the magnifying glass icon in the top right corner.

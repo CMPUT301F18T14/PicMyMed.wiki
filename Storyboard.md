@@ -11,5 +11,4 @@ Care Provider Sign Up: https://youtu.be/3yNMuOw1Diw
 User will be prompted to Log In or Sign Up when the app is launched. If Sign Up is selected, user can choose to create a patient profile or care provider profile <br/>
 
 ## Problem Page (Patient)
-![](https://github.com/CMPUT301F18T14/PicMyMed/blob/20181021_UIImages/images/Problems%20-%20Exist.png)
-![](https://github.com/CMPUT301F18T14/PicMyMed/blob/20181021_UIImages/images/Problems%20-%20Empty.png)
+![](https://gph.is/2PHNq7c)

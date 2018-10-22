@@ -1,8 +1,8 @@
 **user:** a person who makes use of a computer\
 https://www.collinsdictionary.com/dictionary/english/user
 
-**system:** didnt find a good definition i liked\
-FILL IN LINK 
+**system:** a group of related hardware units or programs or both, especially when dedicated to a single application\
+https://en.oxforddictionaries.com/definition/system
 
 **patient:** A person receiving or registered to receive medical treatment\
 https://en.oxforddictionaries.com/definition/patient

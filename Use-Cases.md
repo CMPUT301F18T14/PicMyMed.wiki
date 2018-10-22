@@ -31,8 +31,8 @@
 |----------------------	|---	|
 |Related Artifacts 		|   US 01.02.01	|
 |Participating Actors 	|   Patient |
-|Goal                 	|   Patient views list of problems and their titles, dates and number of records	|
-|Trigger              	|   Patient clicks 'Problems' button or is on the homescreen	|
+|Goal                 	|   Patient views list of problems and their titles, dates, and number of records	|
+|Trigger              	|   Patient clicks 'Problems' button or is on the home screen	|
 |Precondition         	|   Patient is logged in and has problems	|
 |Postcondition        	|   The patient's problems are displayed	|
 | **Basic Flow** 	| **Description** 	|
@@ -169,23 +169,23 @@
 |Related Artifacts 		|  US 02.09.01, US02.06.01, US 09.01.01, US 09.01.02, US 09.03.01, US 01.05.01, US 11.01.01, US 11.02.01, US 11.03.01, US 11.04.01|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  To take similar pictures to view progression between records	|
-|Trigger              	|  User creates new record and adds a new photo 	|
+|Trigger              	|  User creates a new record and adds a new photo 	|
 |Precondition         	|  User has logged in successfully and has selected record to add a photo to	|
 |Postcondition        	|  Record contains a photo that has a consistent style with previous photos	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	| User selects add a new photo to record 	|
-| 2 	| System shows previous record's photos so user can see style	|
-| 3 	| If there’s multiple photos for the previous record, system prompts user to select photo that they would like to compare to  	|
-| 4 	| System prompts user if they are ready to take new photo 	|
+| 1 	| User selects to add a new photo to record 	|
+| 2 	| System shows previous record's photos so the user can see style	|
+| 3 	| If there are multiple photos for the previous record, the system prompts the user to select a photo that they would like to compare to  	|
+| 4 	| System prompts the user if they are ready to take new photo 	|
 | 5 	| User selects yes 	|
 | 6 	| System opens camera with a transparent view of the selected photo	|
 | 7 	| User takes photo  	|
 | 8 	| System shows user photo and asks if they would like to save or retake   	|
 | 8.1	| User selects save, go to step 8    	|
 | 8.2	| User selects retake, return to step 6   	|
-| 9 	| System saves photo to record   	|
-| 10	| System displays a front and back body image and prompts user to select body location for photo  	|
-| 11	| User selects body location of photo from body image     	|
+| 9 	| System saves the photo to record   	|
+| 10	| System displays a front and back body image and prompts the user to select body location for photo  	|
+| 11	| User selects body location of the photo from body image     	|
 | 12	| System saves the body location user selected for that photo     	|
 | 13	| System saves the photo to the record     	|
 | 14 	| System displays record details	|
@@ -215,7 +215,7 @@
 |Postcondition        	|   All the records and record details for a problem are displayed	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks on a problem	|
-| 2 	|   System displays a list of all the records for that problem, showing details such as the title, description and photos	|
+| 2 	|   System displays a list of all the records for that problem, showing details such as the title, description, and photos	|
 
 -------------------------
 
@@ -323,7 +323,7 @@
 |Postcondition        	|  Items with specific keyword and filters being displayed 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
-| 2 	| System prompts the search bar with a drop down list of optional filters	|
+| 2 	| System prompts the search bar with a drop-down list of optional filters	|
 | 3		| User enters the keyword in the search bar 	|
 | 4		| User clicks the "Search icon" 	|
 | 5		| System returns the requested items containing the keyword	|
@@ -345,8 +345,8 @@
 |Postcondition        	|  Items matching geolocation are displayed 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
-| 2 	| System prompts the search bar with a drop down list of optional filters	|
-| 3		| User clicks on drop down filter option 	|
+| 2 	| System prompts the search bar with a drop-down list of optional filters	|
+| 3		| User clicks on the drop-down filter option 	|
 | 4		| System shows two filtering option, "Geo-location", and "Body-location"  	|
 | 5		| User clicks on geo-location	|
 | 6		| System prompts the user to enter a location name	|
@@ -371,8 +371,8 @@
 |Postcondition        	|  Items matching body location are displayed 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
-| 2 	| System prompts the search bar with a drop down list of optional filters	|
-| 3		| User clicks on drop down filter option 	|
+| 2 	| System prompts the search bar with a drop-down list of optional filters	|
+| 3		| User clicks on the drop-down filter option 	|
 | 4		| System shows two filtering option, "Geo-location", and "Body-location"  	|
 | 5		| User clicks on "Body-location"	|
 | 6		| System prompts the user to select a body location on a cut-out doll	|
@@ -427,7 +427,7 @@
 |Participating Actors 	|  Care provider 	|
 |Goal                 	|  View a patients problem(s) 	|
 |Trigger              	|  Care provider selects a patient profile	|
-|Precondition         	|  Care provider has logged in successfully,, has added the patient and is browsing all assigned patients 	|
+|Precondition         	|  Care provider has logged in successfully, has added the patient and is browsing all assigned patients 	|
 |Postcondition        	|  All problems of a patient are displayed	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a patient  	|
@@ -529,7 +529,7 @@
 |Postcondition        	|  Map showing all the records of a specific patient 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks "Map" button on the patient's problem history list  	|
-| 2 	| System shows map with pinpoints from all records	|
+| 2 	| System shows the map with pinpoints from all records	|
 
 
 -------------------------
@@ -544,8 +544,8 @@
 |Postcondition        	|  Phone call is initiated to patient 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on a patient   	|
-| 2 	| System displays patient's contact info and problems |
-| 3 	| User clicks on patient's phone number |
+| 2 	| System displays the patient's contact info and problems |
+| 3 	| User clicks on the patient's phone number |
 | 4 	| System opens phone application and dials patient's number |
 
 
@@ -564,6 +564,7 @@
 | 1 	| User clicks on a patient   	|
 | 2 	| System displays the patient's contact info and problems |
 | 3 	| User clicks on patient's email |
+<<<<<<< HEAD
 | 4 	| System opens email application and creates a new email with subject being the problem name |
 
 
@@ -585,4 +586,10 @@
 | 4     | Patient receives notification they have a new comment |
 
 
+=======
+| 4 	| System opens email application and sends the patient an email |
+
+
+>>>>>>> 1f1b51a30abf5a4b5fec102c277950a08aa6774b
 -------------------------
+Test

@@ -8,8 +8,10 @@ Care Provider Sign Up: https://youtu.be/3yNMuOw1Diw
 ![](https://media.giphy.com/media/1XdbZuhOGTMAV8LsyH/giphy.gif)<br/>
 User will be prompted to Log In or Sign Up when the app is launched. If Sign Up is selected, user can choose to create a patient profile or care provider profile <br/>
 
-### Sign Up (Patient & Care Provider) 
+### Sign Up (Patient)
 ![](https://giphy.com/gifs/ki8AUjRo1drusF0V8a)
+
+### Sign Up (Care Provider)
 ![](https://media.giphy.com/media/ki8AUjRo1drusF0V8a/giphy.gif)
 
 ## Problem Page (Patient)

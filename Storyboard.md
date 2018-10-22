@@ -10,8 +10,6 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 
 ### Sign Up (Patient)
 ![](https://media.giphy.com/media/1lChylqL0x9Qc4y8Iv/giphy.gif)
-
-### Sign Up (Care Provider)
 ![](https://media.giphy.com/media/ki8AUjRo1drusF0V8a/giphy.gif)
 
 ## Problem Page (Patient)

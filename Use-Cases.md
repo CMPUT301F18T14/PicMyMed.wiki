@@ -564,7 +564,6 @@
 | 1 	| User clicks on a patient   	|
 | 2 	| System displays the patient's contact info and problems |
 | 3 	| User clicks on patient's email |
-<<<<<<< HEAD
 | 4 	| System opens email application and creates a new email with subject being the problem name |
 
 
@@ -585,11 +584,4 @@
 | 3     | System initiates app notification to the patient  |
 | 4     | Patient receives notification they have a new comment |
 
-
-=======
-| 4 	| System opens email application and sends the patient an email |
-
-
->>>>>>> 1f1b51a30abf5a4b5fec102c277950a08aa6774b
 -------------------------
-Test

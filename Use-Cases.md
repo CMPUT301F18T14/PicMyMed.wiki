@@ -569,7 +569,7 @@
 
 -------------------------
 
-|Use Case Name            | #30. PatientRecievesNotification    |
+|Use Case Name            | #29. PatientRecievesNotification    |
 |----------------------    |---    |
 |Related Artifacts         |      |
 |Participating Actors     |  Patient, Care provider     |

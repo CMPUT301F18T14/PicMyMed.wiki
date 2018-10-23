@@ -17,7 +17,8 @@ _Focus is to develop a professional and relevant project name and establish grou
 |----------------|-----------------------------|-----------------------------|
 |                                             |                 |              |                 |
 |   Come up with Project Name    |      1          |     All Members        |
-|   Create Git Repository   |         1       |      Shawna       |
+|   Create Git Organization    |     1       |     Shawna     |
+|   Create Git Repository   |         1       |      Umer       |
 |   All Members Connect and Commit to Repo   |       1         |      All Members       |
 
 

@@ -67,21 +67,21 @@
 
 -------------------------
 
-|Use Case Name        	|   #4. PatientDeletesRecord	|
+|Use Case Name        	|   #4. PatientDeletesProblem	|
 |----------------------	|---	|
 |Related Artifacts 		| US 01.04.01  	|
 |Participating Actors 	|  Patient 	|
-|Goal                 	|  Delete an existing record 	|
-|Trigger              	|  User clicks a record and selects delete 	|
-|Precondition         	|  User has logged in successfully, and is viewing a problem with existing records  	|
-|Postcondition        	|  Selected record is deleted	|
+|Goal                 	|  Delete an existing problem 	|
+|Trigger              	|  User clicks a problem and selects delete 	|
+|Precondition         	|  User has logged in successfully, and is viewing a problem   	|
+|Postcondition        	|  Selected problem is deleted	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	| User clicks record to be deleted  	|
-| 2 	| System displays record  	|
+| 1 	| User clicks problem to be deleted  	|
+| 2 	| System displays problem 	|
 | 3 	| User clicks delete 	|
-| 4 	| System displays pop up asking the user to confirm to delete record 	|
+| 4 	| System displays pop up asking the user to confirm to delete problem 	|
 | 5 	| User clicks yes  	|
-| 6 	| System deletes record, updates record list and no longer displays that record  	|
+| 6 	| System deletes problem, updates problem list and no longer displays that problem  	|
 | **Exceptions** 	| **Description** 	|
 | 5		| User presses cancel or action is interrupted	|
 | 5.1 	| Go to step 1	|

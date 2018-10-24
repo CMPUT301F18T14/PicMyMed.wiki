@@ -269,11 +269,13 @@
 | 4 	| User clicks the respective option	|
 | 5		| System prompts the user to enter their userid with restrictions as hint 	|
 | 6		| User enters the userid and clicks "OK" 	|
-| 7		| System saves the userid, and prompts the user to enter their email address 	|
-| 8		| User enters the email address and clicks "OK" 	|
-| 9		| System saves the email address, and prompts the user to enter their phone number 	|
-| 10	| User enters the phone number and clicks "OK" 	|
-| 11	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
+| 7		| System saves the userid, and prompts the user to enter their password 	|
+| 8		| User enters the password and clicks "OK" 	|
+| 9		| System saves the password, and prompts the user to enter their email address 	|
+| 10		| User enters the email address and clicks "OK" 	|
+| 11		| System saves the email address, and prompts the user to enter their phone number 	|
+| 12	| User enters the phone number and clicks "OK" 	|
+| 13	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
 | **Exceptions** 	| **Description** 	|
 | 6     | User enters userid greater than 8 characters	|
 | 6.1	| System displays error message	|

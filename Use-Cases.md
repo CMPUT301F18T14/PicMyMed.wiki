@@ -237,7 +237,7 @@
 -------------------------
 
 
-|Use Case Name        	| #12. PatientViewsProblemSlideShow	|
+|Use Case Name        	| #12. PatientViewsPhotoSlideShow	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 02.10.01	|
 |Participating Actors 	|  Patient 	|

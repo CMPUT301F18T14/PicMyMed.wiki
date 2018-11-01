@@ -74,8 +74,8 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Patient views problem records.              | UC 10            |   1           | Umer                |
 | Patient deletes records                     | UC 4            |   1           | Umer                 |
 | Patient adds geo-location to record         | UC 6, UC 22    |   4           | Shawna                |
-| View Geo Location                           | UC 25           |   4           | Eanna                |
-| Patient views record photo                  | UC 24           |   4           | Eanna                |
+| View Geo Location                           | UC 25           |   4           | Eenna                |
+| Patient views record photo                  | UC 24           |   4           | Eenna                |
 | Patient adds body-location to record        | UC 7            |   3           | Apu                |
 | Patients add title and comment to record    | UC 8     |   1           | Umer                 |
 | Patient adds photos to record               | UC 9            |   1           | Umer                 |
@@ -84,10 +84,10 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Patient edits contact info                  | UC 14           |   1           | Ian                |
 | MapShowing problem records                  | UC 27           |   4           | Shawna                 |
 | View User Information                       | UC 15           |   1           | Ian                |
-| Care provider adds assigned patients        | UC 20           |   1           | Eanna                |
-| Care provider browses problems              | UC 21           |   1           | Eanna                |
-| Care provider views problem record          | UC 11           |   1           | Eanna                |
-| Care provider views assigned patients    | UC 19      |           2   | Eanna                 |
+| Care provider adds assigned patients        | UC 20           |   1           | Eenna                |
+| Care provider browses problems              | UC 21           |   1           | Eenna                |
+| Care provider views problem record          | UC 11           |   1           | Eenna                |
+| Care provider views assigned patients    | UC 19      |           2   | Eenna                 |
 | Patient takes body location photo           | UC 9            |    3          | Debra                 |
 | Basic ElasticSearch                         | UC 16           |     2         | All members                 |
 

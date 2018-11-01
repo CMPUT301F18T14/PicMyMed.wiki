@@ -1,7 +1,11 @@
-**application:** a piece of software designed to carry out a particular task\
+**application:** the mobile application 'PicMyMed'\
 https://www.collinsdictionary.com/dictionary/english/application
 
-**care provider :** any individual, institution, or agency that provides health services to health care consumers\
+**body location:** the area on the body where a patient is recording a problem, record or photo
+
+**body location photo:** to be defined
+
+**care provider :** any individual who provides health services to a patient\
 https://medical-dictionary.thefreedictionary.com/health+care+provider
 
 **comment:** a remark, criticism, or observation\
@@ -10,25 +14,25 @@ https://www.collinsdictionary.com/dictionary/english/comment
 **database:** a systematized collection of data that can be accessed immediately and manipulated by a data-processing system for a specific purpose\
 https://www.collinsdictionary.com/dictionary/english/database
 
-**geolocation:** the use of technology to identify the geographical location of an internet user\
+**geolocation:** the use of technology to identify the geographical location of a user\
 https://www.collinsdictionary.com/dictionary/english/geolocation
 
-**keyword:** a word or phrase submitted to a search engine in an effort to locate relevant documents or websites\
+**keyword:** a word or phrase submitted to the search engine in an effort to locate relevant problems or records\
 https://www.collinsdictionary.com/dictionary/english/keyword
 
-**patient:** A person receiving or registered to receive medical treatment\
+**patient:** a person receiving or registered to receive medical treatment\
 https://en.oxforddictionaries.com/definition/patient
 
-**problem:** a situation that is unsatisfactory and causes difficulties for people\
+**problem:** a medical matter that a patient wishes to track\
 https://www.collinsdictionary.com/dictionary/english/problem
 
-**profile:** personal information about a user that is displayed on a social media website\
+**profile:** page displaying a user's userid, phone number and email address\
 https://www.collinsdictionary.com/dictionary/english/profile
 
-**record:** a group of data or piece of information preserved as a unit in machine-readable form\
+**record:** an entry in a problem containing information such as a description, timestamp, bodylocation, geolocation and photos\
 https://www.collinsdictionary.com/dictionary/english/record
 
-**slide show:** any display in the form of a series of static images, such as on a computer screen\
+**slide show:** a display of user photos specific to a problem\
 https://www.collinsdictionary.com/dictionary/english/slide-show
 
 **synchronize:** to configure (two or more electronic devices) so that any changes to the data held on one device are also implemented on the other(s)\
@@ -40,11 +44,11 @@ https://en.oxforddictionaries.com/definition/system
 **timestamp:** a digital record of the time of occurrence of a particular event\
 https://en.oxforddictionaries.com/definition/timestamp
 
-**title:** a descriptive name, caption, or heading of a section of a book, speech, etc \
+**title:** a descriptive name, caption, or heading of a section of a problem or record\
 https://www.collinsdictionary.com/dictionary/english/title
 
-**user:** a person who makes use of a computer\
+**user:** a person who makes use of the application\
 https://www.collinsdictionary.com/dictionary/english/user
 
-**user id:** also know as **username**, the name that you use when accessing a particular computer, program, website, or service\
+**user id:** also know as **username**, the name that you use when accessing the application, and allows your care provider to view your records\
 https://www.collinsdictionary.com/dictionary/english/username

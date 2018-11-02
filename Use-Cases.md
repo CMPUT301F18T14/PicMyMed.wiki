@@ -133,7 +133,7 @@
 | 4		| System fails to drop a pin, displays error	|
 | 4.1		| Return to step 3	|
 | 6		| System fails to save location, displays error message.	|
-
+| 6.1		| Return to step 2	|
 -------------
 
 |Use Case Name        	| #7. PatientAddsBodyLocationToRecord	|

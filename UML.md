@@ -1,1 +1,1 @@
-![](https://i.imgur.com/hFEbLUn.png)
+![](https://github.com/CMPUT301F18T14/PicMyMed/blob/UMLDiagrams/doc/PicMyMed.png)

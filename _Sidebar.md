@@ -4,3 +4,4 @@
 3. [Storyboard](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Storyboard)
 4. [Release Planning](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Release-Planning)
 5. [Glossary](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Glossary)
+6. [UML](https://github.com/CMPUT301F18T14/PicMyMed/wiki/UML)

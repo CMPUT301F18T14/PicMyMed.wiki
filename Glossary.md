@@ -1,9 +1,11 @@
 **application:** the mobile application 'PicMyMed'\
 https://www.collinsdictionary.com/dictionary/english/application
 
-**body location:** the area on the body where a patient is recording a problem, record or photo
+**body location:** the area on the body where a patient is recording a problem, record or photo\
+https://en.oxforddictionaries.com/definition/body
 
-**body location photo:** a image of a body figure where a user can select a point on the figure to indicate a body location 
+**body location photo:** a image of a body figure where a user can select a point on the figure to indicate a body location\
+https://en.oxforddictionaries.com/definition/photograph
 
 **care provider :** any individual who provides health services to a patient\
 https://medical-dictionary.thefreedictionary.com/health+care+provider

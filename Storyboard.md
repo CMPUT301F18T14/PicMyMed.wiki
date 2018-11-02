@@ -4,7 +4,7 @@
 
 ## Care Provider Flow
 
-![Care Provider Interface Flow](https://imgur.com/a/S9ruCNJ)
+![Care Provider Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/UI flow2.png)
 
 ## Video 
 Patient Log In: https://youtu.be/UMlfODDKt5g<br/>

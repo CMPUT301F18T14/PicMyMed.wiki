@@ -39,7 +39,8 @@
 | 1 	|   User clicks 'Problems' button	|
 | 2 	|   System displays activity with all the problems, their titles, their dates and their number of records|
 | **Exceptions**	|  **Description**|
-| 2		| System loading problem list fails, displays error message and returns to log in page	|
+| 2		| System loading problem list fails, displays error message	|
+| 2.1		| Returns to log in page	|
 
 -------------------------
 

@@ -2,6 +2,10 @@
 
 ![Patient User Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide1.png)
 
+## Care Provider Flow
+
+![Care Provider Interface Flow](https://imgur.com/a/S9ruCNJ)
+
 ## Video 
 Patient Log In: https://youtu.be/UMlfODDKt5g<br/>
 Patient Sign Up: https://youtu.be/lBd3682BJms<br/>

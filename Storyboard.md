@@ -1,3 +1,7 @@
+## Patient Flow 
+
+![Patient User Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide1.png)
+
 ## Video 
 Patient Log In: https://youtu.be/UMlfODDKt5g<br/>
 Patient Sign Up: https://youtu.be/lBd3682BJms<br/>

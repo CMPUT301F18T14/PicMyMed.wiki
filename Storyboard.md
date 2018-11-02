@@ -41,7 +41,7 @@ A patient can search through their records by pressing the magnifying glass in t
 
 ## View Comment & slideshow (Patient)
 ![](https://media.giphy.com/media/4VXUBVZ17FmVa1OJ2A/giphy.gif)<br/>
-A patient can view their pictures in a slideshow by pressing the button in the top left corner. A patient can view the comments of a care provider by pressing the icon button in top right corner.
+A patient can view their pictures of a particular problem in a slideshow by pressing the button in the top left corner. A patient can view the comments of a care provider by pressing the icon button in top right corner.
 
 ## Profile (Patient)
 ![](https://media.giphy.com/media/g0NZyBqC5St5eMSm0j/giphy.gif)<br/>

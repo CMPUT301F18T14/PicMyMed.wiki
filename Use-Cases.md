@@ -37,7 +37,9 @@
 |Postcondition        	|   The patient's problems are displayed	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks 'Problems' button	|
-| 2 	|   System displays activity with all the problems, their titles, their dates and their number of records	|
+| 2 	|   System displays activity with all the problems, their titles, their dates and their number of records|
+| **Exceptions**	|  **Description**|
+| 2		| System loading problem list fails, displays error message and returns to log in page	|
 
 -------------------------
 
@@ -58,6 +60,7 @@
 | 6 	| User clicks save 		|
 | 7		| System updates the details and displays the problem list  	|
 | **Exceptions**	|  **Description**|
+| 3		| System loading fails to load record, displays error message and displays problem list	|
 | 6		| User enters "Title" greater than 30 characters	|
 | 6.1 	| System displays error message	|
 | 6.2 	| Return to step 4	|
@@ -85,6 +88,8 @@
 | **Exceptions** 	| **Description** 	|
 | 5		| User presses cancel or action is interrupted	|
 | 5.1 	| Go to step 1	|
+| 6		| System failed to delete problem, displays error message 
+| 6.1 |Returns to problem list 	|
 
 -------------------------
 
@@ -102,7 +107,9 @@
 | 3		| User enters optional fields 	|
 | 4		| User clicks save 		|
 | 5		| System creates a record with a timestamp and displays record list	|
-
+| **Exceptions**	|  **Description**|
+| 5		| System fails to save record, display error message 	|
+| 5.1		| Return to step 3	|
 
 -------------
 
@@ -122,6 +129,10 @@
 | 4		| System drops a pin at specified location 	|
 | 5 	| User hits save 	|
 | 6		| System adds geolocation to the record and displays record information 	|
+| **Exceptions**	|  **Description**|
+| 4		| System fails to drop a pin, displays error	|
+| 4.1		| Return to step 3	|
+| 6		| System fails to save location, displays error message.	|
 
 -------------
 
@@ -141,7 +152,9 @@
 | 4		| System highlight location(s)	|
 | 5 	| User hits save 	|
 | 6		| System adds body location(s) to the record and displays record information 	|
-
+| **Exceptions**	|  **Description**|
+| 6		| System fails to save body location, displays error 	|
+| 6.1		| Return to step 4|
 
 ---------------------
 
@@ -201,6 +214,10 @@
 | 8.2.2	| Go to step 10 	|
 | 8.3	| User selects "Cancel" 	|
 | 8.3.1 | Go to step 2 	|
+| 12 | System fails to body location, displays error	|
+| 12.1 | Return to step 11 	|
+| 13 | System fails to save photo to record, displays error	|
+| 13.1 | Return to step 11 	|
 
 -------------------------
 
@@ -280,6 +297,8 @@
 | 6     | User enters userid greater than 8 characters	|
 | 6.1	| System displays error message	|
 | 6.2 	| Return to step 6	|
+| 13 	| System fails to create account, displays error	|
+| 13.1 	| Return to step 12 	|
 
 -------------------------
 
@@ -296,6 +315,9 @@
 | 2 	|   System prompts for new email and phone number	|
 | 3 	|   User enters updated email and phone number	|
 | 4 	|   System updates user's contact info and displays their profile with the updated info	|
+| **Exceptions** 	| **Description** 	|
+| 4     | System fails to update information, displays error 	|
+| 4.1	| Return to step 3	|
 
 -------------------------
 
@@ -333,6 +355,8 @@
 | 4		| System could not find the keyword in the database	|
 | 4.1	| System displays "Items not found" message	|
 | 4.2	| Go to step 2	|
+| 5	| System fails to search, displays error	|
+| 5.1	| return to step 2	|
 
 -------------------------
 
@@ -359,7 +383,8 @@
 | 8		| System could not found the keyword in the database	|
 | 8.1	| System displays "Items not found" message	|
 | 8.2	| Go to step 2	|
-
+| 9	| System fails to search, displays error	|
+| 9.1	| return to step 6	|
 -------------------------
 
 
@@ -385,6 +410,8 @@
 | 8		| System could not found the location in the database	|
 | 8.1	| System displays "Items not found" message	|
 | 8.2	| Go to step 2	|
+| 9	| System fails to search, displays error	|
+| 9.1	| return to step 6	|
 
 -------------------------
 
@@ -399,6 +426,9 @@
 | **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks 'Patients' button	|
 | 2 	|   System displays list of patients assigned to the care provider	|
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display patient list, displays error	|
+| 2.1	| Return to step 1	|
 
 -------------------------
 
@@ -419,6 +449,8 @@
 | 3		| User enters invalid user id	|
 | 3.1 	| System displays error message	|
 | 3.2 	| Return to step 2	|
+| 4		| System fails to add patient, displays error message 	|
+| 4.1 	| Return to step 2	|
 
 -------------------------
 
@@ -434,6 +466,9 @@
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a patient  	|
 | 2		| System displays the history of all problems added for the patient	|
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display problem history, displays error message 	|
+| 2.1 	| Return to step 1	|
 
 -------------------------
 
@@ -455,7 +490,9 @@
 | 6		| User enters comment 	|
 | 7 	| User clicks save button  	|
 | 8		| System saves the comment record under the respective problem with a timestamp and shows the problem lists	|
-
+| **Exceptions** 	| **Description** 	|
+| 8		| System fails to save comment record, displays error message 	|
+| 8.1 	| Return to step 6	|
 
 -------------------------
 
@@ -498,8 +535,11 @@
 | 6 	| System displays all photographs attached to the record in a grid	|
 | 7		| User selects a photograph|
 | 8		| System redirects to a new window and displays the photograph 	|
-
-
+| **Exceptions** 	| **Description** 	|
+| 4		| System fails to display record information, displays error message 	|
+| 4.1 	| Return to step 3	|
+| 8		| System fails to display photograph, displays error message 	|
+| 4.1 	| Return to step 6	|
 -------------------------
 
 |Use Case Name        	| #25. ViewGeoLocationOfRecord	|
@@ -517,7 +557,13 @@
 | 4		| System displays information of the record	|
 | 5		| User clicks the "Geolocation" icon	|
 | 6 	| System displays a map with all pinpointed locations for that record	|
-
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display records, displays error message 	|
+| 2.1 	| Return to step 1	|
+| 4		| System fails to display record information, displays error message 	|
+| 4.1 	| Return to step 2	|
+| 6		| System fails to display maps with pinpoints, displays error message 	|
+| 6.1 	| Return to step 4	|
 
 -------------------------
 
@@ -532,7 +578,9 @@
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks "Map" button on the patient's problem history list  	|
 | 2 	| System shows the map with pinpoints from all records	|
-
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display map with pinpoints, displays error message 	|
+| 2.1 	| Return to step 1	|
 
 -------------------------
 
@@ -549,8 +597,11 @@
 | 2 	| System displays the patient's contact info and problems |
 | 3 	| User clicks on the patient's phone number |
 | 4 	| System opens phone application and dials patient's number |
-
-
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display patient contact info, displays error message 	|
+| 2.1 	| Return to step 1	|
+| 4		| System fails to open phone application, displays error message 	|
+| 2.1 	| Return to step 2	|
 -------------------------
 
 
@@ -567,7 +618,11 @@
 | 2 	| System displays the patient's contact info and problems |
 | 3 	| User clicks on patient's email |
 | 4 	| System opens email application and creates a new email with subject being the problem name |
-
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display patient contact info, displays error message 	|
+| 2.1 	| Return to step 1	|
+| 4		| System fails to open email application, displays error message 	|
+| 2.1 	| Return to step 2	|
 
 -------------------------
 
@@ -585,5 +640,9 @@
 | 2     | System adds comment to patient's problem |
 | 3     | System initiates app notification to the patient  |
 | 4     | Patient receives notification they have a new comment |
-
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to add comment, displays error message 	|
+| 2.1 	| Return to step 1	|
+| 3		| System fails to notify patient	|
+| 3.1 	| Skip step 4	|
 -------------------------

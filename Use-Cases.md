@@ -65,9 +65,8 @@
 | 6		| User enters "Title" greater than 30 characters	|
 | 6.1 	| System displays error message	|
 | 6.2 	| Return to step 4	|
-| 6 	| User enters description greater than 300 characters  	|
-| 6.1 	| System displays error message  	|
-| 6.2 	| Return to step 4  	|
+| 7 	| System fails to update details and display problem list, displays error message   	|
+| 7.1 	| Return to step 4  	|
 
 -------------------------
 

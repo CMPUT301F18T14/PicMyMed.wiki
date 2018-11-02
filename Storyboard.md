@@ -6,7 +6,7 @@
 
 ![Care Provider Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/UI%20flow2.png?raw=true)
 
-*please note: the icon in the profile is not editable by the user, rather it's the logo of the app (which, at this point is indeterminate)
+*Please note: the profile photo is not editable by the user, rather it's the logo of the app (which, at this point is indeterminate).
 
 ## Video 
 Patient Log In: https://youtu.be/UMlfODDKt5g<br/>

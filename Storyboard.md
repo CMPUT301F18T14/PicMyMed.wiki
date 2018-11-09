@@ -22,7 +22,7 @@ User will be prompted to Log In or Sign Up when the app is launched. If Sign Up 
 
 ### Sign Up (Patient & Care Provider)
 ![](https://media.giphy.com/media/ZNoZJT1OgCCj8E7kcM/giphy.gif)
-![](https://media.giphy.com/media/ki8AUjRo1drusF0V8a/giphy.gif)<br/>
+![](https://media.giphy.com/media/5KVX6jINp2uqCjl5zh/giphy.gif)<br/>
 Once the app launches, new users would select the sign up option. They'll be prompted to specify whether they're a patient or care provider, and then urged to create a user id. If they specified they're a patient, the app opens the problems screen and the user is urged to press the plus in the top right corner to add a their first problem. If they're a care provider, the patients screen is opened and the user is urged to add a new patient by clicking on the plus in the top right corner.
 
 ## Problem Page (Patient)

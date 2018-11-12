@@ -148,11 +148,25 @@
 | **Basic Flow** 	| **Description** 	|
 | 1		| User clicks the "Body location" icon	|
 | 2 	| System displays a paper-cut out doll of front and back	|
-| 3		| User identifies and selects body location(s)	|
-| 4		| System highlight location(s)	|
+| 3		| User selects body location from paper-doll cut out	|
+| 4		| System displays x on spot user selected 	|
 | 5 	| User hits save 	|
 | 6		| System adds body location(s) to the record and displays record information 	|
 | **Exceptions**	|  **Description**|
+| 3		| User selects previous body location photo 	|
+| 3.1		| System displays body location photo 	|
+| 3.2		| User selects a point on the photo 	|
+| 3.3		| System displays x on the point selected by the user 	|
+| 3.4		| User selects save 	|
+| 3.5		| System returns to previous menu 	|
+| 3		| User selects camera icon to take a new body location photo 	|
+| 3.1		| System opens camera 	|
+| 3.2		| User takes photo	|
+| 3.3		| System displays photo 	|
+| 3.4		| User selects point on the photo	|
+| 3.5		| System displays x on the point selected by the user  	|
+| 3.6		| User selects save 	|
+| 3.7		| System returns to previous menu 	|
 | 6		| System fails to save body location, displays error 	|
 | 6.1		| Return to step 4|
 

@@ -1,7 +1,6 @@
 ## Patient Flow 
 
-![Patient User Interface Flow]
-(https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide1.png?raw=true)<br/>
+![Patient Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide1.png?raw=true)
 
 ## Care Provider Flow
 

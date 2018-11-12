@@ -300,19 +300,17 @@
 | 4 	| User clicks the respective option	|
 | 5		| System prompts the user to enter their userid with restrictions as hint 	|
 | 6		| User enters the userid and clicks "OK" 	|
-| 7		| System saves the userid, and prompts the user to enter their password 	|
-| 8		| User enters the password and clicks "OK" 	|
-| 9		| System saves the password, and prompts the user to enter their email address 	|
-| 10		| User enters the email address and clicks "OK" 	|
-| 11		| System saves the email address, and prompts the user to enter their phone number 	|
-| 12	| User enters the phone number and clicks "OK" 	|
-| 13	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
+| 7		| System saves the userid, and prompts the user to enter their email address 	|
+| 8		| User enters the email address and clicks "OK" 	|
+| 9		| System saves the email address, and prompts the user to enter their phone number 	|
+| 10	| User enters the phone number and clicks "OK" 	|
+| 11	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
 | **Exceptions** 	| **Description** 	|
 | 6     | User enters userid greater than 8 characters	|
 | 6.1	| System displays error message	|
 | 6.2 	| Return to step 6	|
-| 13 	| System fails to create account, displays error	|
-| 13.1 	| Return to step 12 	|
+| 11 	| System fails to create account, displays error	|
+| 11.1 	| Return to step 10 	|
 
 -------------------------
 
@@ -409,19 +407,19 @@
 |Goal                 	|  Search problems or records by body location	|
 |Trigger              	|  User selects a body location 	|
 |Precondition         	|  User has logged in successfully  	|
-|Postcondition        	|  Items matching body location are displayed 	|
+|Postcondition        	|  Records matching body location are displayed 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks on the search icon 	|
 | 2 	| System prompts the search bar with a drop-down list of optional filters	|
 | 3		| User clicks on the drop-down filter option 	|
 | 4		| System shows two filtering option, "Geo-location", and "Body-location"  	|
 | 5		| User clicks on "Body-location"	|
-| 6		| System prompts the user to select a body location on a cut-out doll	|
-| 7		| User selects a location and clicks "OK"	|
+| 6		| System prompts the user to select a body location photo	|
+| 7		| User selects a body location photo and clicks "OK"	|
 | 8		| User clicks the "Search icon" 	|
-| 9		| System returns the requested items containing the body location filter|
+| 9		| System returns records containing the body location photo selected |
 | **Exceptions** 	| **Description** 	|
-| 8		| System could not found the location in the database	|
+| 8		| System could not found the body photo location in the database	|
 | 8.1	| System displays "Items not found" message	|
 | 8.2	| Go to step 2	|
 | 9	| System fails to search, displays error	|

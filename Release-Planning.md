@@ -13,13 +13,13 @@ Priority is assigned as followed: \
 **Completed by – October 12, 2018**\
 _Focus is to develop a professional and relevant project name and establish group work norms_
 
-| **Tasks**      |    **Priority**             |    **Assigned To**          |
-|----------------|-----------------------------|-----------------------------|
-|                                             |                 |              |                 |
-|   Come up with Project Name    |      1          |     All Members        |
-|   Create Git Organization    |     1       |     Shawna     |
-|   Create Git Repository   |         1       |      Umer       |
-|   All Members Connect and Commit to Repo   |       1         |      All Members       |
+| **Tasks**      |    **Priority**             |    **Assigned To**          |  Progress     |
+|----------------|-----------------------------|-----------------------------|-----------------------------|
+|                |                             |                             |                 |
+|   Come up with Project Name    |      1          |     All Members        |       Completed         |
+|   Create Git Organization    |     1       |     Shawna     |      Completed          |
+|   Create Git Repository   |         1       |      Umer       |     Completed           |
+|   All Members Connect and Commit to Repo   |       1         |      All Members       |      Completed          |
 
 
 ------------------------------
@@ -28,15 +28,15 @@ _Focus is to develop a professional and relevant project name and establish grou
 **Completed by – October 22, 2018**\
 _Focus is to develop and create PicMyMed project plan. Planning use cases, user interface design and storyboard to provide vision and skeleton for development_
 
-| **Tasks**      |    **Priority**             |    **Assigned To**          |
-|----------------|-----------------------------|-----------------------------|
-|                |                             |                             |
-|   Discuss and Decide on Application Goals and Ideas    |      1          |     All Members        |
-|   Develop Use Cases   |         1       |      Shawna, Apu, Umer, Debra       |
-|   Create Storyboard   |       1         |      Eenna, Ian       |
-|   Create Release Planning timeline   |       1         |      All members       |
-|   Create Glossary   |       1         |      Shawna, Apu, Umer, Debra       |
-|   Decide on "WOW" factor   |       1         |      All Members       |
+| **Tasks**      |    **Priority**             |    **Assigned To**          |   Progress          |
+|----------------|-----------------------------|-----------------------------|-----------------------------|
+|                |                             |                             |                             |
+|   Discuss and Decide on Application Goals and Ideas    |      1          |     All Members    | Completed      |
+|   Develop Use Cases   |         1       |      Shawna, Apu, Umer, Debra       |  Completed      |
+|   Create Storyboard   |       1         |      Eenna, Ian       | Completed      |
+|   Create Release Planning timeline   |       1         |      All members       | Completed      |
+|   Create Glossary   |       1         |      Shawna, Apu, Umer, Debra       | Completed      |
+|   Decide on "WOW" factor   |       1         |      All Members       | Completed      |
 
 ------------------------------
 
@@ -45,18 +45,18 @@ _Focus is to develop and create PicMyMed project plan. Planning use cases, user 
 **Halfway Meeting – October 26, 2018**\
 _Focus is to begin object-oriented analysis and design. Use cases such as creating user profile, user adding problems, adding records, patient viewing problem records and caregiver adding patients will be implemented into PicMyMed. A basic user interface may be implemented._
 
-| **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
-|---------------------------------------------|-----------------|--------------|--------------|
-|                                             |                 |              |                 |
-| UML                                         |                 | 1 Required     | All members                |
-| Unit Test                                   |                 | 1 Required     | All members                |
-| Basic Classes                               |                 | 1 Required     | All members                |
-| Creating User Profile                       | UC 13            |   2           | Apu, Umer                |
-| Adding problems                             | UC 1            |    2          | Debra, Umer                |
-| Adding Records                              | UC 5            |    2          | Ian, Umer                |
-| Adding patients                             | UC 20           |    2          | Eenna, Umer                |
-| Basic UI                                   |                 |    4         |                 |
-| Patient Views problem records               | UC 2            |   2           | Shawna, Umer                |
+| **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
+|---------------------------------------------|-----------------|--------------|--------------|--------------|
+|                                             |                 |              |                             |
+| UML                                         |                 | 1 Required     | All members | Completed |
+| Unit Test                                   |                 | 1 Required     | All members | Completed |
+| Basic Classes                               |                 | 1 Required     | All members | Completed |
+| Creating User Profile                       | UC 13            |   2           | Apu, Umer | Not completed  |
+| Adding problems                             | UC 1            |    2          | Debra, Umer | Not completed  |
+| Adding Records                              | UC 5            |    2          | Ian, Umer | Not completed  |
+| Adding patients                             | UC 20           |    2          | Eenna, Umer | Not completed  |
+| Basic UI                                   |                 |    4         |    Ian        | Completed  |
+| Patient Views problem records               | UC 2            |   2           | Shawna, Umer | Not completed  |
 
 ------------------------------
 
@@ -65,31 +65,37 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 **Half-Way Meeting – November 11, 2018**\
 -Focus is to continue developing PicMyMed application and complete a half-way prototype. Basic server connectivity will be established. Use cases such as patient editing, deleting, adding geo-locations, adding body-locations, adding title, add records and adding photos will be implemented. Care provider functionality of viewing patient records and adding comments will be added. Riskier task of elastic search will begun to be implemented in application functionality._
 
-| **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
-|---------------------------------------------|-----------------|--------------|--------------|
-|                                             |                 |              |                 |
-| Basic server connectivity                   |                 | 1 Required     | Apu                 |
-| DataSynchronization                         | UC 23           |   2           | Ian                |
-| Patient edits problem                       | UC 3            |   1           | Debra                |
-| Patient views problem records.              | UC 10            |   1           | Umer                |
-| Patient deletes records                     | UC 4            |   1           | Umer                 |
-| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Shawna                |
-| View Geo Location                           | UC 25           |   4           | Eenna                |
-| Patient views record photo                  | UC 24           |   4           | Eenna                |
-| Patient adds body-location to record        | UC 7            |   3           | Apu                |
-| Patients add title and comment to record    | UC 8     |   1           | Umer                 |
-| Patient adds photos to record               | UC 9            |   1           | Umer                 |
-| Care provider views patient records       | UC 11           |     1         | Debra                |
-| Care provider adds comments to **problems** | UC 22           |   1           | Debra                 |
-| Patient edits contact info                  | UC 14           |   1           | Ian                |
-| MapShowing problem records                  | UC 27           |   4           | Shawna                 |
-| View User Information                       | UC 15           |   1           | Ian                |
-| Care provider adds assigned patients        | UC 20           |   1           | Eenna                |
-| Care provider browses problems              | UC 21           |   1           | Eenna                |
-| Care provider views problem record          | UC 11           |   1           | Eenna                |
-| Care provider views assigned patients    | UC 19      |           2   | Eenna                 |
-| Patient takes body location photo           | UC 9            |    3          | Debra                 |
-| Basic ElasticSearch                         | UC 16           |     2         | All members                 |
+| **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
+|---------------------------------------------|-----------------|--------------|--------------|--------------|
+|                                             |                 |              |                 |         |
+| Creating User Profile                       | UC 13            |   2           | Apu, Umer | Not completed  |
+| Adding problems                             | UC 1            |    2          | Debra, Umer | Not completed  |
+| Adding Records                              | UC 5            |    2          | Ian, Umer | Not completed  |
+| Adding patients                             | UC 20           |    2          | Eenna, Umer | Not completed  |
+| Basic UI                                   |                 |    4         |    Ian        | Completed  |
+| Patient Views problem records               | UC 2            |   2           | Shawna, Umer | Not completed  |
+| Basic server connectivity                   |                 | 1 Required     | Apu    | Not completed  |
+| DataSynchronization                         | UC 23           |   2           | Ian     | Not completed  |
+| Patient edits problem                       | UC 3            |   1           | Debra    | Not completed  |
+| Patient views problem records.              | UC 10            |   1           | Umer     | Not completed  |
+| Patient deletes records                     | UC 4            |   1           | Umer      | Not completed  |
+| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Shawna     | Not completed  |
+| View Geo Location                           | UC 25           |   4           | Eenna     | Not completed  |
+| Patient views record photo                  | UC 24           |   4           | Eenna      | Not completed  |
+| Patient adds body-location to record        | UC 7            |   3           | Apu        | Not completed  |
+| Patients add title and comment to record    | UC 8     |   1           | Umer              | Not completed  |
+| Patient adds photos to record               | UC 9            |   1           | Umer        | Not completed  |
+| Care provider views patient records       | UC 11           |     1         | Debra          | Not completed  |
+| Care provider adds comments to **problems** | UC 22           |   1           | Debra         | Not completed  |
+| Patient edits contact info                  | UC 14           |   1           | Ian           | Not completed  |
+| MapShowing problem records                  | UC 27           |   4           | Shawna       | Not completed  |
+| View User Information                       | UC 15           |   1           | Ian          | Not completed  |
+| Care provider adds assigned patients        | UC 20           |   1           | Eenna        | Not completed  |
+| Care provider browses problems              | UC 21           |   1           | Eenna        | Not completed  |
+| Care provider views problem record          | UC 11           |   1           | Eenna         | Not completed  |
+| Care provider views assigned patients    | UC 19      |           2   | Eenna                 | Not completed  |
+| Patient takes body location photo           | UC 9            |    3          | Debra         | Not completed  |
+| Basic ElasticSearch                         | UC 16           |     2         | All members   | Not completed  |
 
 ------------------------------
 

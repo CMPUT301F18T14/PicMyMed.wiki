@@ -90,10 +90,10 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Patient edits contact info                  | UC 14           |   1           | Ian           | Not completed  |
 | MapShowing problem records                  | UC 27           |   4           | Shawna       | Not completed  |
 | View User Information                       | UC 15           |   1           | Ian          | Not completed  |
-| Care provider adds assigned patients        | UC 20           |   1           | Eenna        | Not completed  |
-| Care provider browses problems              | UC 21           |   1           | Eenna        | Not completed  |
-| Care provider views problem record          | UC 11           |   1           | Eenna         | Not completed  |
-| Care provider views assigned patients    | UC 19      |           2   | Eenna                 | Not completed  |
+| Care provider adds assigned patients        | UC 20           |   1           | Debra        | Not completed  |
+| Care provider browses problems              | UC 21           |   1           | Debra        | Not completed  |
+| Care provider views problem record          | UC 11           |   1           | Debra         | Not completed  |
+| Care provider views assigned patients    | UC 19      |           2   | Debra                 | Not completed  |
 | Patient takes body location photo           | UC 9            |    3          | Apu         | Not completed  |
 | Basic ElasticSearch                         | UC 16           |     2         | Apu,Umer   | Not completed  |
 

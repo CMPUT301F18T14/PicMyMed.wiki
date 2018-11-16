@@ -68,18 +68,18 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
 |---------------------------------------------|-----------------|--------------|--------------|--------------|
 |                                             |                 |              |                 |         |
-| Creating User Profile                       | UC 13            |   2           | Apu, Umer | Not completed  |
-| Adding problems                             | UC 1            |    2          | Debra, Umer | Not completed  |
-| Adding Records                              | UC 5            |    2          | Ian, Umer | Not completed  |
-| Adding patients                             | UC 20           |    2          | Eenna, Umer | Not completed  |
-| Basic UI                                   |                 |    4         |    Ian        | Completed  |
-| Patient Views problem records               | UC 2            |   2           | Shawna, Umer | Not completed  |
-| Basic server connectivity                   |                 | 1 Required     | Apu    | Not completed  |
-| DataSynchronization                         | UC 23           |   2           | Ian     | Not completed  |
-| Patient edits problem                       | UC 3            |   1           | Debra    | Not completed  |
-| Patient views problem records.              | UC 10            |   1           | Umer     | Not completed  |
-| Patient deletes records                     | UC 4            |   1           | Umer      | Not completed  |
-| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Shawna     | Not completed  |
+| Creating User Profile                       | UC 13            |   2           | ??? | Not completed  |
+| Adding problems                             | UC 1            |    2          | Ian | Completed  |
+| Adding Records                              | UC 5            |    2          | Ian | Completed  |
+| Adding patients                             | UC 20           |    2          | ??? | Not completed  |
+| Basic UI                                   |                 |    4         |    Ian, Shawna, Debra  | Completed  |
+| Patient Views problem records               | UC 2            |   2           | Ian | Completed |
+| Basic server connectivity                   |                 | 1 Required     | Apu, Umer    | Completed  |
+| DataSynchronization                         | UC 23           |   2           | ???     | Not completed  |
+| Patient edits problem                       | UC 3            |   1           | Ian    | Not completed  |
+| Patient views problem records.              | UC 10            |   1           | Ian     | Completed  |
+| Patient deletes records                     | UC 4            |   1           | Ian      | Completed |
+| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | Not completed  |
 | View Geo Location                           | UC 25           |   4           | Eenna     | Not completed  |
 | Patient views record photo                  | UC 24           |   4           | Eenna      | Not completed  |
 | Patient adds body-location to record        | UC 7            |   3           | Apu        | Not completed  |
@@ -94,8 +94,8 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Care provider browses problems              | UC 21           |   1           | Eenna        | Not completed  |
 | Care provider views problem record          | UC 11           |   1           | Eenna         | Not completed  |
 | Care provider views assigned patients    | UC 19      |           2   | Eenna                 | Not completed  |
-| Patient takes body location photo           | UC 9            |    3          | Debra         | Not completed  |
-| Basic ElasticSearch                         | UC 16           |     2         | All members   | Not completed  |
+| Patient takes body location photo           | UC 9            |    3          | Apu         | Not completed  |
+| Basic ElasticSearch                         | UC 16           |     2         | Apu,Umer   | Not completed  |
 
 ------------------------------
 

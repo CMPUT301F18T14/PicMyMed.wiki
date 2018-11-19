@@ -95,11 +95,13 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Care provider views problem record          | UC 11           |   1           | Debra         | Not completed  |
 | Care provider views assigned patients    | UC 19      |           2   | Debra                 | Not completed  |
 | Patient takes body location photo           | UC 9            |    3          | Apu, Ian         | 80%  |
+| Patient views problem slideshow             | UC 12           |       1       | Apu    | Completed  |
 | Basic ElasticSearch                         | UC 16           |     2         | Umer   | completed  |
 | Photo Size                                  | UC 9            |     2         | Apu    | completed  |
 | Map suggesting place                        | UC 25           |     2         | Apu    | completed  |
 | UI careprovider                             | UC 16           |     2         | Eenna  | completed  |
 | UI patient                                  | UC 16           |     2         | Eenna  | completed  |
+| View map of problem records                 | UC 26           |     3         | Apu    | Complete   |
 
 ------------------------------
 
@@ -111,11 +113,9 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |---------------------------------------------|-----------------|--------------|-----------------|
 |                                             |                 |              |                 |
-| Patient views problem slideshow             | UC 12           |       1       | Debra                 |
 | Search database by keyword                  | UC 16           |       1       | All members                |
 | Search database by geolocation              | UC 17           |       1       | All members                |
 | Search database by body location              | UC 18           |       1       | All members                |
-| View map of problem records               | UC 26           |       1       | Shawna                |
 | Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        | Ian                 |
 | Wow Factor - App notifications               | UC 29           |     2         | Umer               |
 | Beautification                              |                 |      2        | Apu                 |

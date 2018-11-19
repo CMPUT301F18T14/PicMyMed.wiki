@@ -63,39 +63,43 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 **Project Part 4 (Half-Way Prototype)**\
 **Due – November 20, 2018**\
 **Half-Way Meeting – November 11, 2018**\
--Focus is to continue developing PicMyMed application and complete a half-way prototype. Basic server connectivity will be established. Use cases such as patient editing, deleting, adding geo-locations, adding body-locations, adding title, add records and adding photos will be implemented. Care provider functionality of viewing patient records and adding comments will be added. Riskier task of elastic search will begun to be implemented in application functionality._
+-The focus is to continue developing PicMyMed application and complete a half-way prototype. Basic server connectivity will be established. Use cases such as patient editing, deleting, adding geo-locations, adding body-locations, adding the title, add records and adding photos will be implemented. Care provider functionality of viewing patient records and adding comments will be added. The riskier task of elasticsearch will begin to be implemented in application functionality._
 
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
 |---------------------------------------------|-----------------|--------------|--------------|--------------|
 |                                             |                 |              |                 |         |
-| Creating User Profile                       | UC 13            |   2           | ??? | Not completed  |
+| Creating User Profile                       | UC 13            |   2           | Umar, Debra, Shawna | Completed  |
 | Adding problems                             | UC 1            |    2          | Ian | Completed  |
 | Adding Records                              | UC 5            |    2          | Ian | Completed  |
-| Adding patients                             | UC 20           |    2          | ??? | Not completed  |
+| Adding patients                             | UC 20           |    2          | Umar, Debra, Shawna | Completed  |
 | Basic UI                                   |                 |    4         |    Ian, Shawna, Debra  | Completed  |
 | Patient Views problem records               | UC 2            |   2           | Ian | Completed |
 | Basic server connectivity                   |                 | 1 Required     | Apu, Umer    | Completed  |
-| DataSynchronization                         | UC 23           |   2           | ???     | Not completed  |
+| DataSynchronization                         | UC 23           |   2           | Umar, Apu     | Not completed  |
 | Patient edits problem                       | UC 3            |   1           | Ian    | Not completed  |
 | Patient views problem records.              | UC 10            |   1           | Ian     | Completed  |
 | Patient deletes records                     | UC 4            |   1           | Ian      | Completed |
-| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | Not completed  |
-| View Geo Location                           | UC 25           |   4           | Eenna     | Not completed  |
-| Patient views record photo                  | UC 24           |   4           | Eenna      | Not completed  |
-| Patient adds body-location to record        | UC 7            |   3           | Apu        | Not completed  |
+| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | 80%  |
+| View Geo Location                           | UC 25           |   4           | Apu     | Completed  |
+| Patient views record photo                  | UC 24           |   4           | Eenna, Apu      | Not completed  |
+| Patient adds body-location to record        | UC 7            |   3           | Ian, Apu, Eenna | Not completed  |
 | Patients add title and comment to record    | UC 8     |   1           | Umer              | Not completed  |
-| Patient adds photos to record               | UC 9            |   1           | Umer        | Not completed  |
+| Patient adds photos to record               | UC 9            |   1           | Umer, Apu        | Not completed  |
 | Care provider views patient records       | UC 11           |     1         | Debra          | Not completed  |
 | Care provider adds comments to **problems** | UC 22           |   1           | Debra         | Not completed  |
 | Patient edits contact info                  | UC 14           |   1           | Ian           | Not completed  |
-| MapShowing problem records                  | UC 27           |   4           | Shawna       | Not completed  |
+| MapShowing problem records                  | UC 27           |   4           | Shawna, Apu, Ian       | 60% |
 | View User Information                       | UC 15           |   1           | Ian          | Not completed  |
 | Care provider adds assigned patients        | UC 20           |   1           | Debra        | Not completed  |
 | Care provider browses problems              | UC 21           |   1           | Debra        | Not completed  |
 | Care provider views problem record          | UC 11           |   1           | Debra         | Not completed  |
 | Care provider views assigned patients    | UC 19      |           2   | Debra                 | Not completed  |
-| Patient takes body location photo           | UC 9            |    3          | Apu         | Not completed  |
-| Basic ElasticSearch                         | UC 16           |     2         | Apu,Umer   | Not completed  |
+| Patient takes body location photo           | UC 9            |    3          | Apu, Ian         | 80%  |
+| Basic ElasticSearch                         | UC 16           |     2         | Umer   | completed  |
+| Photo Size                                  | UC 9            |     2         | Apu    | completed  |
+| Map suggesting place                        | UC 25           |     2         | Apu    | completed  |
+| UI careprovider                             | UC 16           |     2         | Eenna  | completed  |
+| UI patient                                  | UC 16           |     2         | Eenna  | completed  |
 
 ------------------------------
 

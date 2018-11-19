@@ -1,5 +1,5 @@
 **Release Planning**\
-This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. Task progress will be updated. Any task not completed for a release will be moved to the next release.  [https://github.com/CMPUT301F18T14/PicMyMed/projects/1](View project progress here.) \
+This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. Task progress will be updated. Any task not completed for a release will be moved to the next release.  [Click here to view project progress](https://github.com/CMPUT301F18T14/PicMyMed/projects/1)\
 \
 Priority is assigned as followed: \
 **1** - High priority (must be done for this release) \

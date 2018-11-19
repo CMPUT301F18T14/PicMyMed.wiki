@@ -52,5 +52,8 @@ https://www.collinsdictionary.com/dictionary/english/title
 **user:** a person who makes use of the application\
 https://www.collinsdictionary.com/dictionary/english/user
 
-**user id:** also know as **username**, the name that you use when accessing the application, and allows your care provider to view your records\
+**username:** the name that you use when accessing the application, and allows your care provider to view your records\
 https://www.collinsdictionary.com/dictionary/english/username
+
+**user id:** the unique string used to identify a user in the database
+https://www.techopedia.com/definition/12552/user-identification-user-id

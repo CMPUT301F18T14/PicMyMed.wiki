@@ -99,8 +99,8 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Basic ElasticSearch                         | UC 16           |     2         | Umer   | completed  |
 | Photo Size                                  | UC 9            |     2         | Apu    | completed  |
 | Map suggesting place                        | UC 25           |     2         | Apu    | completed  |
-| UI careprovider                             | UC 16           |     2         | Eenna  | completed  |
-| UI patient                                  | UC 16           |     2         | Eenna  | completed  |
+| UI careprovider                             | UC 16           |     2         | Shawna, Debra  | completed  |
+| UI patient                                  | UC 16           |     2         | Shawna, Debra  | completed  |
 | View map of problem records                 | UC 26           |     3         | Apu    | Complete   |
 
 ------------------------------

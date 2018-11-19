@@ -530,7 +530,7 @@
 ---------------------
 
 
-|Use Case Name        	| #24. PatientViewsRecordPhotos	|
+|Use Case Name        	| #24. UserViewsRecordPhotos	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 09.02.01	|
 |Participating Actors 	|  Patient, Care provider 	|

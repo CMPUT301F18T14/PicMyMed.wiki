@@ -11,3 +11,4 @@ Below is a reference to all software used in PicMyMed.
 | CardView | Display of problems and records  | Apache 2.0 | https://github.com/googlesamples/android-CardView |
 | CircleIndicator | Display of problems and records  | Apache 2.0 | https://github.com/ongakuer/CircleIndicator |
 | JUnit 4 | Java testing  | EPL | https://junit.org/junit4/index.html |
+| Jest-Droid | For elastic search | Apache 2.0 | https://github.com/searchbox-io/Jest/tree/master/jest-droid |

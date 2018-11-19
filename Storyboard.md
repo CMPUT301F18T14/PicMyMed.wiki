@@ -4,6 +4,7 @@
 
 ## Care Provider Flow
 ![Care Provider Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/test.png?raw=true)
+https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UIflow/test.png
 ![Care Provider Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide2.png)
 
 *Please note: the profile photo is not editable by the user, rather it's the logo of the app (which, at this point is indeterminate).

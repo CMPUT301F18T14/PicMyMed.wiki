@@ -1,5 +1,5 @@
 **Release Planning**\
-This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. \
+This document outlines the planned tasks and release deadline for the development of PicMyMed application. The tasks follow the Use Cases outlined in the [Use Cases page](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Use-Cases). Tasks are delegated to a team member. Task progress will be updated. Any task not completed for a release will be moved to the next release.  \
 \
 Priority is assigned as followed: \
 **1** - High priority (must be done for this release) \
@@ -51,7 +51,7 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | UML                                         |                 | 1 Required     | All members | Completed |
 | Unit Test                                   |                 | 1 Required     | All members | Completed |
 | Basic Classes                               |                 | 1 Required     | All members | Completed |
-| Creating User Profile                       | UC 13            |   2           | Apu, Umer | Not completed  |
+| Creating User Profile                       | UC 13            |   2           | Apu, Umer | Not completed |
 | Adding problems                             | UC 1            |    2          | Debra, Umer | Not completed  |
 | Adding Records                              | UC 5            |    2          | Ian, Umer | Not completed  |
 | Adding patients                             | UC 20           |    2          | Eenna, Umer | Not completed  |

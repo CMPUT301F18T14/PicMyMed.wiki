@@ -76,32 +76,32 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Patient Views problem records               | UC 2            |   2           | Ian | Completed |
 | Basic server connectivity                   |                 | 1 Required     | Apu, Umer    | Completed  |
 | DataSynchronization                         | UC 23           |   2           | Umar, Apu     | Not completed  |
-| Patient edits problem                       | UC 3            |   1           | Ian    | Not completed  |
-| Patient views problem records.              | UC 10            |   1           | Ian     | Completed  |
+| Patient edits problem                       | UC 3            |   1           | Umar, Ian    | Completed  |
+| Patient views problem records.              | UC 10            |   1           | Umar, Ian     | Completed  |
 | Patient deletes records                     | UC 4            |   1           | Ian      | Completed |
 | Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | 80%  |
-| View Geo Location                           | UC 25           |   4           | Apu     | Completed  |
+| View Geo Location                           | UC 25           |   4           | Apu     | Not Completed  |
 | Patient views record photo                  | UC 24           |   4           | Eenna, Apu      | Not completed  |
 | Patient adds body-location to record        | UC 7            |   3           | Ian, Apu, Eenna | Not completed  |
-| Patients add title and comment to record    | UC 8     |   1           | Umer              | Not completed  |
+| Patients add title and comment to record    | UC 8     |   1           | Umer              | Completed  |
 | Patient adds photos to record               | UC 9            |   1           | Umer, Apu        | Not completed  |
 | Care provider views patient records       | UC 11           |     1         | Debra          | Not completed  |
 | Care provider adds comments to **problems** | UC 22           |   1           | Debra         | Not completed  |
-| Patient edits contact info                  | UC 14           |   1           | Ian           | Not completed  |
-| MapShowing problem records                  | UC 27           |   4           | Shawna, Apu, Ian       | 60% |
-| View User Information                       | UC 15           |   1           | Ian          | Not completed  |
+| Patient edits contact info                  | UC 14           |   1           | Shawna, Debra  | Completed  |
+| MapShowing problem records                  | UC 27           |   4           | Shawna, Apu, Ian    | 60% |
+| View User Information                       | UC 15           |   1           | Debra, Shawna     | Completed  |
 | Care provider adds assigned patients        | UC 20           |   1           | Debra        | Not completed  |
 | Care provider browses problems              | UC 21           |   1           | Debra        | Not completed  |
 | Care provider views problem record          | UC 11           |   1           | Debra         | Not completed  |
 | Care provider views assigned patients    | UC 19      |           2   | Debra                 | Not completed  |
-| Patient takes body location photo           | UC 9            |    3          | Apu, Ian         | 80%  |
-| Patient views problem slideshow             | UC 12           |       1       | Apu    | Completed  |
+| Patient takes body location photo           | UC 9            |    3          | Apu, Ian         | Not completed |
+| Patient views problem slideshow             | UC 12           |       1       | Apu    | 80% Completed  |
 | Basic ElasticSearch                         | UC 16           |     2         | Umer   | completed  |
-| Photo Size                                  | UC 9            |     2         | Apu    | completed  |
-| Map suggesting place                        | UC 25           |     2         | Apu    | completed  |
+| Photo Size                                  | UC 9            |     2         | Apu    | 80% completed  |
+| Map suggesting place                        | UC 25           |     2         | Apu    | 80% completed  |
 | UI careprovider                             | UC 16           |     2         | Shawna, Debra  | completed  |
 | UI patient                                  | UC 16           |     2         | Shawna, Debra  | completed  |
-| View map of problem records                 | UC 26           |     3         | Apu    | Complete   |
+| View map of problem records                 | UC 26           |     3         | Apu    | 80% Complete   |
 
 ------------------------------
 

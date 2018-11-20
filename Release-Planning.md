@@ -84,16 +84,16 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Patient views record photo                  | UC 24           |   4           | Eenna, Apu      | Not completed  |
 | Patient adds body-location to record        | UC 7            |   3           | Ian, Apu, Eenna | Not completed  |
 | Patients add title and comment to record    | UC 8     |   1           | Umer              | Completed  |
-| Patient adds photos to record               | UC 9            |   1           | Umer, Apu        | Not completed  |
+| Patient adds photos to record               | UC 9            |   1           | Umer, Apu        | 80% Not completed  |
 | Care provider views patient records       | UC 11           |     1         | Debra          | Not completed  |
 | Care provider adds comments to **problems** | UC 22           |   1           | Debra         | Not completed  |
 | Patient edits contact info                  | UC 14           |   1           | Shawna, Debra  | Completed  |
 | MapShowing problem records                  | UC 27           |   4           | Shawna, Apu, Ian    | 60% |
 | View User Information                       | UC 15           |   1           | Debra, Shawna     | Completed  |
-| Care provider adds assigned patients        | UC 20           |   1           | Debra        | Not completed  |
+| Care provider adds assigned patients        | UC 20           |   1           | Debra, Eenna  | Completed  |
 | Care provider browses problems              | UC 21           |   1           | Debra        | Not completed  |
-| Care provider views problem record          | UC 11           |   1           | Debra         | Not completed  |
-| Care provider views assigned patients    | UC 19      |           2   | Debra                 | Not completed  |
+| Care provider views problem record          | UC 11           |   1           | Debra    | Not completed  |
+| Care provider views assigned patients    | UC 19      |           2   | Debra, Eenna         | Completed  |
 | Patient takes body location photo           | UC 9            |    3          | Apu, Ian         | Not completed |
 | Patient views problem slideshow             | UC 12           |       1       | Apu    | 80% Completed  |
 | Basic ElasticSearch                         | UC 16           |     2         | Umer   | completed  |

@@ -1,2 +1,2 @@
-![](https://github.com/CMPUT301F18T14/PicMyMed/blob/UMLDiagrams/PicMyMed.png)
-[Larger Image](https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UMLDiagrams/PicMyMed.png)
+![](https://github.com/CMPUT301F18T14/PicMyMed/blob/UMLDiagrams/doc/PicMyMedWithControllers.png)
+[Larger Image](https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UMLDiagrams/doc/PicMyMedWithControllers.png)

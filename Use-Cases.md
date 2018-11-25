@@ -307,7 +307,7 @@
 | 6		| User enters userid, email address and phone number and clicks "OK" 	|
 | 7	| System saves userid, email address and phone number, and re-direct to the login page after creating the account successfully	|
 | **Exceptions** 	| **Description** 	|
-| 6     | User enters userid greater than 8 characters	|
+| 6     | User enters userid less than 8 characters	|
 | 6.1	| System displays error message	|
 | 6.2 	| Return to step 6	|
 | 7 	| System fails to create account, displays error	|

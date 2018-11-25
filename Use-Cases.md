@@ -767,7 +767,6 @@
 | 1     | User connects to Elastic Search database    |
 | 2     | System sends and retrieves data to database  |
 | 3     | User sees data from server in app   |
-
 | **Exceptions** 	| **Description** 	|
 | 2		| System fails to send and receive data 	|
 | 2.1 	| Return to step 1	|

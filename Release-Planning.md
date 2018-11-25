@@ -110,8 +110,8 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 **Halfway Meeting – November 26, 2018**\
 _Focus is to complete any use cases that have not been implemented yet. A final prototype of the application should be completed by the deadline._
 
-| **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
-|---------------------------------------------|-----------------|--------------|-----------------|
+| **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
+|---------------------------------------------|-----------------|--------------|-----------------|--------------|
 |                                             |                 |              |                 |
 | DataSynchronization                         | UC 23           |   2           | Umar, Apu     | Not completed  |
 | Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | Not completed  |

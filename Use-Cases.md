@@ -138,7 +138,7 @@
 
 |Use Case Name        	| #7. PatientAddsBodyLocationToRecord	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 01.05.01, US 02.02.01, US 02.04.01, US 11.03.01 |
+|Related Artifacts 		|  US 01.05.01, US 02.02.01, US 02.04.01, US 11.03.01, US 11.05.01, US 11.06.01, US 11.08.01, US 11.09.01 |
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Adding body location to a record 	|
 |Trigger              	|  Patient is editing a record and clicks the "Body location" icon	|
@@ -150,8 +150,11 @@
 | 2 	| System displays a paper-cut out doll of front and back	|
 | 3		| User selects body location from paper-doll cut out	|
 | 4		| System displays x on spot user selected 	|
-| 5 	| User hits save 	|
-| 6		| System adds body location(s) to the record and displays record information 	|
+| 5		| System prompts user to enter a label 	|
+| 6		| User enters a label 	|
+| 7 	| User hits save 	|
+| 8		| System adds body location photo to the record and displays record information 	|
+| 9		| System saves body location photo to local and to database	|
 | **Exceptions**	|  **Description**|
 | 3		| User selects previous body location photo 	|
 | 3.1		| System displays body location photo 	|
@@ -167,8 +170,10 @@
 | 3.5		| System displays x on the point selected by the user  	|
 | 3.6		| User selects save 	|
 | 3.7		| System returns to previous menu 	|
-| 6		| System fails to save body location, displays error 	|
-| 6.1		| Return to step 4|
+| 8		| System fails to save body location, displays error 	|
+| 8.1		| Return to step 4|
+| 9		| System fails to save body location photo to database and local |
+| 9.1		| Return to step 8 |
 
 ---------------------
 
@@ -287,7 +292,7 @@
 
 |Use Case Name        	| #13. CreatingUserProfile	|
 |----------------------	|---	|
-|Related Artifacts 		|  US 03.01.01, US 03.01.02, US 03.01.03	|
+|Related Artifacts 		|  US 03.01.01, US 03.01.02, US 03.01.03,US 03.04.01 |
 |Participating Actors 	|  Patient, care provider 	|
 |Goal                 	|  Creating a user profile 	|
 |Trigger              	|  User opens the application and selects creates new profile	|
@@ -298,19 +303,15 @@
 | 2		| User chooses "Signup" 	|
 | 3 	| System asks the user if they are a patient or a care provider  	|
 | 4 	| User clicks the respective option	|
-| 5		| System prompts the user to enter their userid with restrictions as hint 	|
-| 6		| User enters the userid and clicks "OK" 	|
-| 7		| System saves the userid, and prompts the user to enter their email address 	|
-| 8		| User enters the email address and clicks "OK" 	|
-| 9		| System saves the email address, and prompts the user to enter their phone number 	|
-| 10	| User enters the phone number and clicks "OK" 	|
-| 11	| System saves the phone number, and re-direct to the login page after creating the account successfully	|
+| 5| System prompts the user to enter their userid with restrictions as hints, email address and phone number 	|
+| 6		| User enters userid, email address and phone number and clicks "OK" 	|
+| 7	| System saves userid, email address and phone number, and re-direct to the login page after creating the account successfully	|
 | **Exceptions** 	| **Description** 	|
 | 6     | User enters userid greater than 8 characters	|
 | 6.1	| System displays error message	|
 | 6.2 	| Return to step 6	|
-| 11 	| System fails to create account, displays error	|
-| 11.1 	| Return to step 10 	|
+| 7 	| System fails to create account, displays error	|
+| 7.1 	| Return to step 10 	|
 
 -------------------------
 
@@ -657,4 +658,117 @@
 | 2.1 	| Return to step 1	|
 | 3		| System fails to notify patient	|
 | 3.1 	| Skip step 4	|
+-------------------------
+
+|Use Case Name            | #30. UserLogsInOnNewDevice    |
+|----------------------    |---    |
+|Related Artifacts         |  US 03.05.01    |
+|Participating Actors     |  Patient, Care provider     |
+|Goal                     |  User logs in on a new device     |
+|Trigger                  |  User is on log in page    |
+|Precondition             |  User exists as a user and is on new device and not logged in   |
+|Postcondition            |  User is logged in on a new device       |
+|Includes         |   #13. CreatingUserProfile   |
+| **Basic Flow**     | **Description**     |
+| 1     | System displays log in page       |
+| 2     | System prompts user to enter username  |
+| 3     | User enters username and clicks "OK"  |
+| 4     | System logs user in |
+| **Exceptions** 	| **Description** 	|
+| 4		| System fails to log user in 	|
+| 4.1 	| Return to step 1	|
+-------------------------
+
+|Use Case Name            | #31. PatientSharesShortCodetoProvider    |
+|----------------------    |---    |
+|Related Artifacts         |  US 03.06.01    |
+|Participating Actors     |  Patient, Care provider     |
+|Goal                     |  Care provider adds patient by scanning a a QR code |
+|Trigger                  |  Patient shows care provider QR code     |
+|Precondition             |  Patient and care provider have existing accounts and both are logged in   |
+|Postcondition            |  Patient is added by care provider by scanning QR code       |
+|Includes         |      |
+| **Basic Flow**     | **Description**     |
+| 1     | Patient clicks on profile       |
+| 2     | System displays profile  |
+| 3     | Patient clicks QR code   |
+| 4     | System displays QR code |
+| 5     | Care provider clicks add patient |
+| 6     | System displays search |
+| 7     | Care Provider clicks scan QR code and scans patient code |
+| 8     | System reads QR code and adds patient to care provider |
+| **Exceptions** 	| **Description** 	|
+| 4		| System fails to display QR code 	|
+| 4.1 	| Return to step 2	|
+| 8		| System fails to scan QR code 	|
+| 8.1 	| Return to step 6	|
+-------------------------
+
+|Use Case Name            | #32. PatientSharesShortCode    |
+|----------------------   |---    |
+|Related Artifacts        |  US 03.07.01    |
+|Participating Actors     |  Patient    |
+|Goal                     |  Patient browses on a new device by logging in with QR code |
+|Trigger                  |  Patient shows QR code     |
+|Precondition             |  Patient has existing accounts is logged in displaying QR code  |
+|Postcondition            |  Patient scans code and is now logged in on new device       |
+|Includes         |      |
+| **Basic Flow**     | **Description**     |
+| 1     | Patient using a new device is on main log in screen and selects QR code      |
+| 2     | System displays scanner  |
+| 3     | Patient points scanner at previous phone showing QR code   |
+| 4     | System reads QR code and logs in new device and displays patients problems |
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display QR code 	|
+| 2.1 	| Return to step 1	|
+| 4		| System fails to scan QR code 	|
+| 4.1 	| Return to step 2	|
+-------------------------
+
+|Use Case Name            | #33. PatientRemovesBodyLocationPhoto    |
+|----------------------   |---    |
+|Related Artifacts        |  US 11.07.01  |
+|Participating Actors     |  Patient    |
+|Goal                     |  Patient removes a body location photo|
+|Trigger                  |  Patient views body location photos from profile     |
+|Precondition             |  Patient is logged in with existing photos and viewing profile  |
+|Postcondition            |  Body location photo is removed       |
+|Includes         |      |
+| **Basic Flow**     | **Description**     |
+| 1     | Patient selects view body location photos    |
+| 2     | System displays photos  |
+| 3     | Patient selects a photo  |
+| 4     | System displays a photo |
+| 5     | Patient selects options|
+| 6     | System displays options |
+| 7     | Patient selects delete|
+| 8     | System displays prompt are you sure |
+| 9     | Patient selects yes|
+| 10     | System displays photo |
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display photos 	|
+| 2.1 	| Return to step 1	|
+| 4		| System fails to display a photo 	|
+| 4.1 	| Return to step 2	|
+| 10		| System fails to delete a photo 	|
+| 10.1 	| Return to step 2	|
+-------------------------
+
+|Use Case Name            | #34. ApplicationHosting    |
+|----------------------   |---    |
+|Related Artifacts        |  US 12.01.01  |
+|Participating Actors     |  SysAdmin    |
+|Goal                     |  Host application on a server |
+|Trigger                  |  Application is started     |
+|Precondition             |  Application has server connectivity  |
+|Postcondition            |  Application data is hosted in server        |
+|Includes         |      |
+| **Basic Flow**     | **Description**     |
+| 1     | User connects to Elastic Search database    |
+| 2     | System sends and retrieves data to database  |
+| 3     | User sees data from server in app   |
+
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to send and receive data 	|
+| 2.1 	| Return to step 1	|
 -------------------------

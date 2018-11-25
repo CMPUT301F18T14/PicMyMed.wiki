@@ -68,13 +68,13 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
 |---------------------------------------------|-----------------|--------------|--------------|--------------|
 |                                             |                 |              |                 |         |
-| Creating User Profile                       | UC 13            |   2           | Umar, Debra, Shawna | Completed  |
+| Creating User Profile                       | UC 13            |   2        | Umar, Debra, Shawna | Completed  |
 | Adding problems                             | UC 1            |    2          | Ian | Completed  |
 | Adding Records                              | UC 5            |    2          | Ian | Completed  |
-| Adding patients                             | UC 20           |    2          | Umar, Debra, Shawna | Completed  |
-| Basic UI                                   |                 |    4         |    Ian, Shawna, Debra  | Completed  |
+| Adding patients                             | UC 20           |    2        | Umar, Debra, Shawna | Completed  |
+| Basic UI                                   |            |    4         |    Ian, Shawna, Debra  | Completed  |
 | Patient Views problem records               | UC 2            |   2           | Ian | Completed |
-| Basic server connectivity                   |                 | 1 Required     | Apu, Umer    | Completed  |
+| Basic server connectivity                   | UC 34          | 1 Required     | Apu, Umer    | Completed  |
 | DataSynchronization                         | UC 23           |   2           | Umar, Apu     | Not completed  |
 | Patient edits problem                       | UC 3            |   1           | Umar, Ian    | Completed  |
 | Patient views problem records.              | UC 10            |   1           | Umar, Ian     | Completed  |
@@ -95,7 +95,7 @@ _Focus is to begin object-oriented analysis and design. Use cases such as creati
 | Care provider views problem record          | UC 11           |   1           | Debra    | Not completed  |
 | Care provider views assigned patients    | UC 19      |           2   | Debra, Eenna         | Completed  |
 | Patient takes body location photo           | UC 9            |    3          | Apu, Ian         | Not completed |
-| Patient views problem slideshow             | UC 12           |       1       | Apu    | 80% Completed  |
+| Patient views problem slideshow             | UC 12           |       1       | Apu    | Completed  |
 | Basic ElasticSearch                         | UC 16           |     2         | Umer   | completed  |
 | Photo Size                                  | UC 9            |     2         | Apu    | 80% completed  |
 | Map suggesting place                        | UC 25           |     2         | Apu    | 80% completed  |
@@ -113,9 +113,24 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** |
 |---------------------------------------------|-----------------|--------------|-----------------|
 |                                             |                 |              |                 |
-| Search database by keyword                  | UC 16           |       1       | All members                |
-| Search database by geolocation              | UC 17           |       1       | All members                |
-| Search database by body location              | UC 18           |       1       | All members                |
-| Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        | Ian                 |
-| Wow Factor - App notifications               | UC 29           |     2         | Umer               |
-| Beautification                              |                 |      2        | Apu                 |
+| DataSynchronization                         | UC 23           |   2           | Umar, Apu     | Not completed  |
+| Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | Not completed  |
+| View Geo Location                           | UC 25           |   4           | Apu     | Not Completed  |
+| Patient views record photo                  | UC 24           |   4         | Eenna, Apu      | Not completed  |
+| Patient adds body-location to record        | UC 7            |   3         | Ian, Apu, Eenna | Not completed  |
+| Patient adds photos to record               | UC 9            |   1           | Umer, Apu     | Not completed  |
+| Care provider views patient records       | UC 11           |     1         | Debra          | Not completed  |
+| Care provider adds comments to **problems** | UC 22           |   1           | Debra         | Not completed  |
+| MapShowing problem records                  | UC 27           |   4      | Shawna, Apu, Ian    | Not completed |
+| Care provider browses problems              | UC 21           |   1           | Debra        | Not completed  |
+| Care provider views problem record          | UC 11           |   1           | Debra    | Not completed  |
+| Patient takes body location photo           | UC 9            |    3          | Apu, Ian      | Not completed |
+| Photo Size                                  | UC 9            |     2         | Apu    | Not completed  |
+| Map suggesting place                        | UC 25           |     2         | Apu    | Not completed  |
+| View map of problem records                 | UC 26           |     3         | Apu    | Not Completed   |
+| Search database by keyword                  | UC 16           |       1       | All members | Not Completed   |
+| Search database by geolocation              | UC 17           |       1       | All members| Not Completed   |
+| Search database by body location              | UC 18           |       1       | All members| Not Completed   |
+| Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        | Ian  | Not Completed   |
+| Wow Factor - App notifications               | UC 29           |     2         | Umer | Not Completed   |
+| Beautification                              |                 |      2        | Apu  | Not Completed   |

@@ -14,3 +14,4 @@ Below is a reference to all software used in PicMyMed.
 | Jest-Droid | For elastic search | Apache 2.0 | https://github.com/searchbox-io/Jest/tree/master/jest-droid |
 | ZXing | For QR Code | Apache 2.0 | https://github.com/zxing/zxing/blob/master/LICENSE |
 | ZXing Android Embedded | For QR Code | Apache 2.0 | https://github.com/journeyapps/zxing-android-embedded |
+| Wikimedia Commons | Body Location Photo | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Human_body_schemes.png |

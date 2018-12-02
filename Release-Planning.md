@@ -136,5 +136,8 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | Search database by geolocation              | UC 17           |       1       | All members| Not Completed   |
 | Search database by body location              | UC 18           |       1       | All members| Not Completed   |
 | Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        | Ian  | Completed   |
-| Wow Factor - User authentication               | UC 29 ????          |     2         | Umer | Completed   |
+| Wow Factor - User authentication               | UC 29          |     2         | Umer | Completed   |
+| Application Hosting               | UC 33          |     1         | Umer,Ian | Completed   |
+| Maps showing record photos for a problem | UC 34          |     1         | Apu | Completed   |
+| Wow Factor - Adding records, comments and problems on another device | UC 35,36,37          |     3         | Ian | Completed   |
 | Beautification                              |                 |      2        | Debra  |  Completed   |

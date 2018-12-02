@@ -1,7 +1,8 @@
 Welcome to the PicMyMed wiki!
-<img src="https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/master/app/src/main/res/drawable/logo_small.png" width="100">
+<p align="center">
+<img src="https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UIflow/Webp.net-resizeimage.png">
 
-image::https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/master/app/src/main/res/drawable/logo_small.png [logo]
+</p>
                                Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/

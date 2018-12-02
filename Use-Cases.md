@@ -793,7 +793,7 @@
 
 -------------------------
 
-|Use Case Name        	| #36. UserAddsCommentOnAnotherDevice	|
+|Use Case Name        	| #37. UserAddsCommentOnAnotherDevice	|
 |----------------------	|---	|
 |Related Artifacts 		|  US 01.01.01, US 01.01.02, US 01.01.03	|
 |Participating Actors 	|  Careprovider	|

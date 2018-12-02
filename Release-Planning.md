@@ -113,7 +113,7 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | **Tasks**                                   | **Use Case \#** | **Priority** | **Assigned To** | Progress |
 |---------------------------------------------|-----------------|--------------|-----------------|--------------|
 |                                             |                 |              |                 |
-| Patient shares QR code with new device       | UC 32, 30           |   2           | Ian     | Completed  |
+| Patient shares QR code with new device       | UC 31, 29           |   2           | Ian     | Completed  |
 | Patient shares QR code to provider     | UC 31           |   2           | Ian     | Completed  |
 | DataSynchronization                         | UC 23           |   1           | Umar, Apu     |Completed  |
 | Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | Completed  |
@@ -121,7 +121,7 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | Patient views record photo                  | UC 24           |   4         | Eenna, Apu      | Completed  |
 | Patient adds body-location to record        | UC 7            |   3         | Ian, Apu, Eenna | Not completed  |
 | Patient adds photos to record               | UC 9            |   1           | Umer, Apu     | Completed  |
-| Patient removes body location photo         | UC 33           |   1           | Umer, Apu     | Not completed  |
+| Patient removes body location photo         | UC 32           |   1           | Umer, Apu     | Not completed  |
 | Care provider views patient records       | UC 11           |     1         | Debra          | Completed  |
 | Care provider adds comments to problems | UC 22           |   1           | Debra         | Completed  |
 | MapShowing problem records                  | UC 27           |   4      | Shawna, Apu, Ian    | Completed |

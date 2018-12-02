@@ -639,28 +639,7 @@
 
 -------------------------
 
-|Use Case Name            | #29. PatientRecievesNotification    |
-|----------------------    |---    |
-|Related Artifacts         |      |
-|Participating Actors     |  Patient, Care provider     |
-|Goal                     |  Patient recieves an app notification that the care provider has added a comment to their problem    |
-|Trigger                  |  Care provider has added a comment    |
-|Precondition             |  Patient has enabled push notifications and has an existing problem   |
-|Postcondition            |  The app sends a push notification that a comment has been added      |
-|Includes         |   #22. CareProviderAddsCommentRecord   |
-| **Basic Flow**     | **Description**     |
-| 1     | Care provider adds a comment to the patient       |
-| 2     | System adds comment to patient's problem |
-| 3     | System initiates app notification to the patient  |
-| 4     | Patient receives notification they have a new comment |
-| **Exceptions** 	| **Description** 	|
-| 2		| System fails to add comment, displays error message 	|
-| 2.1 	| Return to step 1	|
-| 3		| System fails to notify patient	|
-| 3.1 	| Skip step 4	|
--------------------------
-
-|Use Case Name            | #30. UserLogsInOnNewDevice    |
+|Use Case Name            | #29. UserLogsInOnNewDevice    |
 |----------------------    |---    |
 |Related Artifacts         |  US 03.05.01    |
 |Participating Actors     |  Patient, Care provider     |
@@ -673,13 +652,17 @@
 | 1     | System displays log in page       |
 | 2     | System prompts user to enter username  |
 | 3     | User enters username and clicks "OK"  |
-| 4     | System logs user in |
+| 4     | System Prompts user to authenticate and opens QR scanner  |
+| 5     | User scans QR code from previous device  |
+| 6     | System logs user in |
 | **Exceptions** 	| **Description** 	|
-| 4		| System fails to log user in 	|
+| 6		| System fails to log user in 	|
 | 4.1 	| Return to step 1	|
+| 3		| User selects QR scanner 	|
+| 4.1 	| Go to step 5	|
 -------------------------
 
-|Use Case Name            | #31. PatientSharesShortCodetoProvider    |
+|Use Case Name            | #30. PatientSharesShortCodetoProvider    |
 |----------------------    |---    |
 |Related Artifacts         |  US 03.06.01    |
 |Participating Actors     |  Patient, Care provider     |
@@ -704,7 +687,7 @@
 | 8.1 	| Return to step 6	|
 -------------------------
 
-|Use Case Name            | #32. PatientSharesShortCode    |
+|Use Case Name            | #31. PatientSharesShortCode    |
 |----------------------   |---    |
 |Related Artifacts        |  US 03.07.01    |
 |Participating Actors     |  Patient    |
@@ -725,7 +708,7 @@
 | 4.1 	| Return to step 2	|
 -------------------------
 
-|Use Case Name            | #33. PatientRemovesBodyLocationPhoto    |
+|Use Case Name            | #32. PatientRemovesBodyLocationPhoto    |
 |----------------------   |---    |
 |Related Artifacts        |  US 11.07.01  |
 |Participating Actors     |  Patient    |
@@ -754,7 +737,7 @@
 | 10.1 	| Return to step 2	|
 -------------------------
 
-|Use Case Name            | #34. ApplicationHosting    |
+|Use Case Name            | #33. ApplicationHosting    |
 |----------------------   |---    |
 |Related Artifacts        |  US 12.01.01  |
 |Participating Actors     |  SysAdmin    |

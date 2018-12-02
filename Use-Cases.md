@@ -10,19 +10,18 @@
 |Postcondition        	|  New problem is created, and problems are displayed 	|
 | **Basic Flow**	| **Description** |
 | 1 	| User select add new problem  	|
-| 2 	| System prompts user to enter Title, Date Started and Brief Description  	|
+| 2 	| System prompts user to enter Title and Brief Description  	|
 | 3		| User enters Title 	|
-| 4		| User enters Date Started	|
-| 5		| User enters Description 	|
-| 6		| User clicks submit to add problem 	|
-| 7 	| System adds new problem to list of problems and displays list of problems  	|
+| 4		| User enters Description 	|
+| 5		| User clicks submit to add problem 	|
+| 6 	| System adds new problem to list of problems and displays list of problems  	|
 | **Exceptions**	| **Description** |
 | 3		| User enters Title greater than 30 characters	|
 | 3.1 	| System displays error message	|
 | 3.2 	| Return to step 3	|
-| 5 	| User enters description greater than 300 characters  	|
-| 5.1 	| System displays error message  	|
-| 5.2 	| Return to step 5  	|
+| 4 	| User enters description greater than 300 characters  	|
+| 4.1 	| System displays error message  	|
+| 4.2 	| Return to step 5  	|
 
 -------------------------
 
@@ -53,10 +52,10 @@
 |Precondition         	|  Patient has logged in successfully, and is viewing the list of problems 	|
 |Postcondition        	|  The problem is modified 	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	| User select a problem from the list of problems  	|
-| 2 	| System presents the user with the existing details (title, date, description, records)  	|
+| 1 	| User select edit from the problem's menu  	|
+| 2 	| System presents the user with the existing details (title, date, description)  	|
 | 3 	| User clicks the respective field to edit	|
-| 4 	| System prompts an editing field with restrictions as hint 	|
+| 4 	| System allows user to edit field 	|
 | 5 	| User modifies field 	|
 | 6 	| User clicks save 		|
 | 7		| System updates the details and displays the problem list  	|
@@ -103,7 +102,7 @@
 |Postcondition        	|  The record is added to the specific problem 	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User clicks the add record option	|
-| 2 	| System displays record details 	|
+| 2 	| System displays record detail fields 	|
 | 3		| User enters optional fields 	|
 | 4		| User clicks save 		|
 | 5		| System creates a record with a timestamp and displays record list	|
@@ -118,7 +117,7 @@
 |Related Artifacts 		|  US 01.05.01, US 02.02.01, US 02.03.01, US 10.01.01	|
 |Participating Actors 	|  Patient 	|
 |Goal                 	|  Adding geolocation to a record 	|
-|Trigger              	|  Patient is editing a record and clicks the "Geolocation" icon	|
+|Trigger              	|  Patient is adding a record and clicks the "Geolocation" icon	|
 |Precondition         	|  Patient has logged in successfully, and is viewing edit record details 	|
 |Postcondition        	|  The geolocation is associated to a record 	|
 |Extends 				|  #5. PatientAddsRecordsToProblems	|
@@ -127,7 +126,7 @@
 | 2 	| System displays a map	|
 | 3		| User identifies and pinpoints a location 	|
 | 4		| System drops a pin at specified location 	|
-| 5 	| User hits save 	|
+| 5 	| User hits plus icon to save 	|
 | 6		| System adds geolocation to the record and displays record information 	|
 | **Exceptions**	|  **Description**|
 | 4		| System fails to drop a pin, displays error	|
@@ -190,7 +189,7 @@
 | **Basic Flow** 	| **Description** 	|
 | 1		| User clicks a record	|
 | 2 	| System displays record details	|
-| 3		| User modifies title and comment	|
+| 3		| User adds a title and comment	|
 | 4 	| User hits save 	|
 | 5		| System adds title and comment to the record and displays record information 	|
 
@@ -282,8 +281,8 @@
 |Precondition         	|  Patient has logged in successfully and has problem(s) 	|
 |Postcondition        	|  All pictures in a problem are displayed in a slideshow format 	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	| User selects a problem from the history of problems  	|
-| 2		| User clicks the "Slideshow" icon	|
+| 1 	| User selects a problem from the list of problems  	|
+| 2		| User clicks Slideshow from menu	|
 | 3 	| System redirects to a new window and displays all the pictures consecutively with a time interval between each one 	|
 | 4		| System redirects to problem list	|
 -------------------------
@@ -324,7 +323,7 @@
 |Precondition         	|   Patient is viewing their profile	|
 |Postcondition        	|   Patient's profile with updated contact info is displayed	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	|   Patient clicks 'Edit' button beside their contact info	|
+| 1 	|   Patient clicks 'Edit Profile' button 	|
 | 2 	|   System prompts for new email and phone number	|
 | 3 	|   User enters updated email and phone number	|
 | 4 	|   System updates user's contact info and displays their profile with the updated info	|
@@ -339,11 +338,11 @@
 |Related Artifacts 		|  US 03.03.01 	|
 |Participating Actors 	|  Patient, Care provider 	|
 |Goal                 	|  View contact information of a user 	|
-|Trigger              	|  User selects the username of a profile 	|
+|Trigger              	|  User selects the profile button from the menu	|
 |Precondition         	|  User has logged in successfully 	|
 |Postcondition        	|  Contact information is displayed 	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	| User selects username  	|
+| 1 	| User selects profile button  	|
 | 2 	| System displays the type of user and their contact information 	|
 
 
@@ -433,11 +432,11 @@
 |Related Artifacts 		|   US 06.01.01	|
 |Participating Actors 	|   Care Provider	|
 |Goal                 	|   View list of assigned patients	|
-|Trigger              	|   Care Provider clicks 'Patients' button	|
-|Precondition         	|   Care Provider is logged in	|
+|Trigger              	|   Care Provider signs in	|
+|Precondition         	|   Care Provider has an account and has added patients	|
 |Postcondition        	|   List of assigned patients is displayed	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	|   User clicks 'Patients' button	|
+| 1 	|   User logs in	|
 | 2 	|   System displays list of patients assigned to the care provider	|
 | **Exceptions** 	| **Description** 	|
 | 2		| System fails to display patient list, displays error	|
@@ -450,14 +449,14 @@
 |Related Artifacts 		|   US 07.01.01	|
 |Participating Actors 	|   Care Provider	|
 |Goal                 	|   Patient is added to a care provider's assigned patients	|
-|Trigger              	|   Care Provider clicks 'Add Patient'	|
+|Trigger              	|   Care Provider clicks 'Add A New Patient'	|
 |Precondition         	|   Care Provider is logged in and patient has a profile	|
 |Postcondition        	|   Patient is assigned to Care Provider and patient list is displayed	|
 | **Basic Flow** 	| **Description** 	|
 | 1 	|   User clicks 'Add Patient'	|
-| 2 	|   System prompts for new patient's user id	|
+| 2 	|   System prompts user to enter a patient's user id	|
 | 3 	|   User enters patient's user id	|
-| 4 	|   System adds patient to Care Provider's patient list and displays the list	|
+| 4 	|   System filters patients and displays users accordingly	|
 | **Exceptions** 	| **Description** 	|
 | 3		| User enters invalid user id	|
 | 3.1 	| System displays error message	|
@@ -498,11 +497,11 @@
 | 1		| System displays the history of all problems added for the patient 	|
 | 2		| User selects a problem 	|
 | 3		| System displays a history of all records added for the problem 	|
-| 4 	| User clicks the add record option 	|
+| 4 	| User clicks the plus icon to add a comment  	|
 | 5		| System displays a comment field	|
 | 6		| User enters comment 	|
 | 7 	| User clicks save button  	|
-| 8		| System saves the comment record under the respective problem with a timestamp and shows the problem lists	|
+| 8		| System saves the comment record under the respective problem with a timestamp and the care providers name and returns to the problem lists	|
 | **Exceptions** 	| **Description** 	|
 | 8		| System fails to save comment record, displays error message 	|
 | 8.1 	| Return to step 6	|
@@ -536,18 +535,17 @@
 |Related Artifacts 		|  US 09.02.01	|
 |Participating Actors 	|  Patient, Care provider 	|
 |Goal                 	|  View a photograph attached to a record 	|
-|Trigger              	|  User selects a problem from the list of problems, a record, clicks on the "View all record pictures" icon, and selects a particular photograph	|
+|Trigger              	|  User selects a problem from the list, then selects the photo icon from a record	|
 |Precondition         	|  User has logged in successfully and is viewing the history of problems; Care provider has added the patient 	|
 |Postcondition        	|  A selected photograph of a record is displayed 	|
 | **Basic Flow** 	| **Description** 	|
-| 1 	| User selects a problem from the history of problems  	|
+| 1 	| User selects a problem from the list of problems  	|
 | 2 	| System presents the user with the existing records of the problem 	|
-| 3 	| User selects a record from the history of records	|
-| 4		| System displays information of the record	|
-| 5		| User clicks the "View all record photos" icon	|
-| 6 	| System displays all photographs attached to the record in a grid	|
-| 7		| User selects a photograph|
-| 8		| System redirects to a new window and displays the photograph 	|
+| 3 	| User selects the photo icon on the record	|
+| 4		| System displays the photos for the record	|
+| 5		| User selects a photo 	|
+| 6 	| System displays the photo enlarged	|
+
 | **Exceptions** 	| **Description** 	|
 | 4		| System fails to display record information, displays error message 	|
 | 4.1 	| Return to step 3	|
@@ -566,17 +564,13 @@
 | **Basic Flow** 	| **Description** 	|
 | 1 	| User selects a problem from the history of problems  	|
 | 2 	| System presents the user with the existing records of the problem 	|
-| 3 	| User selects a record from the history of records	|
-| 4		| System displays information of the record	|
-| 5		| User clicks the "Geolocation" icon	|
-| 6 	| System displays a map with all pinpointed locations for that record	|
+| 3 	| User selects the geolocation on a particular record |
+| 4 	| System displays a map with pinpointed location for that record	|
 | **Exceptions** 	| **Description** 	|
 | 2		| System fails to display records, displays error message 	|
 | 2.1 	| Return to step 1	|
-| 4		| System fails to display record information, displays error message 	|
-| 4.1 	| Return to step 2	|
-| 6		| System fails to display maps with pinpoints, displays error message 	|
-| 6.1 	| Return to step 4	|
+| 4		| System fails to display maps with pinpoints, displays error message 	|
+| 4.1 	| Return to step 4	|
 
 -------------------------
 
@@ -673,18 +667,17 @@
 |Includes         |      |
 | **Basic Flow**     | **Description**     |
 | 1     | Patient clicks on profile       |
-| 2     | System displays profile  |
-| 3     | Patient clicks QR code   |
-| 4     | System displays QR code |
+| 2     | System displays profile with QR code  |
 | 5     | Care provider clicks add patient |
 | 6     | System displays search |
-| 7     | Care Provider clicks scan QR code and scans patient code |
-| 8     | System reads QR code and adds patient to care provider |
+| 7     | Care Provider clicks scan QR code icon |
+| 8     | System launches scanner |
+| 9     | Care provider points camera at patient's QR code |
+| 10     | System reads QR code and adds patient to care provider |
 | **Exceptions** 	| **Description** 	|
-| 4		| System fails to display QR code 	|
-| 4.1 	| Return to step 2	|
 | 8		| System fails to scan QR code 	|
-| 8.1 	| Return to step 6	|
+| 8.1 	| Return to step 8	|
+
 -------------------------
 
 |Use Case Name            | #31. PatientSharesShortCode    |
@@ -713,28 +706,22 @@
 |Related Artifacts        |  US 11.07.01  |
 |Participating Actors     |  Patient    |
 |Goal                     |  Patient removes a body location photo|
-|Trigger                  |  Patient views body location photos from profile     |
-|Precondition             |  Patient is logged in with existing photos and viewing profile  |
+|Trigger                  |  Patient selects body location from menu  |
+|Precondition             |  Patient is logged in with existing photos  |
 |Postcondition            |  Body location photo is removed       |
 |Includes         |      |
 | **Basic Flow**     | **Description**     |
-| 1     | Patient selects view body location photos    |
+| 1     | Patient selects body location photos    |
 | 2     | System displays photos  |
 | 3     | Patient selects a photo  |
 | 4     | System displays a photo |
-| 5     | Patient selects options|
-| 6     | System displays options |
-| 7     | Patient selects delete|
-| 8     | System displays prompt are you sure |
-| 9     | Patient selects yes|
-| 10     | System displays photo |
+| 5     | Patient selects delete icon from menu|
+| 6     | System deletes photo |
 | **Exceptions** 	| **Description** 	|
 | 2		| System fails to display photos 	|
 | 2.1 	| Return to step 1	|
-| 4		| System fails to display a photo 	|
-| 4.1 	| Return to step 2	|
-| 10		| System fails to delete a photo 	|
-| 10.1 	| Return to step 2	|
+| 6		| System fails to delete a photo 	|
+| 6.1 	| Return to step 2	|
 -------------------------
 
 |Use Case Name            | #33. ApplicationHosting    |
@@ -753,4 +740,72 @@
 | **Exceptions** 	| **Description** 	|
 | 2		| System fails to send and receive data 	|
 | 2.1 	| Return to step 1	|
+-------------------------
+
+|Use Case Name        	| #34. MapShowingRecordLocations	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 10.03.01, US 10.01.01	|
+|Participating Actors 	|  Patient, Care Provider 	|
+|Goal                 	|  View a map of all geolocations for a patient problem 	|
+|Trigger              	|  User clicks Map icon on the record page	|
+|Precondition         	|  User has logged in successfully 	|
+|Postcondition        	|  Map showing all the records of a specific patient for that problem	|
+| **Basic Flow** 	| **Description** 	|
+| 1 	| User clicks "Map" button on the patient's record history list  	|
+| 2 	| System shows the map with pinpoints from all records for the one problem	|
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to display map with pinpoints, displays error message 	|
+| 2.1 	| Return to step 1	|
+
+-------------------------
+
+|Use Case Name        	| #35. UserAddsRecordOnAnotherDevice	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 01.05.01, US 02.02.01, US 02.08.01	|
+|Participating Actors 	|  Patient	|
+|Goal                 	|  Patient adds a record on another device, new device refreshes to show new record  	|
+|Trigger              	|  User refreshes record list on new device 	|
+|Precondition         	|  User has logged in successfully on two devices and add a record on one device and is viewing record list  	|
+|Postcondition        	|  User pulls down on screen to refresh record list, new record appears 	|
+| **Basic Flow** 	| **Description** 	|
+| 1 	| User pulls down on record list on one device   	|
+| 2 	| System refreshes record list on device and shows all up to date records including new record added on another device	|
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to refresh, displays error 	|
+| 2.1 	| Return to step 1	|
+
+-------------------------
+
+|Use Case Name        	| #36. UserAddsProblemOnAnotherDevice	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 01.01.01, US 01.01.02, US 01.01.03	|
+|Participating Actors 	|  Patient	|
+|Goal                 	|  Patient adds a problem on another device, new device refreshes to show new problem  	|
+|Trigger              	|  User refreshes problem list on new device 	|
+|Precondition         	|  User has logged in successfully on two devices and add a problem on one device and is viewing record list  	|
+|Postcondition        	|  User pulls down on screen to refresh problem list, new record appears 	|
+| **Basic Flow** 	| **Description** 	|
+| 1 	| User pulls down on record list on one device   	|
+| 2 	| System refreshes problem list on device and shows all up to date problems including new problem added on another device	|
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to refresh, displays error 	|
+| 2.1 	| Return to step 1	|
+
+-------------------------
+
+|Use Case Name        	| #36. UserAddsCommentOnAnotherDevice	|
+|----------------------	|---	|
+|Related Artifacts 		|  US 01.01.01, US 01.01.02, US 01.01.03	|
+|Participating Actors 	|  Careprovider	|
+|Goal                 	|  Careprovider adds a comment on another device, new device refreshes to show new comment  	|
+|Trigger              	|  User refreshes comment list on new device 	|
+|Precondition         	|  User has logged in successfully on two devices and add a comment on one device and is viewing comment list  	|
+|Postcondition        	|  User pulls down on screen to refresh comment list, new comment appears 	|
+| **Basic Flow** 	| **Description** 	|
+| 1 	| User pulls down on comment list on one device   	|
+| 2 	| System refreshes comment list on device and shows all up to date comment including new comment added on another device	|
+| **Exceptions** 	| **Description** 	|
+| 2		| System fails to refresh, displays error 	|
+| 2.1 	| Return to step 1	|
+
 -------------------------

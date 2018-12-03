@@ -17,4 +17,4 @@
 [Patient View](https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UMLDiagrams/doc/PatientLoggedIn.png)
 
 ![](https://github.com/CMPUT301F18T14/PicMyMed/blob/UMLDiagrams/doc/CareProviderLoggedIn.png)\
-[Care Provider View](https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UMLDiagrams/CareProviderLoggedIn.png)
+[Care Provider View](https://github.com/CMPUT301F18T14/PicMyMed/blob/UMLDiagrams/CareProviderLoggedIn.png)

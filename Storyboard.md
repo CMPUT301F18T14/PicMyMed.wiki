@@ -1,10 +1,10 @@
 ## Patient Flow 
 
-![Patient Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide1.png?raw=true)
+![Patient Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide1.jpeg?raw=true)
 [Click here to view a larger image](https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UIflow/Slide1.jpeg)
 
 ## Care Provider Flow
-![Care Provider Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide2.png?raw=true)
+![Care Provider Interface Flow](https://github.com/CMPUT301F18T14/PicMyMed/blob/UIflow/Slide2.jpeg?raw=true)
 [Click here to view a larger image](https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UIflow/Slide2.jpeg)
 
 

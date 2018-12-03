@@ -119,22 +119,22 @@ _Focus is to complete any use cases that have not been implemented yet. A final 
 | Patient adds geo-location to record         | UC 6, UC 22    |   4           | Ian, Apu     | Completed  |
 | View Geo Location                           | UC 25           |   4           | Apu     | Completed  |
 | Patient views record photo                  | UC 24           |   4         | Eenna, Apu      | Completed  |
-| Patient adds body-location to record        | UC 7            |   3         | Ian, Apu, Eenna | Not completed  |
+| Patient adds body-location to record        | UC 7            |   3         | Ian, Apu, Eenna | Completed  |
 | Patient adds photos to record               | UC 9            |   1           | Umer, Apu     | Completed  |
-| Patient removes body location photo         | UC 32           |   1           | Umer, Apu     | Not completed  |
+| Patient removes body location photo         | UC 32           |   1           | Umer, Apu     | Completed  |
 | Care provider views patient records       | UC 11           |     1         | Debra          | Completed  |
 | Care provider adds comments to problems | UC 22           |   1           | Debra         | Completed  |
 | MapShowing problem records                  | UC 27           |   4      | Shawna, Apu, Ian    | Completed |
 | Care provider browses problems              | UC 21           |   1           | Debra        | Completed  |
 | Care provider views problem record          | UC 11           |   1           | Debra    | Completed  |
-| Patient takes body location photo           | UC 9            |    3          | Apu, Ian      | Not completed |
+| Patient takes body location photo           | UC 9            |    3          | Apu, Ian      | Completed |
 | Photo Size                                  | UC 9            |     2         | Apu    | Completed  |
 | Map suggesting place                        | UC 25           |     2         | Apu    | Completed  |
 | View map of problem records                 | UC 26           |     3         | Apu    | Completed   |
 | View map of all problem records              | UC 26           |     3         | Apu    | Completed   |
-| Search database by keyword                  | UC 16           |       1       | All members | Not Completed   |
-| Search database by geolocation              | UC 17           |       1       | All members| Not Completed   |
-| Search database by body location              | UC 18           |       1       | All members| Not Completed   |
+| Search database by keyword                  | UC 16           |       1       | All members | Completed   |
+| Search database by geolocation              | UC 17           |       1       | All members| Completed   |
+| Search database by body location              | UC 18           |       1       | All members| Completed   |
 | Wow Factor - Call and email patient from app | UC 27, UC 28        |      2        | Ian  | Completed   |
 | Wow Factor - User authentication               | UC 29          |     2         | Umer | Completed   |
 | Application Hosting               | UC 33          |     1         | Umer,Ian | Completed   |

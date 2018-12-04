@@ -6,3 +6,4 @@
 5. [Glossary](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Glossary)
 6. [UML](https://github.com/CMPUT301F18T14/PicMyMed/wiki/UML)
 7. [Reuse Statement](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Reuse-Statement)
+7. [Promotional Video](https://github.com/CMPUT301F18T14/PicMyMed/wiki/Promotional-Video)

@@ -457,12 +457,16 @@
 | 2 	|   System prompts user to enter a patient's user id	|
 | 3 	|   User enters patient's user id	|
 | 4 	|   System filters patients and displays users accordingly	|
+| 5 	|   User selects patient to add 	|
+| 6 	|   System adds user 	|
 | **Exceptions** 	| **Description** 	|
 | 3		| User enters invalid user id	|
 | 3.1 	| System displays error message	|
 | 3.2 	| Return to step 2	|
-| 4		| System fails to add patient, displays error message 	|
-| 4.1 	| Return to step 2	|
+| 3.1 	| User scans patient's QR code	|
+| 3.2 	| Go to step 6	|
+| 6		| System fails to add patient, displays error message 	|
+| 6.1 	| Return to step 2	|
 
 -------------------------
 

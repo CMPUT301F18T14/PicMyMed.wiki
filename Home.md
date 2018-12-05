@@ -1,4 +1,7 @@
 Welcome to the PicMyMed wiki!
+
+Checkout out the PicMyMed promotional video here: [https://youtu.be/e6xaiENhbds](https://youtu.be/e6xaiENhbds)
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/CMPUT301F18T14/PicMyMed/UIflow/Webp.net-resizeimage.png">
 
